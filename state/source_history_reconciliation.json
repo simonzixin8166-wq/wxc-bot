@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T04:08:17.590278+00:00",
+  "generated_at": "2026-11-28T20:54:09.399805+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -97,9 +97,9 @@
     },
     "unclestocknotes (Substack)": {
       "2026-11": {
-        "records": 35,
-        "live_or_unclassified": 35,
-        "excerpt": 35,
+        "records": 36,
+        "live_or_unclassified": 36,
+        "excerpt": 36,
         "structured_view": 2
       }
     },
@@ -324,7 +324,7 @@
       "kinds": [
         "blog"
       ],
-      "records": 35,
+      "records": 36,
       "first_month": "2026-11",
       "last_month": "2026-11",
       "watched_forum_author": false,
@@ -468,10 +468,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 4898,
+    "records": 4899,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 2753
+      "excerpt": 2754
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"

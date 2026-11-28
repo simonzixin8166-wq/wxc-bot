@@ -221015,9 +221015,49 @@
       "content_sha256": "72abdf64ec33099933a71cf85768583fdbbe5e11f7ef23297577a97d25f1d75a",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "bf82e97a6628a2b1159f",
+      "source": "wenxuecity",
+      "source_kind": "blog",
+      "author": "unclestocknotes (Substack)",
+      "published_at": "2026-11-28",
+      "title": "AI 的債務警報響了？",
+      "url": "https://unclestocknotes.substack.com/p/ai-97a",
+      "excerpt": "View this post on the web at https://unclestocknotes.substack.com/p/ai-97a\r\n\r\nCoreWeave $CRWV   五年期 CDS 升到 1,314 bps，Oracle $ORCL   升到 356 bps，信用市場確實在重新定價 AI 基建的風險。但市場不是不借錢給 AI，而是開始把同一家公司的債務拆開定價。有 Meta 合約與 GPU 擔保的貸款約 7%，沒有擔保的公司債接近 18%。\r\nAI 不缺訂單，缺的是「便宜的錢」；而公司撐得過去，也不代表股東一定賺錢。\r\nAI 信用危機來了嗎？\r\n謝謝網友的發問：CoreWeave 和 Oracle 是不是一條腿已經踏進棺材？其實我也正在做這方面的求證。\r\n兩家暫時都還沒有，但理由完全不",
+      "content_chars": 3963,
+      "images_count": 0,
+      "themes_hint": [
+        "INTC"
+      ],
+      "symbols": [
+        "CRWV",
+        "ORCL"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": null,
+      "source_entry_key": null,
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": null,
+      "captured_at": "2026-11-28T20:53:58Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forward",
+      "owner_forward_item_id": "C-9d6d24e75ece",
+      "owner_forward_retrieved_at": "2026-11-28T04:03:42+00:00",
+      "publication_lag_hours": -4.0,
+      "content_sha256": "9d6d24e75ece1aaf123191e4f45984c471d4a190a93c6e5014c93087d934f9b4",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forward_timely"
     }
   ],
-  "updated_at": "2026-11-28T04:08:08Z",
+  "updated_at": "2026-11-28T20:53:59Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
