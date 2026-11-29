@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-11-29T03:02:42Z",
+  "generated_at": "2026-11-29T13:20:26Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,20 +19,19 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "aa5ps8bjF1o",
+      "previous_anchor_video_id": "lzEklzBnx_o",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "aa5ps8bjF1o",
-        "title": "美股 盘中V起来，发生了什么！多空不对称改善，后市看法！SOXX第一和第二目标位！",
-        "url": "https://www.youtube.com/watch?v=aa5ps8bjF1o",
-        "published_at": "2026-11-26",
+        "video_id": "lzEklzBnx_o",
+        "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
+        "url": "https://www.youtube.com/watch?v=lzEklzBnx_o",
+        "published_at": "",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -122,8 +121,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 97,
-  "pending_total": 97,
+  "content_backlog_after_run": 98,
+  "pending_total": 98,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
@@ -172,8 +171,16 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "DK_lw0iPBtc",
-      "title": "（会员第311期）2026年11月9日-20日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "video_id": "lzEklzBnx_o",
+      "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "awaiting_publication_date"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "16oTiM8o8ic",
+      "title": "My Alternative Investment Portfolio (Pokemon Edition)",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -182,20 +189,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "wxKcxcjSq5o",
-      "title": "美股 MRVL、AMD、ISRG、CEG！三季度财报看什么？10大公司EPS贡献超过490！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "-KAra9tD4RU",
-      "title": "（会员第297期）2026年8月03日-07日，重要公司Q2财报后2026、2027前瞻估值，强支撑点位！",
+      "author": "老李玩钱",
+      "video_id": "1QM5vfCkId0",
+      "title": "当前美股的泡沫到底有多大？NVDA财报解读及操作建议",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -208,7 +204,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 97,
+    "provider_waiting_pending": 98,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
