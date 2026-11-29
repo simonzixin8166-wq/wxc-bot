@@ -221055,9 +221055,980 @@
       "content_sha256": "9d6d24e75ece1aaf123191e4f45984c471d4a190a93c6e5014c93087d934f9b4",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forward_timely"
+    },
+    {
+      "id": "8445fc980a4866423681",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 15:50:00",
+      "title": "前一阵有人问我为什么这次不搞期权对冲，就是因为现在波动率太大，需要及时处理",
+      "url": "https://bbs.wenxuecity.com/cfzh/127679.html",
+      "excerpt": "前一阵有人问我为什么这次不搞期权对冲，就是因为现在波动率太大，需要及时处理",
+      "content_chars": 37,
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127679",
+      "parent_post_id": "127677",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127633",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127677",
+          "author": "AppleLL",
+          "title": "SOXL有时隔天开盘就跌20-30% 来不及止损怎么办",
+          "published_at": "2026-11-27 15:36:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 8.2,
+      "content_sha256": "f9fabeaf288bd981c39cba813b1f0669078b4f6edbcb73285a588feaf543c889",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "e0236344ed2903b18c89",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 15:52:00",
+      "title": "SOXL是可以盘前，盘后交易的，不需要等到开盘。这次下跌，几乎没有突然掉20-30%而你无法交易的例子（期权会这样）",
+      "url": "https://bbs.wenxuecity.com/cfzh/127680.html",
+      "excerpt": "SOXL是可以盘前，盘后交易的，不需要等到开盘。这次下跌，几乎没有突然掉20-30%而你无法交易的例子（期权会这样）",
+      "content_chars": 58,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127680",
+      "parent_post_id": "127677",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127633",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127677",
+          "author": "AppleLL",
+          "title": "SOXL有时隔天开盘就跌20-30% 来不及止损怎么办",
+          "published_at": "2026-11-27 15:36:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 8.1,
+      "content_sha256": "d6cab8292ba5f8fd5543212ff25ffd95b081bb1e92ef310bd17612b30a993247",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "3f95d6c7e7b19fd0962a",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 15:53:00",
+      "title": "更重要的是，买SOXL的入点“非常”关键，如果随便买，快速跌下你的止损点的概率会大很多",
+      "url": "https://bbs.wenxuecity.com/cfzh/127681.html",
+      "excerpt": "更重要的是，买SOXL的入点“非常”关键，如果随便买，快速跌下你的止损点的概率会大很多",
+      "content_chars": 43,
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "止损纪律"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "SOXL",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "428997bb46087126713a9446401d25debf2f8316abd331635d628d15aa4cb9c3",
+          "evidence_chars": 43
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127681",
+      "parent_post_id": "127677",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127633",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127677",
+          "author": "AppleLL",
+          "title": "SOXL有时隔天开盘就跌20-30% 来不及止损怎么办",
+          "published_at": "2026-11-27 15:36:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 8.1,
+      "content_sha256": "428997bb46087126713a9446401d25debf2f8316abd331635d628d15aa4cb9c3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "b722c5f4f9b00ca9d0f6",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-11-28 08:27:00",
+      "title": "yes if they can't repay, as long as",
+      "url": "https://bbs.wenxuecity.com/cfzh/127699.html",
+      "excerpt": "yes if they can't repay, as long as\nthey keep refinancing / issue more and demand is high they will do fine",
+      "content_chars": 107,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127699",
+      "parent_post_id": "127667",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "127664",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127667",
+          "author": "三心三意",
+          "title": "CRWV 风险极大，是有可能归零的股票",
+          "published_at": "2026-11-27 13:54:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127716",
+            "author": "inet-fan",
+            "title": "big if， China demand is24% per one article，that is a short t",
+            "depth": 3,
+            "in_reply_to": "127699",
+            "body_bytes": 119,
+            "published_at": "2026-11-28 11:21:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -8.4,
+      "content_sha256": "0ece2e4d304d5c5f989dca2797d182d926fd7fbe4e09efc41f22cd2b487bf801",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "d57e9c83d13eb732abdf",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-11-28 08:28:00",
+      "title": "洗盘，",
+      "url": "https://bbs.wenxuecity.com/cfzh/127700.html",
+      "excerpt": "洗盘，\n没有这个股票乱说的，现在有不少RR更好基本面更好的股票可以买",
+      "content_chars": 34,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127700",
+      "parent_post_id": "127670",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "127664",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127670",
+          "author": "hahaha2025",
+          "title": "为什么股价没涨？",
+          "published_at": "2026-11-27 14:06:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127701",
+            "author": "小松松",
+            "title": "Bog 妹妹好，现在信用利差还在高位，融资环境不好，这对AI 科技股的压力还是不小。我虽然没有CRWV, 但其他科技股",
+            "depth": 3,
+            "in_reply_to": "127700",
+            "body_bytes": 60,
+            "published_at": "2026-11-28 08:31:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -8.5,
+      "content_sha256": "f79820140950752585e7cf18c476e9f2595f90f45e1e1adbeb1912b4045fb7b4",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "1280ada0ebbf1fa2fbf2",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-11-28 08:40:00",
+      "title": "Not the primary concern since demand is very high",
+      "url": "https://bbs.wenxuecity.com/cfzh/127703.html",
+      "excerpt": "Not the primary concern since demand is very high\nDebt is serviceable,  那天说过现在还是这么认为",
+      "content_chars": 84,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127703",
+      "parent_post_id": "127701",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "127664",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127701",
+          "author": "小松松",
+          "title": "Bog 妹妹好，现在信用利差还在高位，融资环境不好，这对AI 科技股的压力还是不小。我虽然没有CRWV, 但其他科技股",
+          "published_at": "2026-11-28 08:31:00"
+        },
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "127704",
+            "author": "小松松",
+            "title": "嗯嗯，好的，谢谢～",
+            "depth": 5,
+            "in_reply_to": "127703",
+            "body_bytes": 0,
+            "published_at": "2026-11-28 08:42:00"
+          },
+          {
+            "post_id": "127715",
+            "author": "jingke",
+            "title": "谢谢bogbog MM给吃定心丸。焦虑难免。",
+            "depth": 5,
+            "in_reply_to": "127703",
+            "body_bytes": 0,
+            "published_at": "2026-11-28 10:48:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -8.7,
+      "content_sha256": "a69189b3cb472a9a0c25e7707d88085d4b7a509e367e3b1f1323d5252325b770",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "8d23abd893e6b604a17e",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 16:18:00",
+      "title": "thanks",
+      "url": "https://bbs.wenxuecity.com/cfzh/127683.html",
+      "excerpt": "thanks",
+      "content_chars": 6,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127683",
+      "parent_post_id": "127682",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127675",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127682",
+          "author": "甜酒甜",
+          "title": "SpaceX最先拿到了批文",
+          "published_at": "2026-11-27 16:10:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127685",
+            "author": "甜酒甜",
+            "title": "不谢～～就希望",
+            "depth": 3,
+            "in_reply_to": "127683",
+            "body_bytes": 183,
+            "published_at": "2026-11-27 16:23:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 7.7,
+      "content_sha256": "a6a2729cbf6bcadce577a31f7f76201d5ce63c57d6c53318000d67714bb354ef",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "0d929b715b4ba2721171",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 16:36:00",
+      "title": "SPCX 近期如果要合并TSLA，股价上涨空间有限",
+      "url": "https://bbs.wenxuecity.com/cfzh/127686.html",
+      "excerpt": "SPCX 近期如果要合并TSLA，股价上涨空间有限",
+      "content_chars": 25,
+      "images_count": 0,
+      "themes_hint": [
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "SPCX"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "TSLA",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": "short",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "6dbf61179bf37bc8ce03ac2b5c7099c6d264f580415d2ddf6079e1236fd0bf82",
+          "evidence_chars": 25
+        },
+        {
+          "symbol": "SPCX",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": "short",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "6dbf61179bf37bc8ce03ac2b5c7099c6d264f580415d2ddf6079e1236fd0bf82",
+          "evidence_chars": 25
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127686",
+      "parent_post_id": "127685",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127675",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127685",
+          "author": "甜酒甜",
+          "title": "不谢～～就希望",
+          "published_at": "2026-11-27 16:23:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127687",
+            "author": "甜酒甜",
+            "title": "不知道咋整了，哈哈",
+            "depth": 5,
+            "in_reply_to": "127686",
+            "body_bytes": 185,
+            "published_at": "2026-11-27 16:52:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 7.4,
+      "content_sha256": "6dbf61179bf37bc8ce03ac2b5c7099c6d264f580415d2ddf6079e1236fd0bf82",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "bcb34e6445efd18225d1",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 17:06:00",
+      "title": "For stock like SPCX, just put it aside",
+      "url": "https://bbs.wenxuecity.com/cfzh/127688.html",
+      "excerpt": "For stock like SPCX, just put it aside",
+      "content_chars": 38,
+      "images_count": 0,
+      "themes_hint": [
+        "Sell Put"
+      ],
+      "symbols": [
+        "SPCX"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127688",
+      "parent_post_id": "127687",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127675",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127687",
+          "author": "甜酒甜",
+          "title": "不知道咋整了，哈哈",
+          "published_at": "2026-11-27 16:52:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127690",
+            "author": "甜酒甜",
+            "title": "好吧….这几天在排队",
+            "depth": 7,
+            "in_reply_to": "127688",
+            "body_bytes": 215,
+            "published_at": "2026-11-27 17:07:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 6.9,
+      "content_sha256": "843b81e0458c6450deb84cab8d1323d3db953ecd60ce0d35af496a2632f541f2",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "737fa4ed3156dfb76410",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-27 17:06:00",
+      "title": "It will 2-3x from here, time will tell",
+      "url": "https://bbs.wenxuecity.com/cfzh/127689.html",
+      "excerpt": "It will 2-3x from here, time will tell",
+      "content_chars": 38,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127689",
+      "parent_post_id": "127687",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127675",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127687",
+          "author": "甜酒甜",
+          "title": "不知道咋整了，哈哈",
+          "published_at": "2026-11-27 16:52:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127698",
+            "author": "家里好",
+            "title": "每个小孩的账号里都有2股了， MM 怎么好意思再让 spcx 跌呢 :)",
+            "depth": 7,
+            "in_reply_to": "127689",
+            "body_bytes": 0,
+            "published_at": "2026-11-28 07:35:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:25Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": 6.9,
+      "content_sha256": "09b9bedee53437fcab5723d4dae38f75b4b3ca02ddfe35ada8d3bdb713c1bca7",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "687aaebb14b96beea7a6",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-28 07:30:00",
+      "title": "这个问题没有统一答案。如果是短线交易，需要TA（尤其是DT的基本技巧），如果没有，最好不要碰它",
+      "url": "https://bbs.wenxuecity.com/cfzh/127696.html",
+      "excerpt": "这个问题没有统一答案。如果是短线交易，需要TA（尤其是DT的基本技巧），如果没有，最好不要碰它",
+      "content_chars": 47,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127696",
+      "parent_post_id": "127693",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127693",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127693",
+          "author": "阳光明媚每一天",
+          "title": "请问三心三意，如何决定Soxl 的买入点？ 谢谢！",
+          "published_at": "2026-11-27 21:19:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:26Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -7.5,
+      "content_sha256": "829065dc7776bc952ce8fe3317fe2cb171f1c708bfe85143a61ae580e6272334",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "24622050d7a8f65f1d60",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-28 07:33:00",
+      "title": "如果是长线，虽然现在股价很低（90 % off ATH),     但半导体下降趋势还没改变，需要大心脏去hold它",
+      "url": "https://bbs.wenxuecity.com/cfzh/127697.html",
+      "excerpt": "如果是长线，虽然现在股价很低（90 % off ATH),     但半导体下降趋势还没改变，需要大心脏去hold它",
+      "content_chars": 58,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127697",
+      "parent_post_id": "127693",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127693",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127693",
+          "author": "阳光明媚每一天",
+          "title": "请问三心三意，如何决定Soxl 的买入点？ 谢谢！",
+          "published_at": "2026-11-27 21:19:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127702",
+            "author": "阳光明媚每一天",
+            "title": "谢谢！",
+            "depth": 2,
+            "in_reply_to": "127697",
+            "body_bytes": 0,
+            "published_at": "2026-11-28 08:37:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:26Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -7.5,
+      "content_sha256": "3f48d0db94471d0ba0a01299cb851c5c962603847ab53231b79b4dc86119ff6b",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "307cac5730bf331cceaa",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-28 10:06:00",
+      "title": "If you want TradingView, now is best time to get it",
+      "url": "https://bbs.wenxuecity.com/cfzh/127709.html",
+      "excerpt": "If you want TradingView, now is best time to get it",
+      "content_chars": 51,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127709",
+      "parent_post_id": "127694",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127694",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127694",
+          "author": "pusu100",
+          "title": "Tradingview Black Friday sale",
+          "published_at": "2026-11-28 05:20:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127720",
+            "author": "HappyWed",
+            "title": "用它干嘛",
+            "depth": 2,
+            "in_reply_to": "127709",
+            "body_bytes": 0,
+            "published_at": "2026-11-28 14:24:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:26Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -10.1,
+      "content_sha256": "6ac6bbcb9b0695e5ec411c837e9efcdb1c9fd67e8aa079d8a965ca6c175051f3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "928d769030f06be5ea82",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-28 10:46:00",
+      "title": "No idea, 反正我是从118开始建仓的：）",
+      "url": "https://bbs.wenxuecity.com/cfzh/127714.html",
+      "excerpt": "No idea, 反正我是从118开始建仓的：）",
+      "content_chars": 24,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127714",
+      "parent_post_id": "127711",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127711",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127711",
+          "author": "BigMountain6",
+          "title": "SKHY IPO 发行价为$149, 现在跌到$119， 认购商当初想到今天的局面吗？或早已在发行当日卖出了？",
+          "published_at": "2026-11-28 10:18:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "127717",
+            "author": "tigergg2014",
+            "title": "版主v5",
+            "depth": 2,
+            "in_reply_to": "127714",
+            "body_bytes": 0,
+            "published_at": "2026-11-28 12:15:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:26Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -10.8,
+      "content_sha256": "59df83ca64178f8e1b7f454513847d44ad9fe916496660060cbcb0c8076fbc64",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "9b92bf23cce73f069e80",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-28 12:45:00",
+      "title": "Actually, SKHY 的交易再一次说明及时止损的重要性。我上次是151买的，但马上跳了出来。现在才能118再进",
+      "url": "https://bbs.wenxuecity.com/cfzh/127718.html",
+      "excerpt": "Actually, SKHY 的交易再一次说明及时止损的重要性。我上次是151买的，但马上跳了出来。现在才能118再进\nExit SHKY and ARM, 退出来看形势再说\n来源:\n三心三意\n于\n2026-10-14 08:13:23\n[\n档案\n] [\n博客\n] [\n转至博客\n] [\n旧帖\n] [\n给我悄悄话\n] 阅读数 :\n111\n(0 bytes)\n字体:\n调大\n/\n重置\n/\n调小\n|\n加入书签\n|\n打印\n|\n所有跟帖\n|\n加跟贴\n|\n当前最热讨论主题\n|\n编辑\n|\n删除\n[\n管理菜单\n]\n回答:\nGive SKHY 1 more try, buy 151.3, low of the day is stop loss\n由\n三心三意\n于\n2026-10-14 07:38:27",
+      "content_chars": 344,
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "止损纪律"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "ARM",
+          "stance": "sell",
+          "stance_cues": [
+            "sell"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "432a15b07eb48c388a654a39eb556b390789dd1aa954e96dd4780b23f35e0beb",
+          "evidence_chars": 27
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127718",
+      "parent_post_id": "127717",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "127711",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127717",
+          "author": "tigergg2014",
+          "title": "版主v5",
+          "published_at": "2026-11-28 12:15:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:26Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -12.8,
+      "content_sha256": "1e220fb1de7a43afc94c77004739112c9cf9dba07365849e3d5ae694955ba0d0",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "101cc679c2c62e4e21b7",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "三心三意",
+      "published_at": "2026-11-28 12:47:00",
+      "title": "当时还有人问我为什么刚买就这么快走了：）",
+      "url": "https://bbs.wenxuecity.com/cfzh/127719.html",
+      "excerpt": "当时还有人问我为什么刚买就这么快走了：）",
+      "content_chars": 20,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "127719",
+      "parent_post_id": "127717",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "127711",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "127717",
+          "author": "tigergg2014",
+          "title": "版主v5",
+          "published_at": "2026-11-28 12:15:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-11-29T03:10:26Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-11-28T23:44:30+00:00",
+      "publication_lag_hours": -12.8,
+      "content_sha256": "6dadaa67eafcbba9a39c3b102af95af9c1e60bcdbf6a3cf978e145f97e5aa43c",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
     }
   ],
-  "updated_at": "2026-11-28T20:53:59Z",
+  "updated_at": "2026-11-29T03:10:26Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
