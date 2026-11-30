@@ -142,3 +142,21 @@ assert gs.gc.usage({"usage": {"total_input_tokens": 5200, "total_output_tokens":
 assert gs.gc.usage({}) is None and gs.gc.usage([{"x": 1}]) is None and gs.gc.usage({"usage": {}}) is None
 acc = gs.gc.add_usage({}, None, "m"); assert acc == {}                     # no usage reported: not counted
 print("PASS shadow tokens: usageMetadata summed per run into the daily row")
+
+# Owner 2026-11-30: from SCRAPED_FROM_DAY the backlog also covers the collector's own October Wenxuecity records,
+# strictly after the Owner-provenance backlog; before that day nothing changes
+import gemini_shadow as _gs
+_recs = [
+    {"id": "o1", "intake_provenance": "owner_forum_export", "captured_at": "2026-11-10T01:00:00Z", "title": "a"},
+    {"id": "s1", "source": "wenxuecity", "source_kind": "forum", "captured_at": "2026-10-20T01:00:00Z", "title": "b"},
+    {"id": "s2", "source": "wenxuecity", "source_kind": "blog", "captured_at": "2026-10-21T01:00:00Z", "title": "c"},
+    {"id": "x1", "source": "youtube", "source_kind": "video", "captured_at": "2026-10-21T01:00:00Z", "title": "d"},
+]
+_old = _gs.SHADOW_FROM
+_gs.SHADOW_FROM = "2026-11-17"
+assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-02")] == ["o1"]
+assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-03")] == ["o1", "s2", "s1"]
+assert [r["id"] for r in _gs.backfill_eligible(_recs, {"o1"}, "2026-12-03")] == ["s2", "s1"]
+assert _gs.prov(_recs[1]) == "scraped_forum" and _gs.prov(_recs[2]) == "scraped_blog" and _gs.prov(_recs[3]) is None
+_gs.SHADOW_FROM = _old
+print("PASS shadow backfill: October scraped forum/blog after the Owner backlog, from 2026-12-03 only")

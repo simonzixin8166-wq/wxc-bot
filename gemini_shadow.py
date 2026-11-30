@@ -60,6 +60,21 @@ SHADOW_BATCH = int(os.getenv("GEMINI_SHADOW_BATCH", "20"))
 BACKFILL_FROM = os.getenv("GEMINI_BACKFILL_FROM", "2026-01-01")
 BACKFILL_MAX_CALLS = int(os.getenv("GEMINI_BACKFILL_MAX_CALLS", "12"))
 POS = {"buy", "add", "bullish", "hold"}
+# Owner 2026-11-30: after the Owner-provenance backlog is done, the leftover quota also labels the October records the
+# collector gathered itself before Wenxuecity was paused (2,751 forum posts + 67 blog posts that only ce-4 ever read).
+# They come strictly after the Owner backlog, use only backfill calls, and start on SCRAPED_FROM_DAY so the 12/2 image
+# test keeps its quota.
+SCRAPED_FROM_DAY = os.getenv("GEMINI_SCRAPED_BACKFILL_FROM", "2026-12-03")
+SCRAPED = {"forum": "scraped_forum", "blog": "scraped_blog"}
+
+
+def prov(r: dict) -> str | None:
+    """Owner provenance as recorded, else scraped_forum / scraped_blog for the collector's own Wenxuecity records."""
+    if r.get("intake_provenance"):
+        return r["intake_provenance"]
+    if r.get("source") == "wenxuecity":
+        return SCRAPED.get(r.get("source_kind"))
+    return None
 
 
 def read_jsonl(p: Path) -> list[dict]:
@@ -99,10 +114,14 @@ def ce4_labels(rec: dict) -> list[dict]:
     return out
 
 
-def backfill_eligible(records: list[dict], done: set) -> list[dict]:
-    out = [r for r in records if r.get("intake_provenance") in PROVENANCE and r.get("id") not in done
+def backfill_eligible(records: list[dict], done: set, today: str | None = None) -> list[dict]:
+    """Owner-provenance backlog first (newest first); from SCRAPED_FROM_DAY also the collector's own October records."""
+    today = today or datetime.now(timezone.utc).date().isoformat()
+    allowed = set(PROVENANCE) | (set(SCRAPED.values()) if today >= SCRAPED_FROM_DAY else set())
+    out = [r for r in records if prov(r) in allowed and r.get("id") not in done
            and BACKFILL_FROM <= str(r.get("captured_at") or "")[:10] < SHADOW_FROM]
-    return sorted(out, key=lambda r: (str(r.get("captured_at") or ""), r["id"]), reverse=True)
+    out.sort(key=lambda r: (str(r.get("captured_at") or ""), r["id"]), reverse=True)
+    return sorted(out, key=lambda r: prov(r) not in PROVENANCE)   # stable: Owner backlog stays in front
 
 
 def eligible(records: list[dict], done: set) -> list[dict]:
@@ -146,7 +165,7 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
     textpack = textpack or gc._textpack_text
     now = now or datetime.now(timezone.utc)
     todo = eligible(records, done)
-    back = backfill_eligible(records, done) if backfill else []
+    back = backfill_eligible(records, done, now.date().isoformat()) if backfill else []
     back_ids = {r["id"] for r in back}
     answers, meta, stop = {}, {"calls": 0, "quota_stop": False, "text_basis": Counter(), "models": Counter(),
                                 "errors": Counter(), "backfill_calls": 0, "tokens": {}}, False
@@ -157,13 +176,13 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
         return max_calls is None or meta["calls"] < max_calls
 
     def chunks(rows):
-        f = [r for r in rows if r["intake_provenance"] == "owner_forum_export"]
+        f = [r for r in rows if prov(r) in ("owner_forum_export", "scraped_forum")]
         return [f[k:k + SHADOW_BATCH] for k in range(0, len(f), SHADOW_BATCH)]
 
     # Order (11/24): the window's forum batches, then the window's articles, then the backlog. Articles used to wait
     # behind the backlog's forum batches, so on 11/23 the 27 new newsletter articles met the quota stop unlabelled.
     win_longs = [r for r in todo if r["intake_provenance"] == "owner_forward"]
-    back_longs = [r for r in back if r["intake_provenance"] == "owner_forward"]
+    back_longs = [r for r in back if prov(r) in ("owner_forward", "scraped_blog")]
     work = ([("batch", c) for c in chunks(todo)] + [("post", r) for r in win_longs]
             + [("batch", c) for c in chunks(back)] + [("post", r) for r in back_longs])
     for kind, item in work:
@@ -209,7 +228,7 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
         if ans is None or ans.get("note") == "unavailable":
             continue
         labels = [{k: l.get(k) for k in ("symbol", "stance", "status") if l.get(k)} for l in ans["labels"]]
-        rows.append({"version": VERSION, "record_id": r["id"], "provenance": r["intake_provenance"],
+        rows.append({"version": VERSION, "record_id": r["id"], "provenance": prov(r),
                      "source_entry_key": r.get("source_entry_key"), "author": r.get("author"),
                      "captured_at": r.get("captured_at"), "understood_by": "gemini", "model": model, "basis": "backfill",
                      "labels": labels, "ce4_labels": ce4_labels(r), "production_use": False,
