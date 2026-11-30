@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T21:17:01+00:00",
+ "generated_at": "2026-11-30T03:39:29+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 1481,
-  "ce5": 14
+  "gemini": 1476,
+  "ce5": 22
  },
  "lookback_days": 21,
- "records_scanned": 1495,
+ "records_scanned": 1498,
  "records_excluded_by_flags": 1,
  "claims": [
   {
@@ -3680,23 +3680,6 @@
    "instrument": "stock",
    "price": null,
    "sentence_sha256": "d4d4c1fad9f009817de24b7fac6a899a032088bd5575e9080b49fcfc3e56089c",
-   "extractor": "gemini-claims-0.2"
-  },
-  {
-   "record_id": "cbedb8ddcb42ba25895a",
-   "author": "unclestocknotes (Substack)",
-   "source_kind": "blog",
-   "url": "https://unclestocknotes.substack.com/p/261107-1108-substack",
-   "published_at": "2026-11-09",
-   "first_seen": "2026-11-22T20:19:36Z",
-   "provenance": "backfill_proven",
-   "symbol": "SPX",
-   "stance": "add",
-   "status": "planned",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "e47584cb4a7333386fd819935a3993df368a14366e4f4797eb81c378e9491c82",
    "extractor": "gemini-claims-0.2"
   },
   {

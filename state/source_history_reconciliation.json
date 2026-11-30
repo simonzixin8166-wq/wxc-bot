@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T21:17:01.827978+00:00",
+  "generated_at": "2026-11-30T03:39:30.320004+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -24,10 +24,10 @@
         "structured_view": 10
       },
       "2026-11": {
-        "records": 13,
+        "records": 14,
         "backfill": 1,
-        "excerpt": 13,
-        "live_or_unclassified": 12,
+        "excerpt": 14,
+        "live_or_unclassified": 13,
         "structured_view": 5
       },
       "unknown": {
@@ -68,9 +68,9 @@
         "backfill": 14
       },
       "2026-11": {
-        "records": 726,
-        "live_or_unclassified": 726,
-        "excerpt": 726,
+        "records": 729,
+        "live_or_unclassified": 729,
+        "excerpt": 729,
         "structured_view": 34
       }
     },
@@ -197,9 +197,9 @@
         "structured_view": 7
       },
       "2026-11": {
-        "records": 965,
-        "live_or_unclassified": 965,
-        "excerpt": 965,
+        "records": 970,
+        "live_or_unclassified": 970,
+        "excerpt": 970,
         "structured_view": 29
       }
     },
@@ -258,7 +258,7 @@
       "kinds": [
         "blog"
       ],
-      "records": 68,
+      "records": 69,
       "first_month": "2026-08",
       "last_month": "2026-11",
       "watched_forum_author": false,
@@ -278,13 +278,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 1932,
+      "records": 1935,
       "first_month": "2026-07",
       "last_month": "2026-11",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1179,
-        "in_feed": 1930,
+        "in_feed": 1933,
         "seen_not_in_feed": 0,
         "seen_not_in_feed_examples": [],
         "reason": null
@@ -387,13 +387,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 2021,
+      "records": 2026,
       "first_month": "2026-09",
       "last_month": "2026-11",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1063,
-        "in_feed": 2020,
+        "in_feed": 2025,
         "seen_not_in_feed": 79,
         "seen_not_in_feed_examples": [
           "112259",
@@ -468,10 +468,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 4917,
+    "records": 4926,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 2772
+      "excerpt": 2781
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"
