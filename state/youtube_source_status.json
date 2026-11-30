@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-11-30T03:25:49Z",
+  "generated_at": "2026-11-30T15:20:51Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -94,14 +94,14 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "S1B9R_83-8c",
+      "previous_anchor_video_id": "CoWVQCNJTJ0",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "S1B9R_83-8c",
-        "title": "America Is Under Attack",
-        "url": "https://www.youtube.com/watch?v=S1B9R_83-8c",
+        "video_id": "CoWVQCNJTJ0",
+        "title": "The Crash Is The Plan",
+        "url": "https://www.youtube.com/watch?v=CoWVQCNJTJ0",
         "published_at": "",
         "rss_status": "ok",
         "flat_metadata_keys": [
@@ -121,8 +121,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 98,
-  "pending_total": 98,
+  "content_backlog_after_run": 99,
+  "pending_total": 99,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
@@ -170,6 +170,14 @@
       "pending_reason": "missing_learning_text"
     },
     {
+      "author": "Andrei Jikh",
+      "video_id": "CoWVQCNJTJ0",
+      "title": "The Crash Is The Plan",
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "awaiting_publication_date"
+    },
+    {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "lzEklzBnx_o",
       "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
@@ -178,20 +186,9 @@
       "pending_reason": "awaiting_publication_date"
     },
     {
-      "author": "Andrei Jikh",
-      "video_id": "87NzxCEUQlw",
-      "title": "China Just Shut Down Gold Trading",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
       "author": "老李玩钱",
-      "video_id": "8uy8c4S2BW4",
-      "title": "英伟达财报渡劫！依然长期看好",
+      "video_id": "B9E1AdBLM24",
+      "title": "我对当前美股行情的一些思考！答疑：MU, INTC, SNDK, RKLB还能追吗",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -204,7 +201,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 98,
+    "provider_waiting_pending": 99,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
