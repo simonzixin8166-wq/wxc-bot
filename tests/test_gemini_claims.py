@@ -9,6 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 os.environ["DATA_DIR"] = tempfile.mkdtemp()
 os.environ["GEMINI_API_KEY"] = "k"
 os.environ["GEMINI_CLAIMS_PAUSE"] = "0"
+os.environ.setdefault("GEMINI_CLAIMS_RULES_V03", "0")  # TEST BRANCH: tests run with v0.3 off
 import gemini_claims as gc  # noqa: E402
 
 gc.PAUSE = 0
