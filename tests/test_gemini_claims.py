@@ -207,3 +207,25 @@ except SystemExit as e:
 assert "--offset $OFFSET" in wfc and "format('-o{0}', inputs.offset)" in wfc
 print("PASS spot check: --offset selects the next slice on forum_dev only")
 
+
+# rules v0.3 (2026-11-30): off by default; when on, a label needs a verbatim quote from the text the model saw
+import importlib
+import gemini_claims as _g0
+assert _g0.RULES_V03 is False and "{v03}" not in _g0.PROMPT.replace("{v03}", "")
+assert _g0.quote_ok("Sold NBIS Jan 100", "x Sold  NBIS jan 100 for 14") and not _g0.quote_ok("bought NBIS", "Sold NBIS Jan 100")
+assert not _g0.quote_ok("", "anything") and not _g0.quote_ok("a" * 61, "a" * 80)
+os.environ["GEMINI_CLAIMS_RULES_V03"] = "1"
+_g = importlib.reload(_g0)
+lab = {"symbol": "NBIS", "stance": "bullish", "status": "executed", "instrument": "sell_put"}
+ok, d = _g.clean({"labels": [dict(lab, quote="Sold NBIS Jan 100")]}, "Sold NBIS Jan 100 for 14")
+assert len(ok["labels"]) == 1 and d == 0
+bad, d = _g.clean({"labels": [dict(lab, quote="NBIS is great")], "note": None}, "Sold NBIS Jan 100 for 14")
+assert bad["labels"] == [] and d == 1
+none, d = _g.clean({"labels": [lab]}, "Sold NBIS Jan 100 for 14")
+assert none["labels"] == [] and d == 1
+same, d = _g.clean({"labels": [lab]})                                    # no source given: schema check only
+assert len(same["labels"]) == 1
+assert "Extra rules (v0.3)" in _g.FORUM_PROMPT.replace("{v03}", _g.V03_RULES)
+os.environ.pop("GEMINI_CLAIMS_RULES_V03")
+importlib.reload(_g0)
+print("PASS rules v0.3: off by default; quote must appear verbatim in the source, else the label is dropped")

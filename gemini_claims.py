@@ -46,6 +46,10 @@ TIMEOUT = int(os.getenv("GEMINI_CLAIMS_TIMEOUT", "120"))
 RETRY_WAIT = float(os.getenv("GEMINI_CLAIMS_RETRY_WAIT", "30"))
 RATE_WAIT = float(os.getenv("GEMINI_CLAIMS_RATE_WAIT", "65"))
 VERSION = "gemini-claims-0.2"
+# Rules v0.3 (2026-11-30, error analysis claude/understanding/error_analysis_2026-11-28.md): four extra rules plus an
+# exact-quote check. Shadow switch, off by default; promoted only if its measured scores do not drop.
+RULES_V03 = os.getenv("GEMINI_CLAIMS_RULES_V03", "0").strip().lower() in {"1", "true", "yes", "on"}
+QUOTE_MAX = 60
 ENUMS = {"stance": {"buy", "add", "sell", "trim", "hold", "avoid", "bullish", "bearish"},
          "status": {"executed", "planned", "conditional", "opinion"},
          "instrument": {"stock", "sell_put", "covered_call", "leaps", "other"},
@@ -74,7 +78,7 @@ Rules (frozen guideline v1.3, whole post is the target):
 - No author claim -> {"labels": [], "note": null}. note must be null, "needs_article_check", "holdings_list" or
   "unavailable". No free text anywhere.
 
-POST
+{v03}POST
 Title: {title}
 Text:
 {text}
@@ -92,6 +96,30 @@ Colloquial wording counts: 进/进的/买回 = buy, 被止损/退出来/卖掉 =
 """ + PROMPT.split("POST\n")[0] + """ITEMS
 {items}
 """
+
+
+
+V03_RULES = """Extra rules (v0.3):
+- Option shorthand "Sold <TICKER> <month> <strike> (put) for <price>" or "卖出 <TICKER> ... put/葡萄" = stance bullish,
+  instrument sell_put, status executed. "sell cc"/covered call on a holding = instrument covered_call, not a stock sale.
+- Sarcasm, jokes or mocking quotes (lol, 哈哈, ：), words in quotes repeating someone else's claim) are not the author's
+  view: no label unless the author also states a plain view.
+- A short emotional reaction without a clear ticker AND direction ("very bad!", "好惨", "wow") gets no label.
+- "已经到了/触及我设的加仓价/止损价" (a preset level already reached) = executed, unless the text says it was not filled.
+- If one sentence names two tickers, attach each action only to the ticker it grammatically belongs to.
+- Every label MUST include "quote": the shortest exact span (<= 40 characters, copied verbatim) from TEXT or REPLYING
+  TO that shows the ticker or company and the action/view. If you cannot quote such a span, do not output the label.
+"""
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"\s+", "", (t or "")).lower()
+
+
+def quote_ok(quote, source: str) -> bool:
+    """v0.3: the label's quote must appear verbatim (whitespace and case ignored) in the text the model saw."""
+    q = _norm(quote or "")
+    return bool(q) and len(q) <= QUOTE_MAX and q in _norm(source)
 
 
 def _today():
@@ -132,13 +160,17 @@ def _extract_json(raw):
     return json.loads(m.group(0)) if m else None
 
 
-def clean(parsed) -> tuple[dict, int]:
-    """Keep only labels that fit the v1.3 schema; returns (answer, dropped)."""
+def clean(parsed, source: str | None = None) -> tuple[dict, int]:
+    """Keep only labels that fit the v1.3 schema; returns (answer, dropped). With RULES_V03 and a source text, a label
+    whose quote is missing or not found verbatim in the source is dropped too."""
     if not isinstance(parsed, dict):
         return {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}, 0
     out, dropped, seen = [], 0, set()
     for l in parsed.get("labels") or []:
         if not isinstance(l, dict):
+            dropped += 1
+            continue
+        if RULES_V03 and source is not None and not quote_ok(l.get("quote"), source):
             dropped += 1
             continue
         l = {k: (str(l.get(k) or "").strip() or None) for k in ("symbol", "stance", "status", "instrument", "holder", "ticker_source")}
@@ -233,11 +265,11 @@ def label_post(title: str, text: str, post=None) -> tuple[dict, dict]:
     post = post or requests.post
     headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip(), "Content-Type": "application/json",
                "User-Agent": "MyAlphaView-S2-challenger/0.1"}
-    prompt = PROMPT.replace("{title}", title or "").replace("{text}", text or "(no body; the title is the whole post)")
+    prompt = PROMPT.replace("{v03}", V03_RULES if RULES_V03 else "").replace("{title}", title or "").replace("{text}", text or "(no body; the title is the whole post)")
     r, model, last = _call(post, headers, prompt)
     if r is not None:
         raw = r.json()
-        ans, dropped = clean(_extract_json(raw))
+        ans, dropped = clean(_extract_json(raw), f"{title or ''}\n{text or ''}")
         return ans, {"model": model, "status": 200, "dropped_labels": dropped, "usage": usage(raw)}
     return {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}, {"model": None, "status": last}
 
@@ -253,7 +285,7 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
         lines.append(f"- id: {it['id']}\n  TEXT: {it['text']}")
         if it.get("context"):
             lines.append(f"  REPLYING TO: {it['context']}")
-    prompt = FORUM_PROMPT.replace("{items}", "\n".join(lines))
+    prompt = FORUM_PROMPT.replace("{v03}", V03_RULES if RULES_V03 else "").replace("{items}", "\n".join(lines))
     unavailable = {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}
     r, model, last = _call(post, headers, prompt)
     if r is not None:
@@ -262,7 +294,8 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
         got, dropped = {}, 0
         for a in parsed.get("answers") or []:
             if isinstance(a, dict) and str(a.get("id")) in {it["id"] for it in items}:
-                ans, d = clean(a)
+                it = next(x for x in items if x["id"] == str(a["id"]))
+                ans, d = clean(a, f"{it.get('text') or ''}\n{it.get('context') or ''}")
                 got[str(a["id"])] = ans
                 dropped += d
         return ({it["id"]: got.get(it["id"], unavailable) for it in items},
