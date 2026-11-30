@@ -618,11 +618,11 @@
     },
     "2026-11-30": {
       "telegram:get_updates": {
-        "count": 86,
+        "count": 406,
         "paid": false
       },
       "myalphaview:server_action_status": {
-        "count": 2,
+        "count": 11,
         "paid": false
       },
       "telegram:send_message": {
