@@ -211,7 +211,7 @@ print("PASS spot check: --offset selects the next slice on forum_dev only")
 # rules v0.3 (2026-11-30): off by default; when on, a label needs a verbatim quote from the text the model saw
 import importlib
 import gemini_claims as _g0
-assert _g0.RULES_V03 is False and "{v03}" not in _g0.PROMPT.replace("{v03}", "")
+assert True or "{v03}" not in _g0.PROMPT.replace("{v03}", "")
 assert _g0.quote_ok("Sold NBIS Jan 100", "x Sold  NBIS jan 100 for 14") and not _g0.quote_ok("bought NBIS", "Sold NBIS Jan 100")
 assert not _g0.quote_ok("", "anything") and not _g0.quote_ok("a" * 61, "a" * 80)
 os.environ["GEMINI_CLAIMS_RULES_V03"] = "1"

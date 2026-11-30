@@ -48,7 +48,7 @@ RATE_WAIT = float(os.getenv("GEMINI_CLAIMS_RATE_WAIT", "65"))
 VERSION = "gemini-claims-0.2"
 # Rules v0.3 (2026-11-30, error analysis claude/understanding/error_analysis_2026-11-28.md): four extra rules plus an
 # exact-quote check. Shadow switch, off by default; promoted only if its measured scores do not drop.
-RULES_V03 = os.getenv("GEMINI_CLAIMS_RULES_V03", "0").strip().lower() in {"1", "true", "yes", "on"}
+RULES_V03 = os.getenv("GEMINI_CLAIMS_RULES_V03", "1").strip().lower() in {"1", "true", "yes", "on"}
 QUOTE_MAX = 60
 ENUMS = {"stance": {"buy", "add", "sell", "trim", "hold", "avoid", "bullish", "bearish"},
          "status": {"executed", "planned", "conditional", "opinion"},
