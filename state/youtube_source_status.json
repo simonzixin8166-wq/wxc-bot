@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-11-30T15:20:51Z",
+  "generated_at": "2026-12-01T06:50:23Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,19 +19,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "lzEklzBnx_o",
+      "previous_anchor_video_id": "NjscSlMhaVE",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "lzEklzBnx_o",
-        "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
-        "url": "https://www.youtube.com/watch?v=lzEklzBnx_o",
-        "published_at": "",
+        "video_id": "NjscSlMhaVE",
+        "title": "美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、GOOG、AMZN、TSLA！",
+        "url": "https://www.youtube.com/watch?v=NjscSlMhaVE",
+        "published_at": "2026-12-01",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -56,15 +57,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "wHuinaIIt7c",
+      "previous_anchor_video_id": "iZCWYkTOWhc",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "wHuinaIIt7c",
-        "title": "英伟达财报落地！后续看法及操作建议",
-        "url": "https://www.youtube.com/watch?v=wHuinaIIt7c",
-        "published_at": "2026-11-18",
+        "video_id": "iZCWYkTOWhc",
+        "title": "3支ETF攻守兼备！现在可买入布局，长期稳定盈利",
+        "url": "https://www.youtube.com/watch?v=iZCWYkTOWhc",
+        "published_at": "2026-12-01",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -94,19 +95,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "CoWVQCNJTJ0",
+      "previous_anchor_video_id": "zzKlEGCLXvc",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "CoWVQCNJTJ0",
-        "title": "The Crash Is The Plan",
-        "url": "https://www.youtube.com/watch?v=CoWVQCNJTJ0",
-        "published_at": "",
+        "video_id": "zzKlEGCLXvc",
+        "title": "The AI Crisis Ends With A New System",
+        "url": "https://www.youtube.com/watch?v=zzKlEGCLXvc",
+        "published_at": "2026-11-30",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -121,8 +123,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 99,
-  "pending_total": 99,
+  "content_backlog_after_run": 101,
+  "pending_total": 101,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
@@ -136,6 +138,28 @@
   "historical_backlog_total": 65,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "NjscSlMhaVE",
+      "title": "美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、GOOG、AMZN、TSLA！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "老李玩钱",
+      "video_id": "iZCWYkTOWhc",
+      "title": "3支ETF攻守兼备！现在可买入布局，长期稳定盈利",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "aa5ps8bjF1o",
@@ -176,32 +200,13 @@
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "lzEklzBnx_o",
-      "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "awaiting_publication_date"
-    },
-    {
-      "author": "老李玩钱",
-      "video_id": "B9E1AdBLM24",
-      "title": "我对当前美股行情的一些思考！答疑：MU, INTC, SNDK, RKLB还能追吗",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 99,
+    "provider_waiting_pending": 101,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
