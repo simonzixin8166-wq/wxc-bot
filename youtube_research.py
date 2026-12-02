@@ -46,6 +46,18 @@ CHANNELS=[
 ]
 
 RECENT_DAYS=int(os.getenv("YOUTUBE_RECENT_DAYS","7"))
+# Owner 2026-12-02 (option A): while Gemini video calls are paused, a pending video whose transcript has failed
+# RETRY_CAP times stops being re-requested from the third-party transcript site. The record stays in pending
+# (nothing deleted); it becomes eligible again as soon as GEMINI_VIDEO_RUN_CAP > 0.
+RETRY_CAP=int(os.getenv("YOUTUBE_PENDING_RETRY_CAP","10"))
+
+
+def _retry_capped(prior:dict|None, video_run_cap:int|None=None)->bool:
+    if not prior:
+        return False
+    cap=int(os.getenv("GEMINI_VIDEO_RUN_CAP","2")) if video_run_cap is None else video_run_cap
+    return (cap<=0 and int(prior.get("retry_count") or 0)>=RETRY_CAP
+            and str(prior.get("last_quality") or "Q5").upper() in {"Q5",""})
 
 
 def _is_recent(published:str, now:datetime|None=None)->bool:
@@ -664,8 +676,9 @@ def collect(
 
     # Processing limit is only a per-run resource budget. The full queue was
     # already persisted above, so items beyond this batch remain durable.
-    work_items=list(work.items())
     owner_subs=_owner_summaries()
+    retry_capped=[vid for vid,(_,_,prior,_) in work.items() if vid not in owner_subs and _retry_capped(prior)]
+    work_items=[kv for kv in work.items() if kv[0] not in set(retry_capped)]
     work_items.sort(key=lambda kv:(
         0 if kv[0] in owner_subs else 1,
         0 if kv[1][3] is False else 1,
@@ -833,6 +846,7 @@ def collect(
         "content_work_budget":MAX_CONTENT_WORK_PER_RUN,
         "content_backlog_after_run":len(pending_rows),
         "pending_total":len(pending_rows),
+        "pending_retry_capped":len(retry_capped),
         "historical_demoted_from_pending":len(historical_demoted),
         "admitted_from_pending":admitted_from_pending,
         "nonforward_timestamp_unknown_admitted":sum(1 for x in appended if x.get("admission")=="research_feed_nonforward_timestamp_unknown"),
