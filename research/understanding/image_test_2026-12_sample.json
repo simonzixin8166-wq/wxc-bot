@@ -1,0 +1,188 @@
+{
+ "version": "owner-image-test-2026-12",
+ "seed": 20261202,
+ "method": "rows of state/owner_image_index.jsonl sorted by sha256, random.Random(seed).sample(rows, 20)",
+ "population": 70,
+ "items": [
+  {
+   "n": 1,
+   "sha256": "4f5b808d56dd0da36ebdbf4ae630bbc023f9b30a727a6c541b1ce0263eefa478",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/4f5b808d56dd0da36ebdbf4ae630bbc023f9b30a727a6c541b1ce0263eefa478.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261123_126643_三心三意_bogbog_Trump.md"
+   ]
+  },
+  {
+   "n": 2,
+   "sha256": "9554037a56a4192e925cd24903e259b89ff30edee408daeaef78e128002c2491",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/9554037a56a4192e925cd24903e259b89ff30edee408daeaef78e128002c2491.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261130_127795_三心三意_bogbog_谷歌的表现可圈可点！.md"
+   ]
+  },
+  {
+   "n": 3,
+   "sha256": "0d11e193782697cf773b66811aa170c34fb16bce4ca3456ef4ca02f25d5addfe",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/0d11e193782697cf773b66811aa170c34fb16bce4ca3456ef4ca02f25d5addfe.png",
+   "referenced_in": [
+    "cfzh_topics/20261201_128019_三心三意_bogbog_娱乐选股，轻松一下吧。_DIS，_M，_O，P，_Q，_R，_S，_U，_V，_W，_Z.md"
+   ]
+  },
+  {
+   "n": 4,
+   "sha256": "3e2855802449ba7b12e24eae0199b25c9eb6333d634dea01357f6863720abacf",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/3e2855802449ba7b12e24eae0199b25c9eb6333d634dea01357f6863720abacf.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261123_126613_dindindon_11_23_标普五百_感恩佳节素描.md"
+   ]
+  },
+  {
+   "n": 5,
+   "sha256": "e60108d34f60cbb8cb2fb6c80600aaa24c821509e9fcf026391140ab69c9b113",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/e60108d34f60cbb8cb2fb6c80600aaa24c821509e9fcf026391140ab69c9b113.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261126_127400_三心三意_祝大家感恩节快乐！分享Sedona美丽的早晨，让神的灵气朝晖照亮前方.md"
+   ]
+  },
+  {
+   "n": 6,
+   "sha256": "752c0a5dfca889f3945ed05aec0d083b9f0765907a57559c0ba484fe426d9ce9",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/752c0a5dfca889f3945ed05aec0d083b9f0765907a57559c0ba484fe426d9ce9.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261119_125485_三心三意_bogbog_黄在考虑建一个新的半导体公司。大家怎么看？.md"
+   ]
+  },
+  {
+   "n": 7,
+   "sha256": "ee6373c8974dac223c669b98508c0e2a9a457eeb41e4cb983d5e11c4fe545014",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/ee6373c8974dac223c669b98508c0e2a9a457eeb41e4cb983d5e11c4fe545014.png",
+   "referenced_in": [
+    "cfzh_topics/20261201_128019_三心三意_bogbog_娱乐选股，轻松一下吧。_DIS，_M，_O，P，_Q，_R，_S，_U，_V，_W，_Z.md"
+   ]
+  },
+  {
+   "n": 8,
+   "sha256": "044cfd4d16d44bd6f31617923c8fb0a88475f56a1342752644ba5672e6ce7978",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/044cfd4d16d44bd6f31617923c8fb0a88475f56a1342752644ba5672e6ce7978.png",
+   "referenced_in": [
+    "cfzh_topics/20261123_126484_bogbog_图显NVDA的两次买入：.md"
+   ]
+  },
+  {
+   "n": 9,
+   "sha256": "46b0450b902e79a3c108da33307d329c346ca2b27c727a69763ccc9beacbd237",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/46b0450b902e79a3c108da33307d329c346ca2b27c727a69763ccc9beacbd237.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261125_127083_三心三意_bogbog_原来不少人怀疑ANT上市的时候，就是AI股大跌之时，看来是坐实啦。.md"
+   ]
+  },
+  {
+   "n": 10,
+   "sha256": "e48d766b3d59681b283874441db573cb38cc04cf8ffc115738e7a3218d3b9b32",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/e48d766b3d59681b283874441db573cb38cc04cf8ffc115738e7a3218d3b9b32.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261123_126775_三心三意_bogbog_机构应该是周五提前知道Jensen_有可能回归了.md"
+   ]
+  },
+  {
+   "n": 11,
+   "sha256": "86f2c4c2bff1b751b510c5abe2e45fa813a6f9b09560ade2aa48b970f05986ed",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/86f2c4c2bff1b751b510c5abe2e45fa813a6f9b09560ade2aa48b970f05986ed.png",
+   "referenced_in": [
+    "cfzh_topics/20261201_128019_三心三意_bogbog_娱乐选股，轻松一下吧。_DIS，_M，_O，P，_Q，_R，_S，_U，_V，_W，_Z.md"
+   ]
+  },
+  {
+   "n": 12,
+   "sha256": "0d4e780b4a50b391f11bce50b27f5a84f8c90a4e47a659b7be5db58ecae65bab",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/0d4e780b4a50b391f11bce50b27f5a84f8c90a4e47a659b7be5db58ecae65bab.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261125_127128_三心三意_bogbog_usd_和_soxl_选哪个？_soxl太暴力，但usd为什么今天反弹不那么强？.md"
+   ]
+  },
+  {
+   "n": 13,
+   "sha256": "cd190acf6f2af3a43b202e4f192f907dd1ded5b0a38bbc21091d9a6d37de553b",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/cd190acf6f2af3a43b202e4f192f907dd1ded5b0a38bbc21091d9a6d37de553b.png",
+   "referenced_in": [
+    "cfzh_topics/20261201_128019_三心三意_bogbog_娱乐选股，轻松一下吧。_DIS，_M，_O，P，_Q，_R，_S，_U，_V，_W，_Z.md"
+   ]
+  },
+  {
+   "n": 14,
+   "sha256": "faca951bb9250473353a2a907073076d5b8d2970d25a5db5b5abaadf99503697",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/faca951bb9250473353a2a907073076d5b8d2970d25a5db5b5abaadf99503697.png",
+   "referenced_in": [
+    "cfzh_topics/20261123_126691_三心三意_半导体板块，从PMO_indicator看，这是5年来出现的第三次_“buy_dips”的机会。供参.md"
+   ]
+  },
+  {
+   "n": 15,
+   "sha256": "98347e9918d97347e6f2157114f7e851d755f376127cae79bc12004835d18c38",
+   "ext": "png",
+   "textpack_path": "s2_v5_textpack/G_owner_images/98347e9918d97347e6f2157114f7e851d755f376127cae79bc12004835d18c38.png",
+   "referenced_in": [
+    "cfzh_topics/20261125_127227_三心三意_bogbog_SPCX_虽然没有按期待向上突破50天均线，但今天的表现可圈可点：.md"
+   ]
+  },
+  {
+   "n": 16,
+   "sha256": "23a288189f6ba485566df7bc3fc2d85721b37a329f8b1b8fc763e685ddb34699",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/23a288189f6ba485566df7bc3fc2d85721b37a329f8b1b8fc763e685ddb34699.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261125_127227_三心三意_bogbog_SPCX_虽然没有按期待向上突破50天均线，但今天的表现可圈可点：.md"
+   ]
+  },
+  {
+   "n": 17,
+   "sha256": "db1ddbb1a5bf82ffe0e760645b36a9690faab51604e45502497ed3eb23125f4f",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/db1ddbb1a5bf82ffe0e760645b36a9690faab51604e45502497ed3eb23125f4f.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261120_125878_bogbog_烤火鸡，——.md"
+   ]
+  },
+  {
+   "n": 18,
+   "sha256": "11ed9a97df07c2c21b4eb4e9ef058665ddac0c8f05e45746bd5085644939c225",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/11ed9a97df07c2c21b4eb4e9ef058665ddac0c8f05e45746bd5085644939c225.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261124_126867_三心三意_盘前季报结果汇总：.md"
+   ]
+  },
+  {
+   "n": 19,
+   "sha256": "e06d08740c2b0651b27f73171ad6cca0a5dcc22b5637a07640c41df1cef8005e",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/e06d08740c2b0651b27f73171ad6cca0a5dcc22b5637a07640c41df1cef8005e.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261120_125637_三心三意_bogbog_nbis竟然来到了90.md"
+   ]
+  },
+  {
+   "n": 20,
+   "sha256": "ca2a1774c928b00a603148e402a425c6bf6e01afca453055255b4d1bdb1d34f8",
+   "ext": "jpg",
+   "textpack_path": "s2_v5_textpack/G_owner_images/ca2a1774c928b00a603148e402a425c6bf6e01afca453055255b4d1bdb1d34f8.jpg",
+   "referenced_in": [
+    "cfzh_topics/20261126_127400_三心三意_祝大家感恩节快乐！分享Sedona美丽的早晨，让神的灵气朝晖照亮前方.md"
+   ]
+  }
+ ]
+}
