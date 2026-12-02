@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T11:56:54+00:00",
- "records": 5115,
+ "generated_at": "2026-12-02T17:45:36+00:00",
+ "records": 5116,
  "excluded": 28,
  "flag_counts": {
   "invalid_transcript": 28
@@ -14,7 +14,7 @@
   "near_publication_observed": 3044,
   "backfill_proven": 1651,
   "delayed_capture": 374,
-  "unprovable": 46
+  "unprovable": 47
  },
  "policy": "overlay only; feed/raw files unchanged; near_publication_observed ≠ real-time lock",
  "records_flags": {
@@ -35877,6 +35877,13 @@
    "exclude": false,
    "provenance": "near_publication_observed",
    "first_git_seen": "2026-12-02T11:46:50Z",
+   "published_at_timezone": "unknown"
+  },
+  "433b0064711b4c5462ab": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
    "published_at_timezone": "unknown"
   }
  }

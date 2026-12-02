@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T11:56:54+00:00",
- "records": 5115,
+ "generated_at": "2026-12-02T17:45:36+00:00",
+ "records": 5116,
  "without_recorded_provenance": 1253,
  "derived_for_unrecorded": {
   "near_publication_observed": 350,
@@ -56500,6 +56500,17 @@
    "first_git_commit": "6bcab2cbd144bbebfd7c9c403441c625707cc6ba",
    "gap_hours": 25.3,
    "derived_provenance": "near_publication_observed"
+  },
+  {
+   "id": "433b0064711b4c5462ab",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-02",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
   }
  ]
 }
