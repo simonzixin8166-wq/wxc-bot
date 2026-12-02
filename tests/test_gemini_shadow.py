@@ -154,9 +154,9 @@ _recs = [
 ]
 _old = _gs.SHADOW_FROM
 _gs.SHADOW_FROM = "2026-11-17"
-assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-02")] == ["o1"]
-assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-03")] == ["o1", "s2", "s1"]
-assert [r["id"] for r in _gs.backfill_eligible(_recs, {"o1"}, "2026-12-03")] == ["s2", "s1"]
+assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-05")] == ["o1"]
+assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-06")] == ["o1", "s2", "s1"]
+assert [r["id"] for r in _gs.backfill_eligible(_recs, {"o1"}, "2026-12-06")] == ["s2", "s1"]
 assert _gs.prov(_recs[1]) == "scraped_forum" and _gs.prov(_recs[2]) == "scraped_blog" and _gs.prov(_recs[3]) is None
 _gs.SHADOW_FROM = _old
-print("PASS shadow backfill: October scraped forum/blog after the Owner backlog, from 2026-12-03 only")
+print("PASS shadow backfill: October scraped forum/blog after the Owner backlog, from 2026-12-06 only (Owner 12/2)")
