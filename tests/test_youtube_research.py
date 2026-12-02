@@ -340,3 +340,13 @@ assert yt._pending_is_historical({
     "first_discovered_at":TODAY+"T12:00:00Z",
 }) is False
 print("PASS YouTube historical-vs-forward pending chronology gate")
+
+# Owner 2026-12-02 (option A): retry cap while Gemini video calls are paused
+assert yt._retry_capped({"retry_count": 10, "last_quality": "Q5"}, video_run_cap=0)
+assert not yt._retry_capped({"retry_count": 9, "last_quality": "Q5"}, video_run_cap=0)
+assert not yt._retry_capped({"retry_count": 30, "last_quality": "Q5"}, video_run_cap=1), "Gemini video on -> retry again"
+assert not yt._retry_capped({"retry_count": 30, "last_quality": "Q2"}, video_run_cap=0), "usable text is never capped"
+assert not yt._retry_capped(None, video_run_cap=0), "new videos are never capped"
+src = (Path(__file__).resolve().parents[1] / "youtube_research.py").read_text(encoding="utf-8")
+assert '"pending_retry_capped"' in src and "next_pending=dict(pending)" in src  # capped rows stay in pending
+print("PASS pending retry cap (Gemini video paused only; records kept)")
