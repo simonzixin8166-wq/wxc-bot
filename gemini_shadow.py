@@ -64,7 +64,8 @@ POS = {"buy", "add", "bullish", "hold"}
 # collector gathered itself before Wenxuecity was paused (2,751 forum posts + 67 blog posts that only ce-4 ever read).
 # They come strictly after the Owner backlog, use only backfill calls, and start on SCRAPED_FROM_DAY so the 12/2 image
 # test keeps its quota.
-SCRAPED_FROM_DAY = os.getenv("GEMINI_SCRAPED_BACKFILL_FROM", "2026-12-03")
+# Owner 2026-12-02 ("同意"): moved from 12/03 to 12/06 so the image test (6/20 answered on 12/2) can finish first.
+SCRAPED_FROM_DAY = os.getenv("GEMINI_SCRAPED_BACKFILL_FROM", "2026-12-06")
 SCRAPED = {"forum": "scraped_forum", "blog": "scraped_blog"}
 
 
