@@ -1,0 +1,63 @@
+name: gemini-image-test
+
+# Owner image understanding test (Owner 2026-12-02): 20 fixed images (seed 20261202) from the private textpack,
+# one Gemini free-tier call each, scored against Claude's blind labels. Manual only; read-only (no commit, no feed
+# write, production_use=false). The report artifact holds labels and counts only, never image bytes.
+# Run after the 08:05 UTC gemini-shadow run; the scraped backlog starts 2026-12-03, so 12/2's leftover quota is free.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "first N images only, for a trial (empty = all 20)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gemini-image-test
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: PYTHONPATH=. python tests/test_owner_image_test.py
+      - name: Label 20 images with Gemini and score
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TEXTPACK_TOKEN: ${{ secrets.TEXTPACK_TOKEN }}
+          TEXTPACK_REPO: simonzixin8166-wq/myalpha-s2-textpack
+          DATA_DIR: /tmp/gemini_state
+          GEMINI_CLAIMS_TIMEOUT: "180"
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          if [ -n "$LIMIT" ]; then python owner_image_test.py --limit "$LIMIT"; else python owner_image_test.py; fi
+      - name: Summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          p = "diagnostics/image_test_2026-12.json"
+          if not os.path.exists(p):
+              print("no report"); raise SystemExit
+          d = json.load(open(p))
+          print("## Owner image test (20 images, seed 20261202)\n")
+          print(f"- summary `{json.dumps(d['summary'])}`")
+          bad = {n: r for n, r in d["per_image"].items() if not r.get("correct")}
+          print(f"- not correct: `{json.dumps(bad)}`")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gemini-image-test-2026-12
+          path: diagnostics/image_test_2026-12.json
+          retention-days: 90
