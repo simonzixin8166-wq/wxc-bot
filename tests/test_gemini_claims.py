@@ -207,3 +207,17 @@ except SystemExit as e:
 assert "--offset $OFFSET" in wfc and "format('-o{0}', inputs.offset)" in wfc
 print("PASS spot check: --offset selects the next slice on forum_dev only")
 
+
+# Hard-case / verified-example set v1 (2026-12-02): dev material for the December self-improvement loop.
+# Never contains a frozen-test post, never stores text (ids + labels only), every row comes from an audited batch.
+_HC = Path(__file__).resolve().parents[1] / "research" / "understanding" / "hard_cases_v1.jsonl"
+_hc = [json.loads(x) for x in _HC.read_text(encoding="utf-8").splitlines() if x.strip()]
+_frozen = {json.loads(x)["post_id"] for x in (_HC.parents[1] / "forum" / "claims_gold_forum_test_v1.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()}
+assert _hc and not [r for r in _hc if r["source_entry_key"] in _frozen], "frozen test posts must never become examples"
+assert len({r["record_id"] for r in _hc}) == len(_hc)
+_allowed = {"record_id", "source_entry_key", "kind", "error_type", "model_labels", "gold_labels", "gold_scope", "hint",
+            "audited_by", "audit_batch", "set"}
+assert all(set(r) == _allowed and r["set"] == "dev_hard_cases_v1" and r["kind"] in ("hard_case", "verified_example") for r in _hc)
+assert all(r["error_type"] and r["hint"] for r in _hc if r["kind"] == "hard_case")
+print(f"PASS hard-case set v1: {sum(r['kind'] == 'hard_case' for r in _hc)} hard cases, "
+      f"{sum(r['kind'] == 'verified_example' for r in _hc)} verified examples, no frozen-test post, no text")
