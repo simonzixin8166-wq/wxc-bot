@@ -17,6 +17,11 @@ Score per image (all four must hold for the image to count as correct):
 
   python owner_image_test.py --out diagnostics/image_test_2026-12.json [--limit 3]
   python owner_image_test.py --score-only diagnostics/image_test_2026-12.json   # re-score a report, no calls
+  python owner_image_test.py --resume prev/image_test_2026-12.json   # keep earlier answers, call only the rest
+
+Resume (12/2: the first run answered 6/20 before the free tier stopped): answers of an earlier report are kept and only
+images without an answer are sent, so the free-tier quota of several days adds up to one 20-image measurement.
+Each image prints one log line (n, status, model, correct): numbers and labels only, never image content.
 """
 from __future__ import annotations
 
@@ -197,6 +202,7 @@ def main(argv=None) -> int:
     ap.add_argument("--out", default="diagnostics/image_test_2026-12.json")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--score-only", default="")
+    ap.add_argument("--resume", default="", help="earlier report: keep its answers, call only the missing images")
     a = ap.parse_args(argv)
     gold = load_gold()
     if a.score_only:
@@ -205,8 +211,14 @@ def main(argv=None) -> int:
         Path(a.score_only).write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(json.dumps(rep["summary"], ensure_ascii=False))
         return 0
-    items = load_sample()[: a.limit or None]
-    answers, meta = {}, {}
+    answers, meta, runs = {}, {}, []
+    if a.resume and Path(a.resume).exists():
+        prev = json.loads(Path(a.resume).read_text(encoding="utf-8"))
+        answers = dict(prev.get("answers") or {})
+        meta = {n: m for n, m in (prev.get("meta") or {}).items() if n in answers}
+        runs = list(prev.get("runs") or [prev.get("run_at")])
+        print(f"resume: {len(answers)} answers kept from {a.resume}")
+    items = [it for it in load_sample() if str(it["n"]) not in answers][: a.limit or None]
     for it in items:
         img = image_bytes(it)
         if img is None:
@@ -216,14 +228,19 @@ def main(argv=None) -> int:
             ans, m = call(img, MIME.get(it["ext"], "image/png"), title_of(it))
         except RuntimeError:
             meta[str(it["n"])] = {"status": "quota"}
+            print(f"image {it['n']}: quota stop")
             break
         meta[str(it["n"])] = m
         if ans is not None:
             answers[str(it["n"])] = ans
+        ok = score_one(ans, gold[it["n"]])["correct"] if ans is not None else None
+        print(f"image {it['n']}: status={m.get('status')} model={m.get('model')} correct={ok}")
         time.sleep(gc.PAUSE)
-    rep = {"version": VERSION, "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    rep = {"version": VERSION, "run_at": now, "runs": [r for r in runs if r] + [now],
            "production_use": False, "models": gc.MODELS, "answers": answers, "meta": meta}
     rep.update(score(answers, gold))
+    rep["summary"]["pending"] = sorted(n for n in gold if str(n) not in answers)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(rep["summary"], ensure_ascii=False))

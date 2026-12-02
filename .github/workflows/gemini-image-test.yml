@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: read
+  actions: read   # only to download the previous report artifact of this workflow (resume)
 
 concurrency:
   group: gemini-image-test
@@ -31,6 +32,18 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Tests
         run: PYTHONPATH=. python tests/test_owner_image_test.py
+      - name: Fetch the previous report (resume; images already answered are not sent again)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p prev
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" --workflow gemini-image-test.yml --limit 20 --json databaseId -q '.[].databaseId'); do
+            [ "$id" = "$GITHUB_RUN_ID" ] && continue
+            if gh run download "$id" -R "$GITHUB_REPOSITORY" -n gemini-image-test-2026-12 -D prev 2>/dev/null; then
+              echo "resuming from run $id"; break
+            fi
+          done
+          ls -l prev || true
       - name: Label 20 images with Gemini and score
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -40,7 +53,7 @@ jobs:
           GEMINI_CLAIMS_TIMEOUT: "180"
           LIMIT: ${{ inputs.limit }}
         run: |
-          if [ -n "$LIMIT" ]; then python owner_image_test.py --limit "$LIMIT"; else python owner_image_test.py; fi
+          if [ -n "$LIMIT" ]; then python owner_image_test.py --resume prev/image_test_2026-12.json --limit "$LIMIT"; else python owner_image_test.py --resume prev/image_test_2026-12.json; fi
       - name: Summary
         if: always()
         run: |

@@ -69,6 +69,17 @@ try:
 except RuntimeError as e:
     assert str(e) == "quota"
 
+# resume: earlier answers are kept, only the missing images are sent
+d = Path(tempfile.mkdtemp())
+(d / "prev.json").write_text(json.dumps({"run_at": "r1", "answers": {"5": no}, "meta": {"5": {"status": 200}, "6": {"status": "quota"}}}))
+calls = []
+t.image_bytes = lambda it, get=None: b"\x89PNG"
+t.call = lambda img, mime, title, post=None: (calls.append(title) or (no, {"model": "m", "status": 200}))
+assert t.main(["--resume", str(d / "prev.json"), "--out", str(d / "out.json"), "--limit", "2"]) == 0
+rep = json.loads((d / "out.json").read_text())
+assert len(calls) == 2 and set(rep["answers"]) == {"1", "2", "5"} and rep["runs"][0] == "r1"
+assert rep["summary"]["answered"] == 3 and 5 not in rep["summary"]["pending"] and 6 in rep["summary"]["pending"]
+
 # the report never holds image bytes or base64
 src = Path(t.__file__).read_text(encoding="utf-8")
 assert "write_bytes" not in src
