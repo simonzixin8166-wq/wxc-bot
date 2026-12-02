@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-01T06:50:23Z",
+  "generated_at": "2026-12-02T06:03:54Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,15 +19,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "NjscSlMhaVE",
+      "previous_anchor_video_id": "6EEzWrJoIJc",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "NjscSlMhaVE",
-        "title": "美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、GOOG、AMZN、TSLA！",
-        "url": "https://www.youtube.com/watch?v=NjscSlMhaVE",
-        "published_at": "2026-12-01",
+        "video_id": "6EEzWrJoIJc",
+        "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
+        "url": "https://www.youtube.com/watch?v=6EEzWrJoIJc",
+        "published_at": "2026-12-02",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -101,7 +101,7 @@
       "discovery_complete": true,
       "latest": {
         "video_id": "zzKlEGCLXvc",
-        "title": "The AI Crisis Ends With A New System",
+        "title": "How They Control The Price Of Gold",
         "url": "https://www.youtube.com/watch?v=zzKlEGCLXvc",
         "published_at": "2026-11-30",
         "rss_status": "ok",
@@ -123,8 +123,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 101,
-  "pending_total": 101,
+  "content_backlog_after_run": 102,
+  "pending_total": 102,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
@@ -138,6 +138,17 @@
   "historical_backlog_total": 65,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "6EEzWrJoIJc",
+      "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "NjscSlMhaVE",
@@ -183,20 +194,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "ahHigtP50So",
-      "title": "美股 黄仁勋回归，暴涨创历史！反弹陷阱还是底部？计划内加仓一只！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
       "author": "Andrei Jikh",
       "video_id": "CoWVQCNJTJ0",
-      "title": "The Crash Is The Plan",
+      "title": "How They Control The Price Of Gold",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
@@ -206,7 +206,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 101,
+    "provider_waiting_pending": 102,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
