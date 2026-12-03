@@ -21,6 +21,9 @@ Score per image (all four must hold for the image to count as correct):
 
 Resume (12/2: the first run answered 6/20 before the free tier stopped): answers of an earlier report are kept and only
 images without an answer are sent, so the free-tier quota of several days adds up to one 20-image measurement.
+Busy server (12/3: 4 of 6 calls answered 503): a 5xx or timeout is tried once per model, never twice on the same model,
+so a busy image costs at most 2 calls instead of 4; the run then waits BUSY_WAIT before the next image and stops after
+BUSY_STOP busy images in a row (the rest of the day's quota is kept for the next run).
 Each image prints one log line (n, status, model, correct): numbers and labels only, never image content.
 """
 from __future__ import annotations
@@ -44,6 +47,8 @@ SAMPLE = ROOT / "research" / "understanding" / "image_test_2026-12_sample.json"
 GOLD = ROOT / "research" / "understanding" / "image_test_2026-12_gold.jsonl"
 VERSION = "owner-image-test-0.1"
 GATE = 0.90
+BUSY_WAIT = float(os.getenv("IMAGE_TEST_BUSY_WAIT", "180"))     # seconds after a busy (5xx / timeout) image
+BUSY_STOP = int(os.getenv("IMAGE_TEST_BUSY_STOP", "4"))         # busy images in a row before the run stops
 MIME = {"png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp", "gif": "image/gif"}
 ACTIONS = {"buy", "sell", "none"}
 ALIASES = {"SK HYNIX": "SKHYNIX", "SK-HYNIX": "SKHYNIX", "HXSCL": "SKHYNIX", "HXSCF": "SKHYNIX", "000660": "SKHYNIX",
@@ -156,10 +161,8 @@ def call(img: bytes, mime: str, title: str, post=None):
                     continue
                 if r.status_code < 500:
                     break
-            attempt += 1
-            if attempt < 2:
-                time.sleep(gc.RETRY_WAIT)
-    return None, {"model": None, "status": last}
+            break                                   # 5xx / timeout: next model, no second try on this one
+    return None, {"model": None, "status": last, "busy": not isinstance(last, int) or last >= 500}
 
 
 def _price_hit(want: float, got: list[float]) -> bool:
@@ -219,6 +222,7 @@ def main(argv=None) -> int:
         runs = list(prev.get("runs") or [prev.get("run_at")])
         print(f"resume: {len(answers)} answers kept from {a.resume}")
     items = [it for it in load_sample() if str(it["n"]) not in answers][: a.limit or None]
+    busy_run = 0
     for it in items:
         img = image_bytes(it)
         if img is None:
@@ -235,6 +239,14 @@ def main(argv=None) -> int:
             answers[str(it["n"])] = ans
         ok = score_one(ans, gold[it["n"]])["correct"] if ans is not None else None
         print(f"image {it['n']}: status={m.get('status')} model={m.get('model')} correct={ok}")
+        if m.get("busy"):
+            busy_run += 1
+            if busy_run >= BUSY_STOP:
+                print(f"busy stop: {busy_run} busy images in a row, quota kept for the next run")
+                break
+            time.sleep(BUSY_WAIT)
+            continue
+        busy_run = 0
         time.sleep(gc.PAUSE)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rep = {"version": VERSION, "run_at": now, "runs": [r for r in runs if r] + [now],

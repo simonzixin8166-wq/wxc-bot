@@ -69,6 +69,11 @@ try:
 except RuntimeError as e:
     assert str(e) == "quota"
 
+# a busy server: one call per model (2 in all), never a second try on the same model
+busy = []
+ans_b, meta_b = t.call(b"x", "image/png", "", post=lambda *a, **k: busy.append(k["json"]["model"]) or R(503))
+assert ans_b is None and meta_b["busy"] and len(busy) == len(gc.MODELS) and len(set(busy)) == len(busy)
+
 # resume: earlier answers are kept, only the missing images are sent
 d = Path(tempfile.mkdtemp())
 (d / "prev.json").write_text(json.dumps({"run_at": "r1", "answers": {"5": no}, "meta": {"5": {"status": 200}, "6": {"status": "quota"}}}))
@@ -79,6 +84,13 @@ assert t.main(["--resume", str(d / "prev.json"), "--out", str(d / "out.json"), "
 rep = json.loads((d / "out.json").read_text())
 assert len(calls) == 2 and set(rep["answers"]) == {"1", "2", "5"} and rep["runs"][0] == "r1"
 assert rep["summary"]["answered"] == 3 and 5 not in rep["summary"]["pending"] and 6 in rep["summary"]["pending"]
+
+# BUSY_STOP busy images in a row end the run
+t.BUSY_WAIT, t.BUSY_STOP = 0, 2
+seen = []
+t.call = lambda img, mime, title, post=None: (seen.append(1) or (None, {"model": None, "status": 503, "busy": True}))
+assert t.main(["--out", str(d / "busy.json")]) == 0 and len(seen) == 2
+assert json.loads((d / "busy.json").read_text())["summary"]["answered"] == 0
 
 # the report never holds image bytes or base64
 src = Path(t.__file__).read_text(encoding="utf-8")
