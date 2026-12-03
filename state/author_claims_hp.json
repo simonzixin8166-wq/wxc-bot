@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T15:50:49+00:00",
+ "generated_at": "2026-12-03T21:43:25+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 1110,
-  "ce5": 64
+  "gemini": 1081,
+  "ce5": 114
  },
  "lookback_days": 21,
- "records_scanned": 1174,
+ "records_scanned": 1195,
  "records_excluded_by_flags": 1,
  "claims": [
   {
@@ -43,40 +43,6 @@
    "price": null,
    "sentence_sha256": "7f13b032c02ae5403d939b76c32ea0b7739fc7d550d2ec85b75b70de6a8032ff",
    "extractor": "ce-5-hp"
-  },
-  {
-   "record_id": "4b0830a21affab1508ff",
-   "author": "三心三意",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/123463.html",
-   "published_at": "2026-11-12 18:00:00",
-   "first_seen": "2026-11-14T02:37:38Z",
-   "provenance": "near_publication_observed",
-   "symbol": "TSLA",
-   "stance": "bullish",
-   "status": "conditional",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "5c3b38d6e4499231f53bc774d916501dcdba9cb4ed8dc74d3b93f9532a4c5505",
-   "extractor": "gemini-claims-0.2"
-  },
-  {
-   "record_id": "77580e867d9863fb5e56",
-   "author": "bogbog",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/123466.html",
-   "published_at": "2026-11-12 18:12:00",
-   "first_seen": "2026-11-14T02:37:38Z",
-   "provenance": "near_publication_observed",
-   "symbol": "TSLA",
-   "stance": "bullish",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "d1357437a3d8aa10757c634a7c26e9bc1cea8a324500270280381de5682a74b8",
-   "extractor": "gemini-claims-0.2"
   },
   {
    "record_id": "c4a67c7fa26613c0b08f",
