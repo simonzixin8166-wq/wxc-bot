@@ -221,3 +221,39 @@ assert all(set(r) == _allowed and r["set"] == "dev_hard_cases_v1" and r["kind"] 
 assert all(r["error_type"] and r["hint"] for r in _hc if r["kind"] == "hard_case")
 print(f"PASS hard-case set v1: {sum(r['kind'] == 'hard_case' for r in _hc)} hard cases, "
       f"{sum(r['kind'] == 'verified_example' for r in _hc)} verified examples, no frozen-test post, no text")
+
+# December self-correction loop (Owner 2026-12-04): audited in-context examples, off by default
+import understanding_examples as ue  # noqa: E402
+_block, _meta = ue.build()
+assert _block.startswith("EXAMPLES") and _meta["hard"] >= 1 and _meta["good"] >= 1 and len(_block) <= ue.MAX_CHARS
+assert ue.build() == (_block, _meta), "deterministic"
+_banned = ue._ids(ue.FROZEN) | ue._ids(ue.DEV)
+_texts = ue._texts()
+assert not any(_texts.get(p) and f"- TEXT: {_texts[p][:300]}\n" in _block for p in _banned), "frozen/dev posts never become examples"
+_first = _block.split("- TEXT: ", 2)[1].split("\n  ")[0]
+_b2, _m2 = ue.build(exclude_texts=[t for t in _texts.values() if t[:300] == _first])
+assert _first not in _b2 and _m2["dropped"]["in_batch"] >= 1, "an item being labelled is never its own example"
+_seen = {}
+
+
+class _R:
+    status_code = 200
+
+    def json(self):
+        return {"outputs": [{"text": '{"answers": [{"id": "x1", "labels": []}]}'}]}
+
+
+def _fake_post(url, json=None, timeout=None, headers=None):
+    _seen["prompt"] = json["input"][0]["text"]
+    return _R()
+
+
+os.environ["GEMINI_API_KEY"] = os.environ.get("GEMINI_API_KEY") or "test-key"
+os.environ.pop("GEMINI_CLAIMS_EXAMPLES", None)
+_, _mm = gc.label_batch([{"id": "x1", "text": "FIXTURE 今天买了点 QQQ"}], post=_fake_post)
+assert "EXAMPLES" not in _seen["prompt"] and _mm.get("examples") is None, "off by default"
+os.environ["GEMINI_CLAIMS_EXAMPLES"] = "1"
+_, _mm = gc.label_batch([{"id": "x1", "text": "FIXTURE 今天买了点 QQQ"}], post=_fake_post)
+os.environ.pop("GEMINI_CLAIMS_EXAMPLES", None)
+assert _seen["prompt"].index("EXAMPLES") < _seen["prompt"].index("ITEMS\n- id: x1") and _mm["examples"]["examples"] == "hc-v1"
+print("PASS in-context examples hc-v1: off by default, no frozen/dev post, never its own example, deterministic")

@@ -254,6 +254,13 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
         if it.get("context"):
             lines.append(f"  REPLYING TO: {it['context']}")
     prompt = FORUM_PROMPT.replace("{items}", "\n".join(lines))
+    ex_meta = None
+    if os.getenv("GEMINI_CLAIMS_EXAMPLES") == "1":
+        # December self-correction loop (Owner 2026-12-04): audited examples before ITEMS; off by default
+        import understanding_examples as ue
+        block, ex_meta = ue.build(exclude_texts=[it["text"] for it in items])
+        if block:
+            prompt = prompt.replace("ITEMS\n", block + "ITEMS\n", 1)
     unavailable = {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}
     r, model, last = _call(post, headers, prompt)
     if r is not None:
@@ -267,8 +274,8 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
                 dropped += d
         return ({it["id"]: got.get(it["id"], unavailable) for it in items},
                 {"model": model, "status": 200, "dropped_labels": dropped, "missing": len(items) - len(got),
-                 "usage": usage(raw)})
-    return {it["id"]: unavailable for it in items}, {"model": None, "status": last}
+                 "usage": usage(raw), "examples": ex_meta})
+    return {it["id"]: unavailable for it in items}, {"model": None, "status": last, "examples": ex_meta}
 
 
 def load_forum_dev(which: str = "forum_dev") -> list[dict]:
