@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T06:50:53.216126+00:00",
+  "generated_at": "2026-12-04T17:01:06.476699+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
   "seen": 245,
   "stages": {
     "formal_feed_text": 45,
     "historical_backlog": 56,
-    "metadata_only": 113,
+    "metadata_only": 112,
     "pending_unprobed": 2,
-    "provider_boilerplate": 28,
+    "provider_boilerplate": 29,
     "transcript_readable": 1
   },
   "stages_sum_equals_seen": true,
@@ -21,8 +21,8 @@
   },
   "by_author": {
     "Andrei Jikh": {
-      "provider_boilerplate": 28,
-      "metadata_only": 31,
+      "provider_boilerplate": 29,
+      "metadata_only": 30,
       "historical_backlog": 9,
       "pending_unprobed": 1
     },

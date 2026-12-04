@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-04T06:50:52Z",
+  "generated_at": "2026-12-04T17:01:05Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -122,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 106,
-  "pending_total": 106,
+  "content_backlog_after_run": 105,
+  "pending_total": 105,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -172,9 +172,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "6EEzWrJoIJc",
-      "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
+      "author": "老李玩钱",
+      "video_id": "iZCWYkTOWhc",
+      "title": "3支ETF攻守兼备！现在可买入布局，长期稳定盈利",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -183,9 +183,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "老李玩钱",
-      "video_id": "iZCWYkTOWhc",
-      "title": "3支ETF攻守兼备！现在可买入布局，长期稳定盈利",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "6EEzWrJoIJc",
+      "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -209,7 +209,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 106,
+    "provider_waiting_pending": 105,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
