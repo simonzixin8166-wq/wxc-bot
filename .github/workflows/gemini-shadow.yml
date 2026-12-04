@@ -48,6 +48,20 @@ jobs:
           GEMINI_SHADOW_BATCH: ${{ vars.GEMINI_SHADOW_BATCH || '20' }}
         run: |
           if [ -n "$MAX_CALLS" ]; then python gemini_shadow.py --max-calls "$MAX_CALLS"; else python gemini_shadow.py; fi
+      - name: Owner images, shadow (at most 5 Gemini calls, after the text labels)
+        # Owner 2026-12-02: wired in after the 20-image test passed (2026-12-04: 20/20). production_use=false, labels
+        # and ids only; never feeds Daily, judgments or alerts. A failure here never blocks saving the text rows.
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TEXTPACK_TOKEN: ${{ secrets.TEXTPACK_TOKEN }}
+          TEXTPACK_REPO: simonzixin8166-wq/myalpha-s2-textpack
+          DATA_DIR: /tmp/gemini_state
+          GEMINI_CLAIMS_TIMEOUT: "180"
+        run: |
+          PYTHONPATH=. python tests/test_owner_image_shadow.py
+          python owner_image_shadow.py
       - name: Save shadow rows (append-only)
         run: |
           git config user.name "wxc-bot"
