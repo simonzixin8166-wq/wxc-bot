@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-05T00:55:49Z",
+  "generated_at": "2026-12-05T10:39:27Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,15 +19,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "IZFIbaE4SO4",
+      "previous_anchor_video_id": "KEFN6xzfcAA",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "IZFIbaE4SO4",
-        "title": "美股 量子计算爆发，IBM突破！提一嘴我的风险投资！CRWD、PANW、FTNT、AMD、MU、SNDK更新！",
-        "url": "https://www.youtube.com/watch?v=IZFIbaE4SO4",
-        "published_at": "2026-12-04",
+        "video_id": "KEFN6xzfcAA",
+        "title": "美股 致敬2018反弹陷阱？OpenAI降速引出两个问题！JPM资本支出前景悲观！NVDA风波盘后持续！",
+        "url": "https://www.youtube.com/watch?v=KEFN6xzfcAA",
+        "published_at": "2026-12-05",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -122,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 105,
-  "pending_total": 105,
+  "content_backlog_after_run": 106,
+  "pending_total": 106,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -138,6 +138,17 @@
   "historical_backlog_total": 65,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "KEFN6xzfcAA",
+      "title": "美股 致敬2018反弹陷阱？OpenAI降速引出两个问题！JPM资本支出前景悲观！NVDA风波盘后持续！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "IZFIbaE4SO4",
@@ -192,24 +203,13 @@
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "NjscSlMhaVE",
-      "title": "美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、GOOG、AMZN、TSLA！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 105,
+    "provider_waiting_pending": 106,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
