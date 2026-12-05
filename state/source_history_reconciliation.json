@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T21:28:30.029998+00:00",
+  "generated_at": "2026-12-05T03:45:29.527403+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -74,9 +74,9 @@
         "structured_view": 34
       },
       "2026-12": {
-        "records": 23,
-        "live_or_unclassified": 23,
-        "excerpt": 23
+        "records": 28,
+        "live_or_unclassified": 28,
+        "excerpt": 28
       }
     },
     "dindindon": {
@@ -86,9 +86,9 @@
         "excerpt": 59
       },
       "2026-12": {
-        "records": 5,
-        "live_or_unclassified": 5,
-        "excerpt": 5
+        "records": 10,
+        "live_or_unclassified": 10,
+        "excerpt": 10
       }
     },
     "jenning": {
@@ -103,6 +103,11 @@
         "records": 1,
         "live_or_unclassified": 1,
         "excerpt": 1
+      },
+      "2026-12": {
+        "records": 2,
+        "live_or_unclassified": 2,
+        "excerpt": 2
       }
     },
     "unclestocknotes (Substack)": {
@@ -145,9 +150,9 @@
         "live_or_unclassified": 4
       },
       "2026-12": {
-        "records": 3,
-        "live_or_unclassified": 3,
-        "excerpt": 3
+        "records": 4,
+        "live_or_unclassified": 4,
+        "excerpt": 4
       }
     },
     "ybdddnlyglny": {
@@ -224,9 +229,9 @@
         "structured_view": 29
       },
       "2026-12": {
-        "records": 126,
-        "live_or_unclassified": 126,
-        "excerpt": 126,
+        "records": 133,
+        "live_or_unclassified": 133,
+        "excerpt": 133,
         "structured_view": 2
       }
     },
@@ -310,13 +315,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 1969,
+      "records": 1974,
       "first_month": "2026-07",
       "last_month": "2026-12",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1179,
-        "in_feed": 1967,
+        "in_feed": 1972,
         "seen_not_in_feed": 0,
         "seen_not_in_feed_examples": [],
         "reason": null
@@ -326,7 +331,7 @@
       "kinds": [
         "forum"
       ],
-      "records": 64,
+      "records": 69,
       "first_month": "2026-11",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -346,9 +351,9 @@
       "kinds": [
         "forum"
       ],
-      "records": 1,
+      "records": 3,
       "first_month": "2026-11",
-      "last_month": "2026-11",
+      "last_month": "2026-12",
       "watched_forum_author": false,
       "scope": "one-off research backfill (not a watched author); no history scan"
     },
@@ -366,7 +371,7 @@
       "kinds": [
         "blog"
       ],
-      "records": 33,
+      "records": 34,
       "first_month": "2026-08",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -419,13 +424,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 2200,
+      "records": 2207,
       "first_month": "2026-09",
       "last_month": "2026-12",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1063,
-        "in_feed": 2199,
+        "in_feed": 2206,
         "seen_not_in_feed": 79,
         "seen_not_in_feed_examples": [
           "112259",
@@ -500,10 +505,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 5155,
+    "records": 5175,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 3010
+      "excerpt": 3030
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"
