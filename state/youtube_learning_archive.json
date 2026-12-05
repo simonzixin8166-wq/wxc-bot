@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T17:00:06+00:00",
+  "generated_at": "2026-12-05T00:54:58+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -55,7 +55,8 @@
       "last_probe_at": "2026-12-04T16:59:50+00:00",
       "retained_prior_best_quality": true,
       "last_probe_quality": "Q5",
-      "last_probe_provider": "metadata_only"
+      "last_probe_provider": "metadata_only",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_391ac7253bc35036",
@@ -110,7 +111,8 @@
       "last_probe_at": "2026-12-04T16:59:34+00:00",
       "retained_prior_best_quality": true,
       "last_probe_quality": "Q5",
-      "last_probe_provider": "metadata_only"
+      "last_probe_provider": "metadata_only",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_ea5f59809a472b1f",
@@ -393,7 +395,8 @@
       "last_probe_at": "2026-12-04T17:00:06+00:00",
       "retained_prior_best_quality": true,
       "last_probe_quality": "Q5",
-      "last_probe_provider": "metadata_only"
+      "last_probe_provider": "metadata_only",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_088409f0909fa17b",
@@ -1099,7 +1102,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-04T16:59:17+00:00"
+      "last_probe_at": "2026-12-04T16:59:17+00:00",
+      "probe_skipped_backoff": true
     }
   ],
   "counts": {
