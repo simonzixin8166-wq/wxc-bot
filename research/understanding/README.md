@@ -10,3 +10,8 @@
 - Posts in the frozen `forum_test_v1` are excluded (6 audited rows dropped) so the frozen test stays unseen.
 - Use: in-context examples and a regression set for the December loop (shadow first; promoted only if frozen-test
   and weekly-audit scores do not drop). Not evidence of accuracy on its own.
+
+`hard_cases_v2.jsonl` — 2026-12-06: v1 unchanged as its prefix, plus the W49 weekly audit (seed 202649; 2 hard cases:
+a mixed support-level view labelled bullish, and a sector word mapped to an invented ticker; 16 verified examples).
+Same guards (no frozen-test or forum-dev post, ids and labels only). `understanding_examples.py` still reads v1 until a
+shadow A/B shows the frozen-test and weekly-audit scores do not drop.
