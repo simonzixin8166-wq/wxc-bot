@@ -222,6 +222,21 @@ assert all(r["error_type"] and r["hint"] for r in _hc if r["kind"] == "hard_case
 print(f"PASS hard-case set v1: {sum(r['kind'] == 'hard_case' for r in _hc)} hard cases, "
       f"{sum(r['kind'] == 'verified_example' for r in _hc)} verified examples, no frozen-test post, no text")
 
+# v2 (W49 weekly audit, 2026-12-06): v1 unchanged as its prefix, plus the new audited batch; same guards, and no
+# forum-dev post either. understanding_examples still reads v1 (hc-v1) until a shadow A/B promotes v2.
+_HC2 = _HC.with_name("hard_cases_v2.jsonl")
+_v1_lines = [x for x in _HC.read_text(encoding="utf-8").splitlines() if x.strip()]
+_v2_lines = [x for x in _HC2.read_text(encoding="utf-8").splitlines() if x.strip()]
+assert _v2_lines[:len(_v1_lines)] == _v1_lines, "v2 keeps v1 byte-for-byte as its prefix"
+_new = [json.loads(x) for x in _v2_lines[len(_v1_lines):]]
+_dev = {json.loads(x)["post_id"] for x in (_HC.parents[1] / "forum" / "claims_gold_forum_dev_v1.claude_first.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()}
+assert _new and all(set(r) == _allowed and r["set"] == "dev_hard_cases_v2" and r["audit_batch"] == "2026-W49" for r in _new)
+assert not [r for r in _new if r["source_entry_key"] in _frozen | _dev], "frozen-test / dev posts never become examples"
+assert len({json.loads(x)["record_id"] for x in _v2_lines}) == len(_v2_lines)
+assert all(r["error_type"] and r["hint"] for r in _new if r["kind"] == "hard_case")
+print(f"PASS hard-case set v2: +{sum(r['kind'] == 'hard_case' for r in _new)} hard cases, "
+      f"+{sum(r['kind'] == 'verified_example' for r in _new)} verified examples (W49), v1 unchanged")
+
 # December self-correction loop (Owner 2026-12-04): audited in-context examples, off by default
 import understanding_examples as ue  # noqa: E402
 _block, _meta = ue.build()
