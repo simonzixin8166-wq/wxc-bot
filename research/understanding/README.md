@@ -13,5 +13,6 @@
 
 `hard_cases_v2.jsonl` — 2026-12-06: v1 unchanged as its prefix, plus the W49 weekly audit (seed 202649; 2 hard cases:
 a mixed support-level view labelled bullish, and a sector word mapped to an invented ticker; 16 verified examples).
-Same guards (no frozen-test or forum-dev post, ids and labels only). `understanding_examples.py` still reads v1 until a
+Same guards (no frozen-test or forum-dev post, ids and labels only). Owner adjudication 2026-12-07: the SPY mixed-view hard case (528bf308…) is short-term bearish
+(gold `bearish/opinion`, `audited_by=owner`). `understanding_examples.py` still reads v1 until a
 shadow A/B shows the frozen-test and weekly-audit scores do not drop.
