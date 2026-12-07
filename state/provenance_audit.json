@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T21:15:54+00:00",
- "records": 5269,
+ "generated_at": "2026-12-07T03:45:03+00:00",
+ "records": 5272,
  "without_recorded_provenance": 1253,
  "derived_for_unrecorded": {
   "near_publication_observed": 350,
@@ -58197,6 +58197,39 @@
    "first_git_commit": "ade83d9fef0b695cfed6222c4bee762233399c21",
    "gap_hours": 30.9,
    "derived_provenance": "near_publication_observed"
+  },
+  {
+   "id": "0e727d231b6583c00337",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-06",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "f3494e18cf038c6db7ed",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-07",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "8c42f637874686cbb953",
+   "kind": "forum",
+   "author": "低手只会用均线",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-06 07:57:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
   }
  ]
 }
