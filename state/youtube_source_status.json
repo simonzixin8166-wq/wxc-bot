@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-07T03:26:50Z",
+  "generated_at": "2026-12-07T15:11:34Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -101,7 +101,7 @@
       "discovery_complete": true,
       "latest": {
         "video_id": "X6C-2XE_4DM",
-        "title": "Why Bitcoin Really Crashed",
+        "title": "They Want To Freeze Satoshi's Bitcoin",
         "url": "https://www.youtube.com/watch?v=X6C-2XE_4DM",
         "published_at": "",
         "rss_status": "ok",
@@ -161,6 +161,17 @@
       "pending_reason": "missing_learning_text"
     },
     {
+      "author": "老李玩钱",
+      "video_id": "iZCWYkTOWhc",
+      "title": "3支ETF攻守兼备！现在可买入布局，长期稳定盈利",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "6EEzWrJoIJc",
       "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
@@ -186,17 +197,6 @@
       "author": "老李玩钱",
       "video_id": "fw94oAjF8Oo",
       "title": "传奇落幕：巴菲特留给普通人的最后一份 “复利”",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "NjscSlMhaVE",
-      "title": "美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、GOOG、AMZN、TSLA！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
