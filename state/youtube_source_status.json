@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-06T21:50:08Z",
+  "generated_at": "2026-12-07T03:26:50Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -95,14 +95,14 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "U1A_-l6WJU8",
+      "previous_anchor_video_id": "X6C-2XE_4DM",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "U1A_-l6WJU8",
-        "title": "Bitcoin Is Crashing, AI Threatens Encryption",
-        "url": "https://www.youtube.com/watch?v=U1A_-l6WJU8",
+        "video_id": "X6C-2XE_4DM",
+        "title": "Why Bitcoin Really Crashed",
+        "url": "https://www.youtube.com/watch?v=X6C-2XE_4DM",
         "published_at": "",
         "rss_status": "ok",
         "flat_metadata_keys": [
@@ -122,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 106,
-  "pending_total": 106,
+  "content_backlog_after_run": 107,
+  "pending_total": 107,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -153,6 +153,17 @@
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "IZFIbaE4SO4",
       "title": "美股 量子计算爆发，IBM突破！提一嘴我的风险投资！CRWD、PANW、FTNT、AMD、MU、SNDK更新！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "6EEzWrJoIJc",
+      "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -192,24 +203,13 @@
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "老李玩钱",
-      "video_id": "iZCWYkTOWhc",
-      "title": "3支ETF攻守兼备！现在可买入布局，长期稳定盈利",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 106,
+    "provider_waiting_pending": 107,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
