@@ -66,6 +66,35 @@ POS = {"buy", "add", "bullish", "hold"}
 # test keeps its quota.
 # Owner 2026-12-02 ("同意"): moved from 12/03 to 12/06 so the image test (6/20 answered on 12/2) can finish first.
 SCRAPED_FROM_DAY = os.getenv("GEMINI_SCRAPED_BACKFILL_FROM", "2026-12-06")
+# Owner 2026-12-08 ("按照你的建议执行"): the October backlog is labelled from feed title + excerpt only and its accuracy
+# was never checked, so it pauses until Claude's 20-item spot check of the 820 already labelled is in. Resume = set
+# this default to "0" in a reviewed PR (no workflow or variable change needed).
+SCRAPED_PAUSED = os.getenv("GEMINI_SCRAPED_BACKFILL_PAUSED", "1") == "1"
+# Owner 2026-12-08: the backlog only ever uses leftover quota. All shadow runs of one Pacific quota day together stay
+# at or under SHADOW_DAY_CAP calls before any backlog call; the new records of the day are never capped. This keeps
+# room for the learning loop (its gate in quant-dashboard needs shadow calls + 3 <= 20 and no quota stop) and for the
+# image shadow (up to 5 calls a run). On 12/6 and 12/7 the backlog alone took 21 and 20 calls and both late runs
+# ended in a 429 that starved the image shadow.
+SHADOW_DAY_CAP = int(os.getenv("GEMINI_SHADOW_DAY_CAP", "14"))
+try:
+    from zoneinfo import ZoneInfo
+    PT = ZoneInfo("America/Los_Angeles")
+except Exception:  # pragma: no cover
+    PT = timezone.utc
+
+
+def calls_today(daily_rows: list[dict], now: datetime) -> int:
+    """Gemini calls already made by shadow runs in the current Pacific quota day."""
+    day = now.astimezone(PT).date()
+    n = 0
+    for r in daily_rows:
+        try:
+            at = datetime.fromisoformat(str(r.get("run_at") or "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if at.tzinfo and at.astimezone(PT).date() == day:
+            n += int(r.get("calls") or 0)
+    return n
 SCRAPED = {"forum": "scraped_forum", "blog": "scraped_blog"}
 
 
@@ -118,7 +147,7 @@ def ce4_labels(rec: dict) -> list[dict]:
 def backfill_eligible(records: list[dict], done: set, today: str | None = None) -> list[dict]:
     """Owner-provenance backlog first (newest first); from SCRAPED_FROM_DAY also the collector's own October records."""
     today = today or datetime.now(timezone.utc).date().isoformat()
-    allowed = set(PROVENANCE) | (set(SCRAPED.values()) if today >= SCRAPED_FROM_DAY else set())
+    allowed = set(PROVENANCE) | (set(SCRAPED.values()) if today >= SCRAPED_FROM_DAY and not SCRAPED_PAUSED else set())
     out = [r for r in records if prov(r) in allowed and r.get("id") not in done
            and BACKFILL_FROM <= str(r.get("captured_at") or "")[:10] < SHADOW_FROM]
     out.sort(key=lambda r: (str(r.get("captured_at") or ""), r["id"]), reverse=True)
@@ -158,7 +187,8 @@ def pairs(labels: list[dict]) -> dict:
 
 
 def run(records: list[dict], done: set, max_calls: int | None = None, label_post=None, label_batch=None,
-        textpack=None, now=None, retry: set | None = None, backfill: bool = True) -> tuple[list[dict], dict]:
+        textpack=None, now=None, retry: set | None = None, backfill: bool = True,
+        used_today: int = 0) -> tuple[list[dict], dict]:
     """done = records Gemini already labelled; retry = records whose latest row is a ce-4 fallback (tried again)."""
     retry = retry or set()
     label_post = label_post or gc.label_post
@@ -173,6 +203,9 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
 
     def budget_left(is_back=False):
         if is_back and meta["backfill_calls"] >= BACKFILL_MAX_CALLS:
+            return False
+        if is_back and used_today + meta["calls"] >= SHADOW_DAY_CAP:
+            meta["backfill_day_cap_hit"] = True
             return False
         return max_calls is None or meta["calls"] < max_calls
 
@@ -264,6 +297,9 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
              "tokens": meta["tokens"],
              "retried": sum(1 for r in todo if r["id"] in retry), "batch": SHADOW_BATCH,
              "trial": max_calls is not None, "remaining": len(todo) - n,
+             "quota_day": {"cap": SHADOW_DAY_CAP, "used_before_run": used_today,
+                           "backlog_stopped_by_cap": bool(meta.get("backfill_day_cap_hit")),
+                           "scraped_backlog_paused": SCRAPED_PAUSED},
              "backfill": {"pending_before": len(back), "labelled": st["backfill_gemini"], "calls": meta["backfill_calls"],
                           "remaining": len(back) - st["backfill_gemini"]},
              "production_use": False}
@@ -284,7 +320,8 @@ def main(argv=None) -> int:
     gem = {r["record_id"] for r in rows_all if r.get("understood_by") == "gemini"}
     done = gem
     retry = {r["record_id"] for r in rows_all if r.get("understood_by") == "ce4_fallback"} - gem
-    rows, daily = run(records, done, max_calls=a.max_calls, retry=retry)
+    used = calls_today(read_jsonl(DAILY), datetime.now(timezone.utc))
+    rows, daily = run(records, done, max_calls=a.max_calls, retry=retry, used_today=used)
     append_jsonl(ROWS, rows)
     append_jsonl(DAILY, [daily])
     print(json.dumps(daily, ensure_ascii=False))

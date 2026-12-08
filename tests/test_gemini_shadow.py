@@ -154,9 +154,38 @@ _recs = [
 ]
 _old = _gs.SHADOW_FROM
 _gs.SHADOW_FROM = "2026-11-17"
+# Owner 2026-12-08: the October backlog is paused by default until the spot check is in
+assert _gs.SCRAPED_PAUSED is True
+assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-08")] == ["o1"], "paused: Owner backlog only"
+_gs.SCRAPED_PAUSED = False
 assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-05")] == ["o1"]
 assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-06")] == ["o1", "s2", "s1"]
 assert [r["id"] for r in _gs.backfill_eligible(_recs, {"o1"}, "2026-12-06")] == ["s2", "s1"]
 assert _gs.prov(_recs[1]) == "scraped_forum" and _gs.prov(_recs[2]) == "scraped_blog" and _gs.prov(_recs[3]) is None
 _gs.SHADOW_FROM = _old
+_gs.SCRAPED_PAUSED = True
 print("PASS shadow backfill: October scraped forum/blog after the Owner backlog, from 2026-12-06 only (Owner 12/2)")
+
+# Owner 2026-12-08: the backlog only uses leftover quota. Shadow runs of one Pacific quota day stay at or under
+# SHADOW_DAY_CAP calls before any backlog call; the day's new records are never capped.
+assert gs.SHADOW_DAY_CAP == 14
+gs.BACKFILL_MAX_CALLS = 12
+_old_from = gs.SHADOW_FROM
+gs.SHADOW_FROM = "2026-11-17"
+old_recs = [rec(100 + i, day="2026-11-12") for i in range(200)]          # Owner-provenance backlog: 10 batches
+new_recs = [rec(500 + i, day="2026-11-17") for i in range(40)]           # 2 window batches
+_, dc = gs.run(new_recs + old_recs, set(), label_post=post, label_batch=batch, textpack=lambda i: "x", now=NOW, used_today=0)
+assert dc["calls"] == 12 and dc["backfill"]["calls"] == 10 and dc["quota_day"]["backlog_stopped_by_cap"] is False, dc
+_, dc2 = gs.run(new_recs + old_recs, set(), label_post=post, label_batch=batch, textpack=lambda i: "x", now=NOW, used_today=9)
+assert dc2["calls"] == 5 and dc2["backfill"]["calls"] == 3 and dc2["quota_day"]["backlog_stopped_by_cap"] is True, dc2
+assert dc2["calls"] + 9 == gs.SHADOW_DAY_CAP, "the day total stops exactly at the cap"
+_, dc3 = gs.run(new_recs + old_recs, set(), label_post=post, label_batch=batch, textpack=lambda i: "x", now=NOW, used_today=20)
+assert dc3["calls"] == 2 and dc3["backfill"]["calls"] == 0 and dc3["records"] == 40, "new records are never capped"
+assert dc3["quota_day"] == {"cap": 14, "used_before_run": 20, "backlog_stopped_by_cap": True, "scraped_backlog_paused": True}
+gs.SHADOW_FROM = _old_from
+# calls_today counts only shadow runs of the current Pacific day (quota resets at 00:00 PT = 08:00 UTC)
+_daily = [{"run_at": "2026-12-07T08:07:19+00:00", "calls": 15}, {"run_at": "2026-12-07T21:42:18+00:00", "calls": 8},
+          {"run_at": "2026-12-08T08:07:00+00:00", "calls": 4}, {"run_at": "bad", "calls": 99}]
+assert gs.calls_today(_daily, datetime(2026, 12, 8, 7, 59, tzinfo=timezone.utc)) == 23
+assert gs.calls_today(_daily, datetime(2026, 12, 8, 8, 30, tzinfo=timezone.utc)) == 4
+print("PASS shadow quota day: backlog stops at the daily cap (14), new records never capped, Pacific-day counting")
