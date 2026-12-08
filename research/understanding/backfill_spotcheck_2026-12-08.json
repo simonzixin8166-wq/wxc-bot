@@ -1,0 +1,230 @@
+{
+ "version": "backfill-spotcheck-2026-12-08",
+ "audited_by": "claude",
+ "pool": "scraped_forum backlog labelled 2026-12-06..07 (820; 172 with labels)",
+ "seeds": [
+  20261208,
+  202612082
+ ],
+ "basis": "feed title + excerpt (same text Gemini saw)",
+ "result": {
+  "random_20": "19/20 correct (13/13 empty correct; labelled 6/7)",
+  "labelled_10": "8/10 correct",
+  "labelled_all": "14/17 = 0.82 [Wilson 0.59, 0.94]",
+  "weighted_estimate": "~0.96 (empty 79% of pool, all checked empties correct; labelled 21% at 0.82)"
+ },
+ "decision": "resume under the daily quota cap (14) with related-post titles cut; backlog labels stay shadow, learning-loop reference only",
+ "production_use": false,
+ "items": [
+  {
+   "record_id": "606460ba83dac4f839b2",
+   "sample": "random_20",
+   "labels_n": 2,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "d52f933a84e518df5433",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "ef66e0e22785e90bb3ab",
+   "sample": "random_20",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "0481805aa8d90ac59730",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "49ef878649964b714e67",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "ed48c82295ccc7551a15",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "a1f70c6b9b4ac0e0ce99",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "8b2e35675072c47398b5",
+   "sample": "random_20",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "b4ef25b55eae8e755c4c",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "a18a06c1fae537a1e817",
+   "sample": "random_20",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "a8e3879a6ce6b6d8fd6f",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "f2715996d4439411f640",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "37fbb3dc80861194648c",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "dee756cab0a8d22808d6",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "994b8161e510787e66c6",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "09ffbacb5a0808507e89",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "0df9bf01909cd5867a3e",
+   "sample": "random_20",
+   "labels_n": 1,
+   "verdict": "wrong",
+   "note": "ambiguous: '我的特斯拉' is most likely the car, not a TSLA position; should not be labelled"
+  },
+  {
+   "record_id": "dd96c9276b2404ca575b",
+   "sample": "random_20",
+   "labels_n": 0,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "97d987b3f7eee4dec98d",
+   "sample": "random_20",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "5ffd6dbad67cd098cdac",
+   "sample": "random_20",
+   "labels_n": 2,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "110c15d882041d99d247",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "b39abcaf79b932aad3c6",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "e0c8c53ed9df9b873fab",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "bb3907df342b8342412e",
+   "sample": "labelled_10",
+   "labels_n": 5,
+   "verdict": "wrong",
+   "note": "2 of 5 labels (VGT trim executed / conditional) came from the related-post title list appended to the excerpt; fixed by clean_excerpt"
+  },
+  {
+   "record_id": "d503c052f8a1b657f1b5",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "f99640b5d83206cb2bcb",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "8fc4b3da6896a0d4b176",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "90af06c2b26d6a2ba153",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "c72ae69f2d7c6bde15e1",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "correct",
+   "note": null
+  },
+  {
+   "record_id": "b106edca6a66739a76b5",
+   "sample": "labelled_10",
+   "labels_n": 1,
+   "verdict": "wrong",
+   "note": "LITE bullish labelled status=executed; an opinion ('从来不会让人失望') should be status=opinion"
+  }
+ ]
+}
