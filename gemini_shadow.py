@@ -67,9 +67,9 @@ POS = {"buy", "add", "bullish", "hold"}
 # Owner 2026-12-02 ("同意"): moved from 12/03 to 12/06 so the image test (6/20 answered on 12/2) can finish first.
 SCRAPED_FROM_DAY = os.getenv("GEMINI_SCRAPED_BACKFILL_FROM", "2026-12-06")
 # Owner 2026-12-08 ("按照你的建议执行"): the October backlog is labelled from feed title + excerpt only and its accuracy
-# was never checked, so it pauses until Claude's 20-item spot check of the 820 already labelled is in. Resume = set
-# this default to "0" in a reviewed PR (no workflow or variable change needed).
-SCRAPED_PAUSED = os.getenv("GEMINI_SCRAPED_BACKFILL_PAUSED", "1") == "1"
+# was never checked, so it paused until Claude's spot check of the 820 already labelled was in.
+# Spot check done the same day (30 items, see the PR): resumed under the daily cap; "1" pauses it again.
+SCRAPED_PAUSED = os.getenv("GEMINI_SCRAPED_BACKFILL_PAUSED", "0") == "1"
 # Owner 2026-12-08: the backlog only ever uses leftover quota. All shadow runs of one Pacific quota day together stay
 # at or under SHADOW_DAY_CAP calls before any backlog call; the new records of the day are never capped. This keeps
 # room for the learning loop (its gate in quant-dashboard needs shadow calls + 3 <= 20 and no quota stop) and for the
@@ -165,8 +165,20 @@ def eligible(records: list[dict], done: set) -> list[dict]:
     return sorted(out, key=lambda r: (str(r.get("captured_at") or ""), r["id"]))
 
 
+# Wenxuecity blog-style posts append a "more of my blog posts" list of OTHER article titles to the excerpt; Gemini
+# labelled those titles as this post's trades (spot check 2026-12-08, record 麻你/VGT). Cut it before labelling.
+RELATED_MARKERS = ("更多我的博客文章",)
+
+
+def clean_excerpt(text: str) -> str:
+    for m in RELATED_MARKERS:
+        if m in text:
+            text = text.split(m, 1)[0]
+    return text.strip()
+
+
 def _forum_item(r: dict) -> dict:
-    title, ex = (r.get("title") or "").strip(), (r.get("excerpt") or "").strip()
+    title, ex = (r.get("title") or "").strip(), clean_excerpt(r.get("excerpt") or "")
     tc = r.get("thread_context")
     if isinstance(tc, str):
         try:

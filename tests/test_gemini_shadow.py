@@ -154,8 +154,9 @@ _recs = [
 ]
 _old = _gs.SHADOW_FROM
 _gs.SHADOW_FROM = "2026-11-17"
-# Owner 2026-12-08: the October backlog is paused by default until the spot check is in
-assert _gs.SCRAPED_PAUSED is True
+# Owner 2026-12-08: the pause switch (resumed by default after the spot check; "1" pauses again)
+assert _gs.SCRAPED_PAUSED is False
+_gs.SCRAPED_PAUSED = True
 assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-08")] == ["o1"], "paused: Owner backlog only"
 _gs.SCRAPED_PAUSED = False
 assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-05")] == ["o1"]
@@ -163,7 +164,6 @@ assert [r["id"] for r in _gs.backfill_eligible(_recs, set(), "2026-12-06")] == [
 assert [r["id"] for r in _gs.backfill_eligible(_recs, {"o1"}, "2026-12-06")] == ["s2", "s1"]
 assert _gs.prov(_recs[1]) == "scraped_forum" and _gs.prov(_recs[2]) == "scraped_blog" and _gs.prov(_recs[3]) is None
 _gs.SHADOW_FROM = _old
-_gs.SCRAPED_PAUSED = True
 print("PASS shadow backfill: October scraped forum/blog after the Owner backlog, from 2026-12-06 only (Owner 12/2)")
 
 # Owner 2026-12-08: the backlog only uses leftover quota. Shadow runs of one Pacific quota day stay at or under
@@ -181,7 +181,7 @@ assert dc2["calls"] == 5 and dc2["backfill"]["calls"] == 3 and dc2["quota_day"][
 assert dc2["calls"] + 9 == gs.SHADOW_DAY_CAP, "the day total stops exactly at the cap"
 _, dc3 = gs.run(new_recs + old_recs, set(), label_post=post, label_batch=batch, textpack=lambda i: "x", now=NOW, used_today=20)
 assert dc3["calls"] == 2 and dc3["backfill"]["calls"] == 0 and dc3["records"] == 40, "new records are never capped"
-assert dc3["quota_day"] == {"cap": 14, "used_before_run": 20, "backlog_stopped_by_cap": True, "scraped_backlog_paused": True}
+assert dc3["quota_day"] == {"cap": 14, "used_before_run": 20, "backlog_stopped_by_cap": True, "scraped_backlog_paused": False}
 gs.SHADOW_FROM = _old_from
 # calls_today counts only shadow runs of the current Pacific day (quota resets at 00:00 PT = 08:00 UTC)
 _daily = [{"run_at": "2026-12-07T08:07:19+00:00", "calls": 15}, {"run_at": "2026-12-07T21:42:18+00:00", "calls": 8},
@@ -189,3 +189,11 @@ _daily = [{"run_at": "2026-12-07T08:07:19+00:00", "calls": 15}, {"run_at": "2026
 assert gs.calls_today(_daily, datetime(2026, 12, 8, 7, 59, tzinfo=timezone.utc)) == 23
 assert gs.calls_today(_daily, datetime(2026, 12, 8, 8, 30, tzinfo=timezone.utc)) == 4
 print("PASS shadow quota day: backlog stops at the daily cap (14), new records never capped, Pacific-day counting")
+
+# spot check 2026-12-08: the "more of my blog posts" list of OTHER titles is cut before labelling
+_ex = "看看能跌多少\n\n更多我的博客文章>>>VGT今天卖在118.36下个星期设VGT 118.36止盈"
+assert gs.clean_excerpt(_ex) == "看看能跌多少" and gs.clean_excerpt("普通内容") == "普通内容"
+_it = gs._forum_item({"id": "z", "title": "今天vgt买在117.60", "excerpt": _ex})
+assert "118.36" not in _it["text"] and _it["text"] == "今天vgt买在117.60\n看看能跌多少"
+assert gs._forum_item({"id": "z", "title": "t", "excerpt": "更多我的博客文章>>>x"})["text"] == "t"
+print("PASS shadow excerpt: related-post titles are cut before labelling")
