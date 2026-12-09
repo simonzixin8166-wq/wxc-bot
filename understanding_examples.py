@@ -18,11 +18,15 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-HARD = ROOT / "research" / "understanding" / "hard_cases_v1.jsonl"
+import os
+# A/B (W49 gap 2, Owner 2026-12-08 adjudication): GEMINI_CLAIMS_EXAMPLES_FILE=v2 uses hard cases v2 (v1 + W49 errors +
+# verified examples); default v1, so production is unchanged until a measured switch
+_HC = os.getenv("GEMINI_CLAIMS_EXAMPLES_FILE", "v1").strip() or "v1"
+HARD = ROOT / "research" / "understanding" / f"hard_cases_{_HC}.jsonl"
 FROZEN = ROOT / "research" / "forum" / "claims_gold_forum_test_v1.jsonl"
 DEV = ROOT / "research" / "forum" / "claims_gold_forum_dev_v1.claude_first.jsonl"
 FEED = ROOT / "state" / "research_feed.json"
-VERSION = "hc-v1"
+VERSION = f"hc-{_HC}"
 MAX_HARD, MAX_GOOD, MAX_CHARS = 7, 4, 3500
 
 

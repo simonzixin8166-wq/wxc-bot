@@ -272,3 +272,21 @@ _, _mm = gc.label_batch([{"id": "x1", "text": "FIXTURE 今天买了点 QQQ"}], p
 os.environ.pop("GEMINI_CLAIMS_EXAMPLES", None)
 assert _seen["prompt"].index("EXAMPLES") < _seen["prompt"].index("ITEMS\n- id: x1") and _mm["examples"]["examples"] == "hc-v1"
 print("PASS in-context examples hc-v1: off by default, no frozen/dev post, never its own example, deterministic")
+
+# A/B arm (W49 gap 2): examples v2 by env, never on frozen sets; production default stays v1 / off
+import importlib, os as _os
+_os.environ["GEMINI_CLAIMS_EXAMPLES_FILE"] = "v2"
+import understanding_examples as _ue
+_ue = importlib.reload(_ue)
+assert _ue.VERSION == "hc-v2" and _ue.HARD.name == "hard_cases_v2.jsonl" and _ue.HARD.exists()
+_blk, _meta = _ue.build()
+assert _blk and _meta, "v2 builds an examples block"
+_os.environ.pop("GEMINI_CLAIMS_EXAMPLES_FILE")
+_ue = importlib.reload(_ue)
+assert _ue.VERSION == "hc-v1" and _ue.HARD.name == "hard_cases_v1.jsonl"
+_os.environ["GEMINI_CLAIMS_EXAMPLES"] = "1"
+assert gc.main(["--set", "forum_test"]) == 2 and gc.main(["--set", "test"]) == 2, "frozen sets refuse an A/B arm"
+_os.environ.pop("GEMINI_CLAIMS_EXAMPLES")
+_wfc = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "gemini-claims.yml").read_text(encoding="utf-8")
+assert "format('-ex{0}', inputs.examples)" in _wfc and "GEMINI_CLAIMS_EXAMPLES_FILE: ${{ inputs.examples || 'v1' }}" in _wfc
+print("PASS A/B arm: examples v1/v2 by input, own artifact tag, frozen sets refused, production unchanged")
