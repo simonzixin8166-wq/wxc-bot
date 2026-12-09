@@ -134,6 +134,9 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-calls", type=int, default=MAX_CALLS)
     a = ap.parse_args(argv)
+    import gemini_shadow as _gs  # same after-the-learning-loop window as the text labels (Owner 2026-12-09)
+    if _gs.deferred_for_loop():
+        return 0
     done = {r["sha256"] for r in read_jsonl(ROWS) if r.get("sha256")}
     test_shas = {it["sha256"] for it in t.load_sample()}
     rows, daily = run(read_jsonl(INDEX), done, test_shas, max_calls=max(0, a.max_calls))
