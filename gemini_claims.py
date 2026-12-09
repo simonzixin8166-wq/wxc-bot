@@ -384,6 +384,10 @@ def main(argv=None) -> int:
     ap.add_argument("--limit", type=int, default=None, help="forum_dev only: first N utterances by id (spot check)")
     ap.add_argument("--offset", type=int, default=0, help="forum_dev only: skip the first N utterances by id (next spot-check slice)")
     a = ap.parse_args(argv)
+    if os.getenv("GEMINI_CLAIMS_EXAMPLES") == "1" and a.set in ("test", "forum_test"):
+        # frozen sets are measured once, with the production prompt; an A/B arm never touches them (W49 gap 2)
+        print("refused: in-context examples are for the dev sets only; frozen test sets are measured once")
+        return 2
     if (a.batch or a.limit or a.offset) and a.set != "forum_dev":
         ap.error("--batch/--limit/--offset are for the forum dev set only; frozen test sets are measured once as frozen")
     batch = a.batch or FORUM_BATCH
