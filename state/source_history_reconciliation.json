@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T00:04:12.736162+00:00",
+  "generated_at": "2026-12-09T07:00:54.960493+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -79,9 +79,9 @@
         "structured_view": 34
       },
       "2026-12": {
-        "records": 52,
-        "live_or_unclassified": 52,
-        "excerpt": 52,
+        "records": 59,
+        "live_or_unclassified": 59,
+        "excerpt": 59,
         "structured_view": 2
       }
     },
@@ -92,9 +92,9 @@
         "excerpt": 59
       },
       "2026-12": {
-        "records": 12,
-        "live_or_unclassified": 12,
-        "excerpt": 12
+        "records": 13,
+        "live_or_unclassified": 13,
+        "excerpt": 13
       }
     },
     "jenning": {
@@ -124,9 +124,9 @@
         "structured_view": 2
       },
       "2026-12": {
-        "records": 14,
-        "live_or_unclassified": 14,
-        "excerpt": 14,
+        "records": 15,
+        "live_or_unclassified": 15,
+        "excerpt": 15,
         "structured_view": 1
       }
     },
@@ -194,6 +194,11 @@
         "records": 13,
         "live_or_unclassified": 13,
         "excerpt": 13
+      },
+      "2026-12": {
+        "records": 4,
+        "live_or_unclassified": 4,
+        "excerpt": 4
       }
     },
     "yifan99": {
@@ -321,13 +326,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 1998,
+      "records": 2005,
       "first_month": "2026-07",
       "last_month": "2026-12",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1179,
-        "in_feed": 1996,
+        "in_feed": 2003,
         "seen_not_in_feed": 0,
         "seen_not_in_feed_examples": [],
         "reason": null
@@ -337,7 +342,7 @@
       "kinds": [
         "forum"
       ],
-      "records": 71,
+      "records": 72,
       "first_month": "2026-11",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -367,7 +372,7 @@
       "kinds": [
         "blog"
       ],
-      "records": 53,
+      "records": 54,
       "first_month": "2026-11",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -387,9 +392,9 @@
       "kinds": [
         "forum"
       ],
-      "records": 203,
+      "records": 207,
       "first_month": "2026-05",
-      "last_month": "2026-11",
+      "last_month": "2026-12",
       "watched_forum_author": false,
       "scope": "one-off research backfill (not a watched author); no history scan"
     },
@@ -511,10 +516,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 5217,
+    "records": 5230,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 3072
+      "excerpt": 3085
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"

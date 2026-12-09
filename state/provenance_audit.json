@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-09T00:04:11+00:00",
- "records": 5291,
- "without_recorded_provenance": 1253,
+ "generated_at": "2026-12-09T07:00:54+00:00",
+ "records": 5305,
+ "without_recorded_provenance": 1254,
  "derived_for_unrecorded": {
-  "near_publication_observed": 350,
+  "near_publication_observed": 351,
   "backfill_proven": 876,
   "delayed_capture": 27
  },
  "recorded_live_but_gap_over_72h": [],
  "video_transcripts": {
   "excerpt_present": 45,
-  "provider_navigation_page": 29
+  "provider_navigation_page": 30
  },
  "video_transcript_status": {
-  "available": 74
+  "available": 75
  },
  "method": "first git appearance of the record id in state/research_feed.json vs published_at (timezone not recorded); unprovable is never guessed",
  "rows": [
@@ -58439,6 +58439,163 @@
    "first_git_commit": "aa8026beaff311b1d43bfc8ce9a04cc33d07c8a3",
    "gap_hours": 17.0,
    "derived_provenance": "near_publication_observed"
+  },
+  {
+   "id": "2d4f13cc706e53574320",
+   "kind": "video",
+   "author": "Andrei Jikh",
+   "recorded_provenance": null,
+   "published_at": "2026-12-08",
+   "first_git_seen": "2026-12-09T03:46:04Z",
+   "first_git_commit": "41ac33af9dd615a4797435d31ef870a664cd2ef3",
+   "gap_hours": 27.8,
+   "derived_provenance": "near_publication_observed",
+   "transcript_check": "provider_navigation_page",
+   "transcript_status": "available",
+   "content_quality": "Q4"
+  },
+  {
+   "id": "f5701816ea8cc0245c76",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "b38191c3996ce36f2acf",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-07 19:59:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "19e2725cd0cb1ee6e6a9",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-07 19:57:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "54e4938e662387b5b4c6",
+   "kind": "forum",
+   "author": "dindindon",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 09:27:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "ba2212ebc1624e11ef6c",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 09:35:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "1c47e0d9930dbc702c95",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 11:37:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "a1cf5badd247292bd278",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 12:03:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "f6cbc938a3cac9b03bf0",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 12:05:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "c727bbf5810fe307bfca",
+   "kind": "forum",
+   "author": "ybdddnlyglny",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 12:26:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "9fa606fdd3519769ff97",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 12:41:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "e7aa8938f796f28da9c7",
+   "kind": "forum",
+   "author": "ybdddnlyglny",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 12:44:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "71eb899a435898f29756",
+   "kind": "forum",
+   "author": "ybdddnlyglny",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 13:08:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "007e00e097264db3dc0e",
+   "kind": "forum",
+   "author": "ybdddnlyglny",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-08 13:07:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
   }
  ]
 }
