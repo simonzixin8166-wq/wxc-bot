@@ -197,3 +197,20 @@ _it = gs._forum_item({"id": "z", "title": "今天vgt买在117.60", "excerpt": _e
 assert "118.36" not in _it["text"] and _it["text"] == "今天vgt买在117.60\n看看能跌多少"
 assert gs._forum_item({"id": "z", "title": "t", "excerpt": "更多我的博客文章>>>x"})["text"] == "t"
 print("PASS shadow excerpt: related-post titles are cut before labelling")
+
+# Owner 2026-12-09: understanding runs after the learning loop (21:45-08:00 UTC); outside it a run writes nothing
+from datetime import datetime as _dt, timezone as _tz
+import os as _os
+assert gs.after_loop_window(_dt(2026, 12, 9, 23, 37, tzinfo=_tz.utc)) and gs.after_loop_window(_dt(2026, 12, 10, 7, 59, tzinfo=_tz.utc))
+assert gs.after_loop_window(_dt(2026, 12, 9, 21, 45, tzinfo=_tz.utc))
+assert not gs.after_loop_window(_dt(2026, 12, 9, 8, 7, tzinfo=_tz.utc)), "the old 08:07 dispatch is before the loop"
+assert not gs.after_loop_window(_dt(2026, 12, 9, 16, 58, tzinfo=_tz.utc)) and not gs.after_loop_window(_dt(2026, 12, 9, 21, 44, tzinfo=_tz.utc))
+_os.environ.pop("GEMINI_SHADOW_FORCE", None)
+assert gs.deferred_for_loop(_dt(2026, 12, 9, 8, 7, tzinfo=_tz.utc)) is True
+assert gs.deferred_for_loop(_dt(2026, 12, 9, 23, 37, tzinfo=_tz.utc)) is False
+_os.environ["GEMINI_SHADOW_FORCE"] = "1"
+assert gs.deferred_for_loop(_dt(2026, 12, 9, 8, 7, tzinfo=_tz.utc)) is False, "manual force runs anyway"
+_os.environ.pop("GEMINI_SHADOW_FORCE", None)
+_wf = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "gemini-shadow.yml").read_text(encoding="utf-8")
+assert 'cron: "35 23 * * *"' in _wf and 'cron: "5 8 * * *"' not in _wf and _wf.count("GEMINI_SHADOW_FORCE") == 2
+print("PASS understanding after the learning loop: 21:45-08:00 UTC window, late crons write nothing, force works")

@@ -1,19 +1,24 @@
 name: gemini-shadow
 
 # Gemini understanding shadow observation (Owner 2026-11-16: option "A + fallback", 2 weeks, 11/17-11/30).
-# Runs at 08:05 UTC, right after the free-tier quota reset (00:00 Pacific); youtube-forward-intake makes no Gemini
-# video calls 08:00-12:00 UTC. Labels new feed records with Gemini, falls back to the stored ce-4 claims when
+# Owner 2026-12-09 ("每天先学习循环，然后再理解"): runs at 23:35 UTC (07:35 Beijing), after the quant-dashboard
+# learning loop (Daily, ~21:30 UTC), so the loop goes first in each Pacific quota day (00:00 PT = 08:00 UTC). Runs
+# outside 21:45-08:00 UTC write nothing (late GitHub crons); the external dispatch moves from 08:07 to 23:37 UTC. Labels new feed records with Gemini, falls back to the stored ce-4 claims when
 # Gemini cannot label one, and appends labels + daily stats to research/shadow/. Shadow only: never writes the
 # feed, production_use=false, nothing feeds Daily, judgments, alerts or the brief. Labels and ids only.
 on:
   schedule:
-    - cron: "5 8 * * *"
+    - cron: "35 23 * * *"
   workflow_dispatch:
     inputs:
       max_calls:
         description: "optional cap on Gemini calls for a small trial (empty = no cap)"
         required: false
         default: ""
+      force:
+        description: "run now even outside 21:45-08:00 UTC (before the learning loop)"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -41,6 +46,7 @@ jobs:
           TEXTPACK_REPO: simonzixin8166-wq/myalpha-s2-textpack
           DATA_DIR: /tmp/gemini_state
           MAX_CALLS: ${{ inputs.max_calls }}
+          GEMINI_SHADOW_FORCE: ${{ inputs.force || '0' }}
           # 11/19: 6 of 8 twenty-post calls hit the 120 s read timeout; a 20-post answer needs longer
           GEMINI_CLAIMS_TIMEOUT: "300"
           # Owner 2026-11-25: the free tier limits requests per day, not tokens (11/25: 19 calls, ~4.4k tokens each).
@@ -58,6 +64,7 @@ jobs:
           TEXTPACK_TOKEN: ${{ secrets.TEXTPACK_TOKEN }}
           TEXTPACK_REPO: simonzixin8166-wq/myalpha-s2-textpack
           DATA_DIR: /tmp/gemini_state
+          GEMINI_SHADOW_FORCE: ${{ inputs.force || '0' }}
           GEMINI_CLAIMS_TIMEOUT: "180"
         run: |
           PYTHONPATH=. python tests/test_owner_image_shadow.py

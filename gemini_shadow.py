@@ -83,6 +83,28 @@ except Exception:  # pragma: no cover
     PT = timezone.utc
 
 
+# Owner 2026-12-09 ("每天先学习循环，然后再理解"): the quant-dashboard learning loop runs right after the US close
+# (Daily, ~21:30 UTC) and goes first in each Pacific quota day; understanding (text and images) runs after it. A run
+# outside 21:45-08:00 UTC (e.g. GitHub's cron fired hours late, or the old 08:07 dispatch) writes nothing and spends
+# no call; GEMINI_SHADOW_FORCE=1 (manual dispatch input) runs anyway.
+AFTER_LOOP_FROM_MIN = 21 * 60 + 45     # UTC minutes
+QUOTA_RESET_MIN = 8 * 60               # 00:00 Pacific = 08:00 UTC
+
+
+def after_loop_window(now: datetime) -> bool:
+    m = now.astimezone(timezone.utc).hour * 60 + now.astimezone(timezone.utc).minute
+    return m >= AFTER_LOOP_FROM_MIN or m < QUOTA_RESET_MIN
+
+
+def deferred_for_loop(now: datetime | None = None) -> bool:
+    now = now or datetime.now(timezone.utc)
+    if os.getenv("GEMINI_SHADOW_FORCE", "").strip() == "1" or after_loop_window(now):
+        return False
+    print(f"deferred: {now.isoformat(timespec='minutes')} is before the learning loop; understanding runs "
+          "21:45-08:00 UTC (Owner 2026-12-09). Nothing written, no Gemini call.")
+    return True
+
+
 def calls_today(daily_rows: list[dict], now: datetime) -> int:
     """Gemini calls already made by shadow runs in the current Pacific quota day."""
     day = now.astimezone(PT).date()
@@ -324,6 +346,8 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if not os.getenv("GEMINI_API_KEY"):
         print("GEMINI_API_KEY not set: shadow observation off")
+        return 0
+    if deferred_for_loop():
         return 0
     records = json.loads(FEED.read_text(encoding="utf-8"))["records"]
     # a record counts as done once Gemini labelled it; a ce-4 fallback (quota stop / model error) is retried by
