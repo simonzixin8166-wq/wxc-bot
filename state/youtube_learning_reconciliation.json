@@ -1,14 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T18:15:55.169880+00:00",
+  "generated_at": "2026-12-09T03:46:04.590637+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
-  "seen": 250,
+  "seen": 251,
   "stages": {
     "formal_feed_text": 45,
     "historical_backlog": 56,
-    "metadata_only": 118,
-    "pending_unprobed": 1,
-    "provider_boilerplate": 29,
+    "metadata_only": 119,
+    "provider_boilerplate": 30,
     "transcript_readable": 1
   },
   "stages_sum_equals_seen": true,
@@ -21,13 +20,12 @@
   },
   "by_author": {
     "Andrei Jikh": {
-      "provider_boilerplate": 29,
+      "provider_boilerplate": 30,
       "metadata_only": 32,
-      "historical_backlog": 9,
-      "pending_unprobed": 1
+      "historical_backlog": 9
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 55,
+      "metadata_only": 56,
       "formal_feed_text": 32,
       "historical_backlog": 7
     },
@@ -55,8 +53,8 @@
   },
   "backlog_eta": {
     "content_work_budget_per_run": 6,
-    "pending_unprobed": 1,
-    "runs_to_probe_all_pending": 1,
+    "pending_unprobed": 0,
+    "runs_to_probe_all_pending": 0,
     "note": "free-first: bounded per-run budget, provider limits respected"
   },
   "guardrails": [
