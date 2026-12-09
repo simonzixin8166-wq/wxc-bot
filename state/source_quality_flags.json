@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:50:18+00:00",
+ "generated_at": "2026-12-09T00:04:12+00:00",
  "records": 5291,
  "excluded": 29,
  "flag_counts": {
@@ -11,10 +11,10 @@
   "note": "video count follows the live feed (18 at the 10-11 inventory, 19 after a new video was captured 10-11 12:45Z)"
  },
  "provenance_counts": {
-  "near_publication_observed": 3160,
+  "near_publication_observed": 3177,
   "backfill_proven": 1651,
-  "delayed_capture": 415,
-  "unprovable": 65
+  "delayed_capture": 416,
+  "unprovable": 47
  },
  "policy": "overlay only; feed/raw files unchanged; near_publication_observed ≠ real-time lock",
  "records_flags": {
@@ -36990,127 +36990,127 @@
   "6232cf7157f28ffc23bf": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "49a14e75ffb1d48ebda8": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "3ce3b5de002c9bf96a8e": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "fd713e2849d2dd39d6dc": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "delayed_capture",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "4e63938ce12ab3b6ed0e": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "14c77885c9480d4a04ee": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "75719130be8caa9d503a": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "d6839d3ac5f5f0e1e28f": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "ce0c2ee7c3504f6ba398": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "90639dc6ada1959b6bd9": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "93f01e59d4ab979ab05a": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "fb05c62757f089518616": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "1886a30bcac943cd341b": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "f9aab80c9c381316a65d": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "1450be6742aad9cf4afc": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "522924447c608961a739": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "bf5adf9eb094351eddb8": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   },
   "a1fa12d8a2728e6da3f9": {
    "flags": [],
    "exclude": false,
-   "provenance": "unprovable",
-   "first_git_seen": null,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-08T07:50:19Z",
    "published_at_timezone": "unknown"
   }
  }
