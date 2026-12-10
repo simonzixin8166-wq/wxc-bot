@@ -243320,9 +243320,48 @@
       "content_sha256": "415729f2b6a194ac8f3752898fb53987179cf08ae6a6b5e061f4beae6fc836f9",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "1eb014530bf10a3a0711",
+      "source": "wenxuecity",
+      "source_kind": "blog",
+      "author": "unclestocknotes (Substack)",
+      "published_at": "2026-12-10",
+      "title": "Broadcom $AVGO FY2026 Q4 財報解析",
+      "url": "https://unclestocknotes.substack.com/p/broadcom-avgo-fy2026-q4",
+      "excerpt": "View this post on the web at https://unclestocknotes.substack.com/p/broadcom-avgo-fy2026-q4\r\n\r\n第四季營收 354 億美元，年增 97%；\r\nAI 半導體營收 223 億美元，年增 245%。\r\n法說會上，Hock Tan 還把 FY2027 的 AI 營收目標從 1,150 億美元上修到 1,250 億美元。\r\n如果只看這幾個數字，AI 產業似乎沒有什麼好擔心的。但翻到現金流量表時，這一季營收比上一季多了將近 20%，AI 營收多了 33%，調整後營業利益多了 17%，自由現金流卻少了 2.3%。\r\n錢去了哪裡？光是應收帳款，一季就占用了 62 億美元。法說會上，財務長 Amie Thuener 還講了Broadco",
+      "content_chars": 2220,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "AVGO"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": null,
+      "source_entry_key": null,
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": null,
+      "captured_at": "2026-12-10T10:40:59Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forward",
+      "owner_forward_item_id": "C-aceb7d7cb07b",
+      "owner_forward_retrieved_at": "2026-12-10T05:08:22+00:00",
+      "publication_lag_hours": -5.1,
+      "content_sha256": "aceb7d7cb07bf4b4209ef431f1a06cd5799b6e56a3b11e8fa6621fca661e78f7",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forward_timely"
     }
   ],
-  "updated_at": "2026-12-10T04:06:44Z",
+  "updated_at": "2026-12-10T10:40:59Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
