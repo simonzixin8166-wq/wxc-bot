@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-09T17:53:56Z",
+  "generated_at": "2026-12-10T07:37:05Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,15 +19,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "WN6S2Jh7I_0",
+      "previous_anchor_video_id": "2AA9iBj_QN4",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "WN6S2Jh7I_0",
-        "title": "美股 MSFT、META、AMZN、GOOG，走势强弱排序！想反弹更多，跟踪XLP和XLV走势！PLTR潜在右侧！23小时交易，机构兴趣不大！",
-        "url": "https://www.youtube.com/watch?v=WN6S2Jh7I_0",
-        "published_at": "2026-12-09",
+        "video_id": "2AA9iBj_QN4",
+        "title": "美股 美联储沃什放鹰：不关心股市！真要命，NVDA 炒作10-Q按分钟！什么不变？新增什么？AMZN、MSFT被欧盟、司法部一起锤！",
+        "url": "https://www.youtube.com/watch?v=2AA9iBj_QN4",
+        "published_at": "2026-12-10",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -57,15 +57,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "zUk4Is-0xOw",
+      "previous_anchor_video_id": "c3WXMknq-c8",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "zUk4Is-0xOw",
-        "title": "我打算卖出一支股票！年底之前如何做税损收割，减少交税",
-        "url": "https://www.youtube.com/watch?v=zUk4Is-0xOw",
-        "published_at": "2026-12-08",
+        "video_id": "c3WXMknq-c8",
+        "title": "美联储2027加息路径偏鹰，2022年熊市将重演？AVGO财报分析解读，加仓计划更新",
+        "url": "https://www.youtube.com/watch?v=c3WXMknq-c8",
+        "published_at": "2026-12-09",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -123,10 +123,10 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 110,
-  "pending_total": 110,
+  "content_backlog_after_run": 111,
+  "pending_total": 111,
   "pending_retry_capped": 0,
-  "historical_demoted_from_pending": 0,
+  "historical_demoted_from_pending": 1,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
   "feed_records_added": 0,
@@ -136,9 +136,20 @@
     "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
     "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
-  "historical_backlog_total": 65,
+  "historical_backlog_total": 66,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "2AA9iBj_QN4",
+      "title": "美股 美联储沃什放鹰：不关心股市！真要命，NVDA 炒作10-Q按分钟！什么不变？新增什么？AMZN、MSFT被欧盟、司法部一起锤！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "WN6S2Jh7I_0",
@@ -184,20 +195,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "6EEzWrJoIJc",
-      "title": "美股 越来越高，圣诞前波动！SPY、SOXX、QQQ、MRVL、AVGO、MSFT！巴菲特去世，BRK更新！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "acO6pppG0xk",
-      "title": "美股 标普关键点位，踌躇不前！多空摩拳擦掌！AI企业采用率提升，利润不涨？一组迷惑的数据！",
+      "author": "老李玩钱",
+      "video_id": "fw94oAjF8Oo",
+      "title": "传奇落幕：巴菲特留给普通人的最后一份 “复利”",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -210,7 +210,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 110,
+    "provider_waiting_pending": 111,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
