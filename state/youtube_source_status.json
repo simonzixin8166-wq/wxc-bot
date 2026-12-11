@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-10T07:37:05Z",
+  "generated_at": "2026-12-11T01:31:28Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -126,7 +126,7 @@
   "content_backlog_after_run": 111,
   "pending_total": 111,
   "pending_retry_capped": 0,
-  "historical_demoted_from_pending": 1,
+  "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
   "feed_records_added": 0,
@@ -185,8 +185,8 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "KEFN6xzfcAA",
-      "title": "美股 致敬2018反弹陷阱？OpenAI降速引出两个问题！JPM资本支出前景悲观！NVDA风波盘后持续！",
+      "video_id": "IZFIbaE4SO4",
+      "title": "美股 量子计算爆发，IBM突破！提一嘴我的风险投资！CRWD、PANW、FTNT、AMD、MU、SNDK更新！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -195,9 +195,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "老李玩钱",
-      "video_id": "fw94oAjF8Oo",
-      "title": "传奇落幕：巴菲特留给普通人的最后一份 “复利”",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "KEFN6xzfcAA",
+      "title": "美股 致敬2018反弹陷阱？OpenAI降速引出两个问题！JPM资本支出前景悲观！NVDA风波盘后持续！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
