@@ -244259,9 +244259,54 @@
       "content_sha256": "ff44f3004ae976a8b95dbdee944f37b26e39e0ee2bfd90abc42c277e558965cb",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "109b095a2de3348bfc5b",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-11",
+      "title": "美股 全线溃败，后市看法！",
+      "url": "https://www.youtube.com/watch?v=liQ3e8y5VWQ",
+      "excerpt": "大家好欢迎回到视野环球财经我是Ryno现在是美东时间26年12月10号周四晚上的7点45分今天的四大指数是全线大跌不分板块不分强弱标普500成分股有474只成分股下跌只有29只上涨纳指196只下跌5只上涨道指30支成分股只有麦当劳一家幸存29支股票下行今天是没有避险没有反抗标普的11个板块开盘之后就是一路被甩卖包括之前避险的消费必需品还有医疗板块这两个也没能扛住都是破位做了小小的头部那么标普500指数呢所有的板块跌幅都超过了1%大家看一下啊跌幅非常的大科技股跌了4个点工业3个多点基础材料跌了近4个点那么这种情况其实是非常罕见的从2025年4月以来出现这种情况到现在已经是一年多了在美国股市看到的规模最大的一次抛售所以今天的这个下跌它和前段时间是不一样的前段时间咱们看到的是科技股跌其他的板块还在涨包括必需品还长得挺",
+      "content_chars": 8191,
+      "semantic_content_chars": 8192,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 8,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "止损纪律"
+      ],
+      "symbols": [
+        "NVDA",
+        "QQQ",
+        "SPY"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-11T18:05:48Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/15590",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-11T06:34:18Z",
+  "updated_at": "2026-12-11T18:06:01Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
