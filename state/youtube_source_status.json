@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-11T18:06:57Z",
+  "generated_at": "2026-12-12T09:29:37Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,15 +19,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "liQ3e8y5VWQ",
+      "previous_anchor_video_id": "To4tuWcPOGE",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "liQ3e8y5VWQ",
-        "title": "美股 全线溃败，后市看法！",
-        "url": "https://www.youtube.com/watch?v=liQ3e8y5VWQ",
-        "published_at": "2026-12-11",
+        "video_id": "To4tuWcPOGE",
+        "title": "美股 美联储：嘘，别声张，我印钞！新动向，高盛下调29财年AVGO盈利！META突破！计划内加仓一只！SPY后续看点！",
+        "url": "https://www.youtube.com/watch?v=To4tuWcPOGE",
+        "published_at": "2026-12-12",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -123,8 +123,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 111,
-  "pending_total": 111,
+  "content_backlog_after_run": 112,
+  "pending_total": 112,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -139,6 +139,17 @@
   "historical_backlog_total": 66,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "To4tuWcPOGE",
+      "title": "美股 美联储：嘘，别声张，我印钞！新动向，高盛下调29财年AVGO盈利！META突破！计划内加仓一只！SPY后续看点！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "2AA9iBj_QN4",
@@ -185,17 +196,6 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "IZFIbaE4SO4",
-      "title": "美股 量子计算爆发，IBM突破！提一嘴我的风险投资！CRWD、PANW、FTNT、AMD、MU、SNDK更新！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
       "video_id": "KEFN6xzfcAA",
       "title": "美股 致敬2018反弹陷阱？OpenAI降速引出两个问题！JPM资本支出前景悲观！NVDA风波盘后持续！",
       "content_quality": "Q5",
@@ -210,7 +210,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 111,
+    "provider_waiting_pending": 112,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T18:06:37+00:00",
+  "generated_at": "2026-12-12T09:29:06+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -152,7 +152,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:26+00:00"
+      "last_probe_at": "2026-12-11T18:06:26+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_338824bdf8e5f04c",
@@ -204,7 +205,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:04+00:00"
+      "last_probe_at": "2026-12-11T18:06:04+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_f21cfe3237c5fd7c",
@@ -256,7 +258,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:14+00:00"
+      "last_probe_at": "2026-12-11T18:06:14+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_3a90a1972c0a9127",
@@ -477,7 +480,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:27+00:00"
+      "last_probe_at": "2026-12-11T18:06:27+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_d0d45e5f4fde70e3",
@@ -517,7 +521,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:35+00:00"
+      "last_probe_at": "2026-12-11T18:06:35+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_0893fff08937fd37",
@@ -598,7 +603,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:22+00:00"
+      "last_probe_at": "2026-12-11T18:06:22+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_3ae8021e19f6b076",
@@ -638,7 +644,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:24+00:00"
+      "last_probe_at": "2026-12-11T18:06:24+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_20dd2bb19c558537",
@@ -678,7 +685,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:37+00:00"
+      "last_probe_at": "2026-12-11T18:06:37+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_1bb847d3923b3543",
@@ -800,7 +808,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:29+00:00"
+      "last_probe_at": "2026-12-11T18:06:29+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_62e5d086de149e44",
@@ -881,7 +890,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-11T18:06:32+00:00"
+      "last_probe_at": "2026-12-11T18:06:32+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_8eb11bcd35844155",
