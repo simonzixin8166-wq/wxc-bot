@@ -9,6 +9,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 os.environ["DATA_DIR"] = tempfile.mkdtemp()
 os.environ["GEMINI_API_KEY"] = "k"
 os.environ["GEMINI_CLAIMS_PAUSE"] = "0"
+# 2026-12-12: the A/B arm (examples=v2) passes these to the whole job, so the Tests step saw them and the
+# frozen-test-set case was refused. Tests start from production defaults and set them only where needed.
+for _k in ("GEMINI_CLAIMS_EXAMPLES", "GEMINI_CLAIMS_EXAMPLES_FILE"):
+    os.environ.pop(_k, None)
 import gemini_claims as gc  # noqa: E402
 
 gc.PAUSE = 0
