@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-12T09:29:37Z",
+  "generated_at": "2026-12-13T01:59:35Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,20 +19,19 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "To4tuWcPOGE",
+      "previous_anchor_video_id": "EkLNw903TwY",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "To4tuWcPOGE",
-        "title": "美股 美联储：嘘，别声张，我印钞！新动向，高盛下调29财年AVGO盈利！META突破！计划内加仓一只！SPY后续看点！",
-        "url": "https://www.youtube.com/watch?v=To4tuWcPOGE",
-        "published_at": "2026-12-12",
+        "video_id": "EkLNw903TwY",
+        "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
+        "url": "https://www.youtube.com/watch?v=EkLNw903TwY",
+        "published_at": "",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -123,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 112,
-  "pending_total": 112,
+  "content_backlog_after_run": 113,
+  "pending_total": 113,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -196,21 +195,18 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "KEFN6xzfcAA",
-      "title": "美股 致敬2018反弹陷阱？OpenAI降速引出两个问题！JPM资本支出前景悲观！NVDA风波盘后持续！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
+      "video_id": "EkLNw903TwY",
+      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
       "admission": "pending_content",
       "was_pending": true,
-      "pending_reason": "missing_learning_text"
+      "pending_reason": "awaiting_publication_date"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 112,
+    "provider_waiting_pending": 113,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
