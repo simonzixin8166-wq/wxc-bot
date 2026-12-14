@@ -11,7 +11,7 @@ os.environ["GEMINI_API_KEY"] = "k"
 os.environ["GEMINI_CLAIMS_PAUSE"] = "0"
 # 2026-12-12: the A/B arm (examples=v2) passes these to the whole job, so the Tests step saw them and the
 # frozen-test-set case was refused. Tests start from production defaults and set them only where needed.
-for _k in ("GEMINI_CLAIMS_EXAMPLES", "GEMINI_CLAIMS_EXAMPLES_FILE"):
+for _k in ("GEMINI_CLAIMS_EXAMPLES", "GEMINI_CLAIMS_EXAMPLES_FILE", "GEMINI_CLAIMS_PRICE"):
     os.environ.pop(_k, None)
 import gemini_claims as gc  # noqa: E402
 
@@ -148,6 +148,45 @@ assert "REPLYING TO: 路人: AMD Jan 400 put" in prompt and "id: a2" in prompt
 assert got["a1"]["labels"][0]["ticker_source"] == "context" and got["a2"]["note"] == "unavailable" and meta["missing"] == 1
 assert "zz" not in got
 print("PASS forum batch: context passed, ids matched, missing ids unavailable, foreign ids ignored")
+
+# W50 gap 2: optional author price per label (A/B arm only). Off: no rule in the prompt, price ignored.
+def post_price(url, json=None, timeout=None, headers=None):
+    sent.append(json)
+    return reply({"answers": [
+        {"id": "p1", "labels": [{"symbol": "NVDA", "stance": "buy", "status": "conditional", "price": "182.5",
+                                 "price_kind": "entry"},
+                                {"symbol": "TSLA", "stance": "sell", "status": "conditional", "price": 300, "price_kind": "target"}]},
+        {"id": "p2", "labels": [{"symbol": "AMD", "stance": "bullish", "status": "executed", "instrument": "sell_put",
+                                 "price": "400", "price_kind": "strike"}]},
+        {"id": "p3", "labels": [{"symbol": "MU", "stance": "buy", "status": "executed", "price": "1,250", "price_kind": "entry"},
+                                {"symbol": "QQQ", "stance": "bullish", "status": "opinion", "price": "600", "price_kind": "guess"}]}]})
+
+
+items = [{"id": "p1", "text": "NVDA 182.5 接，TSLA 到 280 就卖"},
+         {"id": "p2", "text": "卖了 put", "context": "路人: AMD Jan 400 put 关吗？"},
+         {"id": "p3", "text": "MU 1250 进了，QQQ 600 应该会到"}]
+sent.clear()
+got, meta = gc.label_batch(items, post=post_price)
+assert "price (optional)" not in sent[0]["input"][0]["text"] and "dropped_prices" not in meta
+assert all("price" not in l for a in got.values() for l in a["labels"]), got
+os.environ["GEMINI_CLAIMS_PRICE"] = "1"
+try:
+    sent.clear()
+    got, meta = gc.label_batch(items, post=post_price)
+    assert "price (optional)" in sent[0]["input"][0]["text"]
+    p1 = {l["symbol"]: l for l in got["p1"]["labels"]}
+    assert p1["NVDA"]["price"] == 182.5 and p1["NVDA"]["price_kind"] == "entry"
+    assert "price" not in p1["TSLA"] and p1["TSLA"]["stance"] == "sell"       # 300 is not in the text: dropped, label kept
+    assert "price" not in got["p2"]["labels"][0]                               # 400 only in REPLYING TO: not the author's
+    p3 = {l["symbol"]: l for l in got["p3"]["labels"]}
+    assert p3["MU"]["price"] == 1250 and "price" not in p3["QQQ"]             # "1,250" vs 1250 matched; bad kind ignored
+    assert meta["dropped_prices"] == 2, meta
+    assert gc.main(["--set", "forum_test", "--out", os.path.join(tempfile.mkdtemp(), "r.json")]) == 2   # frozen: refused
+finally:
+    os.environ.pop("GEMINI_CLAIMS_PRICE", None)
+_wf = (Path(__file__).resolve().parents[1] / ".github/workflows/gemini-claims.yml").read_text(encoding="utf-8")
+assert "GEMINI_CLAIMS_PRICE: ${{ inputs.price == '1' && '1' || '' }}" in _wf and "-price" in _wf
+print("PASS price field: off by default; on -> only prices found in the author's own text, frozen sets refused")
 
 # resume: answered posts are kept, 'unavailable' ones retried, a different set or version is ignored
 assert gc.MODELS[0] == "gemini-3.5-flash"
