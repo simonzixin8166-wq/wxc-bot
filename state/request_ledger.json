@@ -1,19 +1,5 @@
 {
   "days": {
-    "2026-10-30": {
-      "myalphaview:server_action_status": {
-        "count": 4,
-        "paid": false
-      },
-      "telegram:get_updates": {
-        "count": 4,
-        "paid": false
-      },
-      "telegram:send_message": {
-        "count": 11,
-        "paid": false
-      }
-    },
     "2026-10-31": {
       "myalphaview:server_action_status": {
         "count": 6,
@@ -618,15 +604,29 @@
     },
     "2026-12-13": {
       "telegram:get_updates": {
-        "count": 321,
+        "count": 425,
         "paid": false
       },
       "myalphaview:server_action_status": {
-        "count": 10,
+        "count": 12,
         "paid": false
       },
       "telegram:send_message": {
         "count": 3,
+        "paid": false
+      }
+    },
+    "2026-12-14": {
+      "telegram:get_updates": {
+        "count": 147,
+        "paid": false
+      },
+      "myalphaview:server_action_status": {
+        "count": 5,
+        "paid": false
+      },
+      "telegram:send_message": {
+        "count": 2,
         "paid": false
       }
     }
