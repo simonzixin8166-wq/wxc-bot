@@ -51,6 +51,16 @@ ENUMS = {"stance": {"buy", "add", "sell", "trim", "hold", "avoid", "bullish", "b
          "instrument": {"stock", "sell_put", "covered_call", "leaps", "other"},
          "holder": {"author", "author_system"}, "ticker_source": {"text", "context"}}
 NOTES = {None, "needs_article_check", "holdings_list", "unavailable"}
+PRICE_KINDS = {"entry", "target", "stop", "strike", "level"}
+# W50 gap 2 (0/159 author prices recorded): optional price per label, shadow / A/B only, off by default
+PRICE_RULE = """- price (optional): a price the AUTHOR states for THIS label, copied exactly as written (digits only, e.g. 182.5),
+  with price_kind: entry (bought/sold/plan to buy at) | target | stop | strike (option strike) | level (support,
+  resistance, a tier line). Omit both when the author gives no price for this ticker. Never compute or guess a price.
+"""
+
+
+def price_on() -> bool:
+    return os.getenv("GEMINI_CLAIMS_PRICE") == "1"
 
 PROMPT = """You label author claims in one public investment post (Chinese forum post or blog article).
 Return ONLY JSON: {"labels": [ {"symbol": "...", "stance": "...", "status": "...", "instrument": "...",
@@ -141,6 +151,7 @@ def clean(parsed) -> tuple[dict, int]:
         if not isinstance(l, dict):
             dropped += 1
             continue
+        raw_price, raw_kind = l.get("price"), l.get("price_kind")
         l = {k: (str(l.get(k) or "").strip() or None) for k in ("symbol", "stance", "status", "instrument", "holder", "ticker_source")}
         l["holder"] = l["holder"] or "author"
         l["ticker_source"] = l["ticker_source"] or "text"
@@ -150,6 +161,13 @@ def clean(parsed) -> tuple[dict, int]:
             dropped += 1
             continue
         l["symbol"] = sym
+        if price_on() and raw_price not in (None, "") and raw_kind in PRICE_KINDS:
+            try:
+                pv = float(str(raw_price).replace(",", "").lstrip("$"))
+            except ValueError:
+                pv = None
+            if pv and 0 < pv < 1_000_000:
+                l["price"], l["price_kind"] = pv, raw_kind
         key = tuple(l[k] for k in ("symbol", "stance", "status"))
         if key not in seen:
             seen.add(key)
@@ -157,6 +175,22 @@ def clean(parsed) -> tuple[dict, int]:
     note = parsed.get("note")
     note = note if note in NOTES else None
     return {"labels": out, "ambiguous": False, "note": note, "reply_role": None}, dropped
+
+
+def _price_in_text(p: float, text: str) -> bool:
+    """The number must appear in the source text (as written, with or without separators/trailing zeros)."""
+    t = (text or "").replace(",", "").replace("，", "")
+    cands = {f"{p:g}", f"{p:.2f}".rstrip("0").rstrip("."), str(int(p)) if p == int(p) else f"{p:g}"}
+    return any(re.search(rf"(?<![\d.]){re.escape(c)}(?![\d])", t) for c in cands)
+
+
+def check_prices(ans: dict, text: str) -> int:
+    """Drop prices not found in the text (no invented numbers). Returns how many were dropped."""
+    n = 0
+    for l in ans.get("labels") or []:
+        if "price" in l and not _price_in_text(l["price"], text):
+            l.pop("price"); l.pop("price_kind", None); n += 1
+    return n
 
 
 def _call(post, headers: dict, prompt: str):
@@ -234,11 +268,16 @@ def label_post(title: str, text: str, post=None) -> tuple[dict, dict]:
     headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip(), "Content-Type": "application/json",
                "User-Agent": "MyAlphaView-S2-challenger/0.1"}
     prompt = PROMPT.replace("{title}", title or "").replace("{text}", text or "(no body; the title is the whole post)")
+    if price_on():
+        prompt = prompt.replace("\nPOST\n", "\n" + PRICE_RULE + "\nPOST\n", 1)
     r, model, last = _call(post, headers, prompt)
     if r is not None:
         raw = r.json()
         ans, dropped = clean(_extract_json(raw))
-        return ans, {"model": model, "status": 200, "dropped_labels": dropped, "usage": usage(raw)}
+        meta = {"model": model, "status": 200, "dropped_labels": dropped, "usage": usage(raw)}
+        if price_on():
+            meta["dropped_prices"] = check_prices(ans, f"{title or ''}\n{text or ''}")
+        return ans, meta
     return {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}, {"model": None, "status": last}
 
 
@@ -254,6 +293,8 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
         if it.get("context"):
             lines.append(f"  REPLYING TO: {it['context']}")
     prompt = FORUM_PROMPT.replace("{items}", "\n".join(lines))
+    if price_on():
+        prompt = prompt.replace("ITEMS\n", PRICE_RULE + "\nITEMS\n", 1)
     ex_meta = None
     if os.getenv("GEMINI_CLAIMS_EXAMPLES") == "1":
         # December self-correction loop (Owner 2026-12-04): audited examples before ITEMS; off by default
@@ -266,15 +307,20 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
     if r is not None:
         raw = r.json()
         parsed = _extract_json(raw) or {}
-        got, dropped = {}, 0
+        got, dropped, dropped_prices = {}, 0, 0
+        texts = {it["id"]: it.get("text") or "" for it in items}
         for a in parsed.get("answers") or []:
-            if isinstance(a, dict) and str(a.get("id")) in {it["id"] for it in items}:
+            if isinstance(a, dict) and str(a.get("id")) in texts:
                 ans, d = clean(a)
+                if price_on():   # the author's own words only: a price seen only in REPLYING TO is not theirs
+                    dropped_prices += check_prices(ans, texts[str(a["id"])])
                 got[str(a["id"])] = ans
                 dropped += d
-        return ({it["id"]: got.get(it["id"], unavailable) for it in items},
-                {"model": model, "status": 200, "dropped_labels": dropped, "missing": len(items) - len(got),
-                 "usage": usage(raw), "examples": ex_meta})
+        meta = {"model": model, "status": 200, "dropped_labels": dropped, "missing": len(items) - len(got),
+                "usage": usage(raw), "examples": ex_meta}
+        if price_on():
+            meta["dropped_prices"] = dropped_prices
+        return ({it["id"]: got.get(it["id"], unavailable) for it in items}, meta)
     return {it["id"]: unavailable for it in items}, {"model": None, "status": last, "examples": ex_meta}
 
 
@@ -409,6 +455,9 @@ def main(argv=None) -> int:
         # frozen sets are measured once, with the production prompt; an A/B arm never touches them (W49 gap 2)
         print("refused: in-context examples are for the dev sets only; frozen test sets are measured once")
         return 2
+    if price_on() and a.set in ("test", "forum_test"):
+        print("refused: the price field is an A/B arm for the dev sets only; frozen test sets are measured once")
+        return 2
     if (a.batch or a.limit or a.offset) and a.set != "forum_dev":
         ap.error("--batch/--limit/--offset are for the forum dev set only; frozen test sets are measured once as frozen")
     batch = a.batch or FORUM_BATCH
@@ -438,6 +487,7 @@ def main(argv=None) -> int:
             meta["calls"] += 1
             add_usage(meta["tokens"], m.get("usage"), m.get("model"))
             meta["dropped_labels"] += m.get("dropped_labels", 0)
+            meta["dropped_prices"] = meta.get("dropped_prices", 0) + m.get("dropped_prices", 0)
             meta["models"][str(m.get("model"))] = meta["models"].get(str(m.get("model")), 0) + 1
             for iid, ans in got.items():
                 meta["model_unavailable"] += ans.get("note") == "unavailable"
@@ -459,6 +509,7 @@ def main(argv=None) -> int:
         meta["calls"] += 1
         add_usage(meta["tokens"], m.get("usage"), m.get("model"))
         meta["dropped_labels"] += m.get("dropped_labels", 0)
+        meta["dropped_prices"] = meta.get("dropped_prices", 0) + m.get("dropped_prices", 0)
         meta["models"][str(m.get("model"))] = meta["models"].get(str(m.get("model")), 0) + 1
         if ans.get("note") == "unavailable":
             meta["model_unavailable"] += 1
@@ -473,11 +524,18 @@ def main(argv=None) -> int:
            "answers": answers, "production_use": False, "note": "labels only; no source text stored"}
     if gold and a.set in DEV_SETS:
         rep["errors"] = score_errors(scored, {k: v for k, v in gold.items() if k in scored})
+    if price_on():
+        labs = [l for v in scored.values() for l in v.get("labels") or []]
+        rep["prices"] = {"labels": len(labs), "with_price": sum(1 for l in labs if "price" in l),
+                         "dropped_not_in_text": meta.get("dropped_prices", 0),
+                         "by_kind": {k: sum(1 for l in labs if l.get("price_kind") == k) for k in sorted(PRICE_KINDS)}}
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({k: rep[k] for k in ("items", "answered", "complete", "meta", "score")}, ensure_ascii=False))
     if "errors" in rep:
         print("errors " + json.dumps(rep["errors"], ensure_ascii=False))
+    if "prices" in rep:
+        print("prices " + json.dumps(rep["prices"], ensure_ascii=False))
     return 0
 
 

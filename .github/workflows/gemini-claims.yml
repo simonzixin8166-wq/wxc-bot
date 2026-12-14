@@ -33,6 +33,10 @@ on:
         description: "A/B: in-context examples from hard cases v1 or v2 (empty = none, as in production)"
         required: false
         default: ""
+      price:
+        description: "A/B: '1' asks for the author's stated price per label (dev sets only; empty = off, as in production)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -52,10 +56,12 @@ jobs:
       LIMIT: ${{ inputs.limit }}
       OFFSET: ${{ inputs.offset }}
       # a spot check (batch/limit) starts fresh and keeps its own artifact, never mixed with the measured report
-      TAG: ${{ inputs.batch != '' && format('-b{0}', inputs.batch) || '' }}${{ inputs.limit != '' && format('-n{0}', inputs.limit) || '' }}${{ inputs.offset != '' && format('-o{0}', inputs.offset) || '' }}${{ inputs.examples != '' && format('-ex{0}', inputs.examples) || '' }}
+      TAG: ${{ inputs.batch != '' && format('-b{0}', inputs.batch) || '' }}${{ inputs.limit != '' && format('-n{0}', inputs.limit) || '' }}${{ inputs.offset != '' && format('-o{0}', inputs.offset) || '' }}${{ inputs.examples != '' && format('-ex{0}', inputs.examples) || '' }}${{ inputs.price == '1' && '-price' || '' }}
       # A/B arm (W49 gap 2): examples on only when asked; its TAG keeps it off the measured report and the resume path
       GEMINI_CLAIMS_EXAMPLES: ${{ inputs.examples != '' && '1' || '' }}
       GEMINI_CLAIMS_EXAMPLES_FILE: ${{ inputs.examples || 'v1' }}
+      # A/B arm (W50 gap 2): author price field, off unless asked
+      GEMINI_CLAIMS_PRICE: ${{ inputs.price == '1' && '1' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
