@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-13T15:56:00Z",
+  "generated_at": "2026-12-14T06:24:58Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -102,12 +102,11 @@
         "video_id": "RJyjJRVJUlI",
         "title": "The Bitcoin Singularity Is Here",
         "url": "https://www.youtube.com/watch?v=RJyjJRVJUlI",
-        "published_at": "2026-12-08",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -132,7 +131,7 @@
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
     "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
   "historical_backlog_total": 66,
