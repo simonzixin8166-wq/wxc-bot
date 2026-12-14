@@ -120,6 +120,16 @@ s = gc.score({"a": {"labels": [{"symbol": "NBIS", "stance": "buy"}, {"symbol": "
 assert s == {"gold_pairs": 1, "pred_pairs": 2, "matched": 1, "precision": 0.5, "recall": 1.0, "direction_agree": 1}
 print("PASS budget, scoring")
 
+# W50 gap 2: dev runs list the missed / extra / opposite-polarity pairs by id and ticker (no text)
+e = gc.score_errors({"a": {"labels": [{"symbol": "NBIS", "stance": "buy"}, {"symbol": "X", "stance": "sell"}]},
+                     "b": {"labels": [{"symbol": "TSLA", "stance": "sell"}]}, "c": {"labels": []}},
+                    {"a": {"labels": [{"symbol": "NBIS", "stance": "add"}]},
+                     "b": {"labels": [{"symbol": "TSLA", "stance": "bullish"}]},
+                     "c": {"labels": [{"symbol": "AMD", "stance": "buy"}]}})
+assert e == {"missed": [["c", "AMD"]], "extra": [["a", "X"]], "direction_disagree": [["b", "TSLA", "pos", "neg"]]}, e
+assert gc.DEV_SETS == ("dev", "forum_dev")
+print("PASS dev error listing: ids, tickers and polarity only; frozen sets excluded")
+
 # forum mode: several utterances per call, REPLYING TO passed as context, a skipped id becomes unavailable
 sent.clear()
 

@@ -345,6 +345,27 @@ def score(answers: dict, gold: dict) -> dict:
             "direction_agree": sum(1 for k in tp if g[k] & p[k])}
 
 
+def score_errors(answers: dict, gold: dict) -> dict:
+    """Dev sets only (W50 gap 2): which post x ticker pairs were missed, extra or of the opposite polarity.
+    Item ids, tickers and polarity only, never text, so misses can be attributed without opening the artifact."""
+    pos = {"buy", "add", "bullish", "hold"}
+
+    def pairs(src):
+        d = {}
+        for iid, a in src.items():
+            for l in a.get("labels") or []:
+                d.setdefault((iid, l["symbol"]), set()).add("pos" if l["stance"] in pos else "neg")
+        return d
+    g, p = pairs(gold), pairs({k: v for k, v in answers.items() if k in gold})
+    return {"missed": sorted([i, s] for i, s in set(g) - set(p)),
+            "extra": sorted([i, s] for i, s in set(p) - set(g)),
+            "direction_disagree": sorted([i, s, "/".join(sorted(g[(i, s)])), "/".join(sorted(p[(i, s)]))]
+                                         for i, s in set(g) & set(p) if not g[(i, s)] & p[(i, s)])}
+
+
+DEV_SETS = ("dev", "forum_dev")  # frozen test sets are measured once; their errors are not listed, to avoid tuning on them
+
+
 GOLD_FILES = {"dev": "claims_gold_dev_v5.claude_first.jsonl", "test": "claims_gold_test_v5.jsonl",
               "forum_dev": "../forum/claims_gold_forum_dev_v1.claude_first.jsonl",
               "forum_test": "../forum/claims_gold_forum_test_v1.jsonl"}
@@ -450,9 +471,13 @@ def main(argv=None) -> int:
            "gold": GOLD_FILES[a.set],
            "score": score(scored, {k: v for k, v in gold.items() if k in scored}) if gold else None,
            "answers": answers, "production_use": False, "note": "labels only; no source text stored"}
+    if gold and a.set in DEV_SETS:
+        rep["errors"] = score_errors(scored, {k: v for k, v in gold.items() if k in scored})
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({k: rep[k] for k in ("items", "answered", "complete", "meta", "score")}, ensure_ascii=False))
+    if "errors" in rep:
+        print("errors " + json.dumps(rep["errors"], ensure_ascii=False))
     return 0
 
 
