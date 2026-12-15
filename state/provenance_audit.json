@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T10:08:46+00:00",
- "records": 5414,
+ "generated_at": "2026-12-15T10:47:31+00:00",
+ "records": 5424,
  "without_recorded_provenance": 1255,
  "derived_for_unrecorded": {
   "near_publication_observed": 352,
@@ -59798,6 +59798,116 @@
    "first_git_commit": "55804ce7541a5bcb4ad05c14f73fab8fec900b89",
    "gap_hours": 20.6,
    "derived_provenance": "near_publication_observed"
+  },
+  {
+   "id": "c5395c4e59f20fb7ef88",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-14",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "3793fb77fbc661ef726e",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-15",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "5a3386ed053e449a2cc8",
+   "kind": "forum",
+   "author": "低手只会用均线",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-13 10:12:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "83cfa8bf0bc690fae042",
+   "kind": "forum",
+   "author": "低手只会用均线",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-13 19:48:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "a6818305285a876f3d2e",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-14 07:23:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "4d0563048c90ce702ff0",
+   "kind": "forum",
+   "author": "低手只会用均线",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-13 13:06:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "2cbfe17dba94d7ac265c",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-14 07:26:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "66210df1954af9f14638",
+   "kind": "forum",
+   "author": "低手只会用均线",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-13 14:02:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "45b727dc1ac805db4cb7",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-14 07:51:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "2b41d1eea385c3059add",
+   "kind": "forum",
+   "author": "bogbog",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-14 07:34:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
   }
  ]
 }

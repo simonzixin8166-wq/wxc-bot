@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T10:08:47.127563+00:00",
+  "generated_at": "2026-12-15T10:47:32.395604+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -79,9 +79,9 @@
         "structured_view": 34
       },
       "2026-12": {
-        "records": 144,
-        "live_or_unclassified": 144,
-        "excerpt": 144,
+        "records": 148,
+        "live_or_unclassified": 148,
+        "excerpt": 148,
         "structured_view": 4
       }
     },
@@ -124,9 +124,9 @@
         "structured_view": 2
       },
       "2026-12": {
-        "records": 20,
-        "live_or_unclassified": 20,
-        "excerpt": 20,
+        "records": 22,
+        "live_or_unclassified": 22,
+        "excerpt": 22,
         "structured_view": 1
       }
     },
@@ -255,9 +255,9 @@
         "structured_view": 4
       },
       "2026-12": {
-        "records": 11,
-        "live_or_unclassified": 11,
-        "excerpt": 11,
+        "records": 15,
+        "live_or_unclassified": 15,
+        "excerpt": 15,
         "structured_view": 3
       }
     },
@@ -328,13 +328,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 2090,
+      "records": 2094,
       "first_month": "2026-07",
       "last_month": "2026-12",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1179,
-        "in_feed": 2088,
+        "in_feed": 2092,
         "seen_not_in_feed": 0,
         "seen_not_in_feed_examples": [],
         "reason": null
@@ -374,7 +374,7 @@
       "kinds": [
         "blog"
       ],
-      "records": 59,
+      "records": 61,
       "first_month": "2026-11",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -459,7 +459,7 @@
       "kinds": [
         "forum"
       ],
-      "records": 54,
+      "records": 58,
       "first_month": "2026-11",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -518,10 +518,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 5338,
+    "records": 5348,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 3193
+      "excerpt": 3203
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"
