@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-14T06:24:58Z",
+  "generated_at": "2026-12-15T05:01:03Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,16 +19,16 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "EkLNw903TwY",
+      "previous_anchor_video_id": "g8iNsD4YBGc",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "EkLNw903TwY",
-        "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
-        "url": "https://www.youtube.com/watch?v=EkLNw903TwY",
+        "video_id": "g8iNsD4YBGc",
+        "title": "美股 买盘稀缺！多等几天！NVDA、AMD、MSFT、META！ORCL财报！",
+        "url": "https://www.youtube.com/watch?v=g8iNsD4YBGc",
         "published_at": "",
-        "rss_status": "ok",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
           "duration"
@@ -56,20 +56,19 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "c3WXMknq-c8",
+      "previous_anchor_video_id": "k2oUdITxVyc",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "c3WXMknq-c8",
-        "title": "美联储2027加息路径偏鹰，2022年熊市将重演？AVGO财报分析解读，加仓计划更新",
-        "url": "https://www.youtube.com/watch?v=c3WXMknq-c8",
-        "published_at": "2026-12-09",
-        "rss_status": "ok",
+        "video_id": "k2oUdITxVyc",
+        "title": "特斯拉和SpaceX合并事件烂尾！接下来将何去何从，重要更新及操作建议",
+        "url": "https://www.youtube.com/watch?v=k2oUdITxVyc",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -94,14 +93,14 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "RJyjJRVJUlI",
+      "previous_anchor_video_id": "bP5MglQ_gR8",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "RJyjJRVJUlI",
-        "title": "The Bitcoin Singularity Is Here",
-        "url": "https://www.youtube.com/watch?v=RJyjJRVJUlI",
+        "video_id": "bP5MglQ_gR8",
+        "title": "They're Setting Up The AI Bailout",
+        "url": "https://www.youtube.com/watch?v=bP5MglQ_gR8",
         "published_at": "",
         "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
@@ -121,8 +120,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 113,
-  "pending_total": 113,
+  "content_backlog_after_run": 116,
+  "pending_total": 116,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -130,9 +129,9 @@
   "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
     "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
+    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
   },
   "historical_backlog_total": 66,
   "discovery_complete": true,
@@ -193,9 +192,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "EkLNw903TwY",
-      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
+      "author": "Andrei Jikh",
+      "video_id": "bP5MglQ_gR8",
+      "title": "They're Setting Up The AI Bailout",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
@@ -205,7 +204,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 113,
+    "provider_waiting_pending": 116,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
