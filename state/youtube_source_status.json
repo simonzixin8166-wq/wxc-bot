@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-16T02:16:12Z",
+  "generated_at": "2026-12-16T13:29:45Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -126,7 +126,7 @@
   "content_backlog_after_run": 116,
   "pending_total": 116,
   "pending_retry_capped": 0,
-  "historical_demoted_from_pending": 1,
+  "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
   "feed_records_added": 0,
@@ -197,7 +197,7 @@
     {
       "author": "Andrei Jikh",
       "video_id": "bP5MglQ_gR8",
-      "title": "Your Wealth Is About To Be Extracted",
+      "title": "The Next Bailout Is Already Being Planned",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
