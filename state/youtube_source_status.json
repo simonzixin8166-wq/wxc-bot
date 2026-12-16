@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-15T05:01:03Z",
+  "generated_at": "2026-12-16T02:16:12Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,19 +19,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "g8iNsD4YBGc",
+      "previous_anchor_video_id": "tDqr3XHIgnY",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "g8iNsD4YBGc",
-        "title": "美股 买盘稀缺！多等几天！NVDA、AMD、MSFT、META！ORCL财报！",
-        "url": "https://www.youtube.com/watch?v=g8iNsD4YBGc",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "video_id": "tDqr3XHIgnY",
+        "title": "美股 JPM：市场还不够痛！多机构下调标普目标价！",
+        "url": "https://www.youtube.com/watch?v=tDqr3XHIgnY",
+        "published_at": "2026-12-16",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -64,11 +65,12 @@
         "video_id": "k2oUdITxVyc",
         "title": "特斯拉和SpaceX合并事件烂尾！接下来将何去何从，重要更新及操作建议",
         "url": "https://www.youtube.com/watch?v=k2oUdITxVyc",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-14",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -93,19 +95,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "bP5MglQ_gR8",
+      "previous_anchor_video_id": "kogjyJTh9fg",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "bP5MglQ_gR8",
-        "title": "They're Setting Up The AI Bailout",
-        "url": "https://www.youtube.com/watch?v=bP5MglQ_gR8",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "video_id": "kogjyJTh9fg",
+        "title": "Your Wealth Is About To Be Extracted",
+        "url": "https://www.youtube.com/watch?v=kogjyJTh9fg",
+        "published_at": "2026-12-15",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -123,19 +126,41 @@
   "content_backlog_after_run": 116,
   "pending_total": 116,
   "pending_retry_capped": 0,
-  "historical_demoted_from_pending": 0,
+  "historical_demoted_from_pending": 1,
   "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
   "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
+    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
-  "historical_backlog_total": 66,
+  "historical_backlog_total": 67,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "tDqr3XHIgnY",
+      "title": "美股 JPM：市场还不够痛！多机构下调标普目标价！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "g8iNsD4YBGc",
+      "title": "美股 买盘稀缺！多等几天！NVDA、AMD、MSFT、META！ORCL财报！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "To4tuWcPOGE",
@@ -170,31 +195,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "Vt-DAiXClcQ",
-      "title": "美股 半导体重挫！新模型：新云资本支出缩水41%，TSLA、 NVDA、AMD、META、MSFT、TSM！对冲基金买了什么？",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "老李玩钱",
-      "video_id": "zUk4Is-0xOw",
-      "title": "我打算卖出一支股票！年底之前如何做税损收割，减少交税",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
       "author": "Andrei Jikh",
       "video_id": "bP5MglQ_gR8",
-      "title": "They're Setting Up The AI Bailout",
+      "title": "Your Wealth Is About To Be Extracted",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
