@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:32:21+00:00",
+ "generated_at": "2026-12-16T09:56:25+00:00",
  "records": 5442,
  "without_recorded_provenance": 1256,
  "derived_for_unrecorded": {
@@ -59929,10 +59929,10 @@
    "author": "unclestocknotes (Substack)",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-16",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 6.5,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "95f25cceab1d7fbd6c10",
@@ -59940,10 +59940,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-14 22:45:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 31.8,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "82f2289329e9244a3c76",
@@ -59951,10 +59951,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-14 22:32:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 32.0,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "a9cf5c9a7885cfa10215",
@@ -59962,10 +59962,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 07:05:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 23.5,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "b8b56d19b26279a911f5",
@@ -59973,10 +59973,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 07:25:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 23.1,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "bb01d07cfea08e874c5e",
@@ -59984,10 +59984,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-14 22:36:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 31.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "f6acfc7f6f8993ba8057",
@@ -59995,10 +59995,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 07:59:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 22.6,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "9727e0d8f6cd2bb0a1f2",
@@ -60006,10 +60006,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 07:04:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 23.5,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "831043880465768ee656",
@@ -60017,10 +60017,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 07:14:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 23.3,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "8ffd5e2957bedfac0bc8",
@@ -60028,10 +60028,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 08:55:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 21.6,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "56c742a077f8f09559bf",
@@ -60039,10 +60039,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 07:34:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 23.0,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "482cb65a1dcf4d3919d0",
@@ -60050,10 +60050,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 08:50:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 21.7,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "8789e9d56592fec34f54",
@@ -60061,10 +60061,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 08:54:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 21.6,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "11b3711c8c59ecd05cc1",
@@ -60072,10 +60072,10 @@
    "author": "dindindon",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 08:29:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 22.1,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "0ebb94bbf48df0cbece3",
@@ -60083,10 +60083,10 @@
    "author": "dindindon",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 10:13:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 20.3,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "9f297083c3ad79fa9f37",
@@ -60094,10 +60094,10 @@
    "author": "dindindon",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 11:26:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 19.1,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "081ea5c13b7bc153b323",
@@ -60105,10 +60105,10 @@
    "author": "低手只会用均线",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-15 13:45:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-16T06:32:22Z",
+   "first_git_commit": "6f5dff05fc7e6005e7aca8be2976176347f6cbad",
+   "gap_hours": 16.8,
+   "derived_provenance": "near_publication_observed"
   }
  ]
 }
