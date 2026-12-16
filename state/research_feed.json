@@ -249132,9 +249132,1075 @@
       "timestamp_evidence": false,
       "rule_candidate_allowed": false,
       "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "c12d4cf608297b555240",
+      "source": "wenxuecity",
+      "source_kind": "blog",
+      "author": "unclestocknotes (Substack)",
+      "published_at": "2026-12-16",
+      "title": "Oracle $ORCL FY2027 Q2 財報分析",
+      "url": "https://unclestocknotes.substack.com/p/oracle-orcl-fy2027-q2",
+      "excerpt": "View this post on the web at https://unclestocknotes.substack.com/p/oracle-orcl-fy2027-q2\r\n\r\n前陣子大叔研究輝達的信用擔保，也研究 Broadcom 的 AI 設備融資。今天我們來看看 Oracle。\r\n過去研究 Oracle，大叔關心的是資料庫的市占率、企業軟體的續約收入，以及雲端業務能不能追上 Microsoft 與 Amazon。但現在研究 Oracle 需要多看幾張財務報表了。\r\n因為這家公司不只是在賣軟體，也正在投入大量資本，替 AI 客戶蓋資料中心、找電力、買 GPU，還要安排未來好幾年的資金。市場很喜歡看 Oracle 的 RPO 有多少、OCI 營收成長有多快。這些數字當然重要，但大叔更想知道的是：為了拿",
+      "content_chars": 4016,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "ORCL"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": null,
+      "source_entry_key": null,
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": null,
+      "captured_at": "2026-12-16T06:32:07Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forward",
+      "owner_forward_item_id": "C-c2dd1ee015b2",
+      "owner_forward_retrieved_at": "2026-12-16T05:40:49+00:00",
+      "publication_lag_hours": -5.7,
+      "content_sha256": "c2dd1ee015b2787630a1b1c84e54f4d0264269b8dea0fe2121facec0d9d34e77",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forward_timely"
+    },
+    {
+      "id": "95f25cceab1d7fbd6c10",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-14 22:45:00",
+      "title": "谢谢蛙兄鼓励。从来就不在意短期涨涨跌跌，我把每个股票",
+      "url": "https://bbs.wenxuecity.com/cfzh/129911.html",
+      "excerpt": "谢谢蛙兄鼓励。从来就不在意短期涨涨跌跌，我把每个股票\n当成入股公司了， 哈哈，或者当成投资房产了， 没人每天都在意自己的房产今天涨了多少明天跌了多少， 反正又没每天买卖",
+      "content_chars": 84,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129911",
+      "parent_post_id": "129853",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129826",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129853",
+          "author": "我是一只井底蛙",
+          "title": "一直很佩服bog妹妹的观察力和淡定的心态。:-)",
+          "published_at": "2026-12-14 07:40:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:08Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": 1.2,
+      "content_sha256": "5c826eee80203ba4513237ec0be9efa74e3bf1322562d6149860fec53a5c2cda",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "82f2289329e9244a3c76",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-14 22:32:00",
+      "title": "昨晚睡觉去了，尾盘跌这么多，",
+      "url": "https://bbs.wenxuecity.com/cfzh/129909.html",
+      "excerpt": "昨晚睡觉去了，尾盘跌这么多，\n怪不得又变“熊市了”，哈哈\n这几天在日本， 没空看股市。我外公外婆， 爸爸妈妈，舅舅们好几家子都在，看股市会被笑话的\n我觉的并没有看到recession signs ，\n我觉的最坏就是spy第二种情况，但其实那也是好事， 可以有更加powerful uptrends， 2025V.\n会保持cautious bullish 到2027一月份， 之后是strongly bullish 观点\nI might be totally wrong, but 我自己就是这么认为， 不会因为股市每下跌一天就改变一次。 我记得2025时跌的更惨更久，但是我当时就是一直认为是2020V",
+      "content_chars": 301,
+      "images_count": 0,
+      "themes_hint": [
+        "失败复盘"
+      ],
+      "symbols": [
+        "SPY",
+        "BE"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129909",
+      "parent_post_id": "129870",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129826",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129870",
+          "author": "jingke",
+          "title": "bog MM 是说无论有无RECESSION， 股票都会向上？",
+          "published_at": "2026-12-14 09:33:00"
+        },
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "129914",
+            "author": "kinbaily2014",
+            "title": "谢谢bog 妹妹无私分享",
+            "depth": 6,
+            "in_reply_to": "129909",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 04:16:00"
+          },
+          {
+            "post_id": "129923",
+            "author": "jingke",
+            "title": "“ 我记得2025时跌的更惨更久，但是我当时就是一直认为是2020V”: 2025V?",
+            "depth": 6,
+            "in_reply_to": "129909",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 05:29:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:08Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": 1.5,
+      "content_sha256": "880597161c90a99fc4b04762bc8c8160792f00bb89dafcaae03b0fce0cfeaea3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "a9cf5c9a7885cfa10215",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 07:05:00",
+      "title": "因为当时虽然跌的很惨，但是像2020V， even better, a fuller V，",
+      "url": "https://bbs.wenxuecity.com/cfzh/129934.html",
+      "excerpt": "因为当时虽然跌的很惨，但是像2020V， even better, a fuller V，\n不过大多人认为是熊市当时，可我左看右看就是像2020, lol.\n![](images/129934_1.jpg)",
+      "content_chars": 103,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129934",
+      "parent_post_id": "129923",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129826",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129923",
+          "author": "jingke",
+          "title": "“ 我记得2025时跌的更惨更久，但是我当时就是一直认为是2020V”: 2025V?",
+          "published_at": "2026-12-15 05:29:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129939",
+            "author": "bogbog",
+            "title": "其实跌时喊跌，涨时喊涨时最简单最没压力的，哈哈 但是有时候确实不是跌了就是熊市，涨了就是新高",
+            "depth": 8,
+            "in_reply_to": "129934",
+            "body_bytes": 235,
+            "published_at": "2026-12-15 07:25:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-16T06:32:08Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -7.1,
+      "content_sha256": "dbd082ffca35996181f2eeb3e82fffe03db4d891a8efa5594b7dbf49e679607d",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "b8b56d19b26279a911f5",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 07:25:00",
+      "title": "其实跌时喊跌，涨时喊涨时最简单最没压力的，哈哈 但是有时候确实不是跌了就是熊市，涨了就是新高",
+      "url": "https://bbs.wenxuecity.com/cfzh/129939.html",
+      "excerpt": "其实跌时喊跌，涨时喊涨时最简单最没压力的，哈哈 但是有时候确实不是跌了就是熊市，涨了就是新高\n不过只是我个人看法， i might be totally wrong.\n![](images/129939_1.gif)",
+      "content_chars": 108,
+      "images_count": 0,
+      "themes_hint": [
+        "失败复盘"
+      ],
+      "symbols": [
+        "BE"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129939",
+      "parent_post_id": "129934",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129826",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129934",
+          "author": "bogbog",
+          "title": "因为当时虽然跌的很惨，但是像2020V， even better, a fuller V，",
+          "published_at": "2026-12-15 07:05:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:08Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -7.4,
+      "content_sha256": "8a693214954bc88824c4c39214e4d62ab008b26648f21ec4cd1433ebcc460612",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "bb01d07cfea08e874c5e",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-14 22:36:00",
+      "title": "No as long as they can pay. ORCL不惧怕借贷那么多是有原因的，",
+      "url": "https://bbs.wenxuecity.com/cfzh/129910.html",
+      "excerpt": "No as long as they can pay. ORCL不惧怕借贷那么多是有原因的，\n他们有很多的政府定单和政府connections\n不过我没有这个股票，不喜欢oracle",
+      "content_chars": 91,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "ORCL"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129910",
+      "parent_post_id": "129897",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129883",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129897",
+          "author": "云起千百度",
+          "title": "借巨债盈利再好都没用，这是目前市场的看法。早已不是半年多前举债越多越受青睐的局面了。",
+          "published_at": "2026-12-14 14:32:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:08Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": 1.4,
+      "content_sha256": "991ad97efb69121f38c633827530fc8d50798b7c1b830bef2b624ee1d141a5e4",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "f6acfc7f6f8993ba8057",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 07:59:00",
+      "title": "我又加仓了NVDA，",
+      "url": "https://bbs.wenxuecity.com/cfzh/129946.html",
+      "excerpt": "我又加仓了NVDA，\n我觉得很便宜， 当然便宜还可能更便宜，但在合理价位且好公司，我就加，\n![](images/129946_1.gif)\n![](images/129946_2.jpg)",
+      "content_chars": 95,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "NVDA"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "add"
+          ],
+          "attribution": "author_action",
+          "attribution_confidence": "high"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "NVDA",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "abbb84837f415ad557f2d27485ae7e1d91439d592a471d17829fa18ece241dd8",
+          "evidence_chars": 10
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129946",
+      "parent_post_id": "129888",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129886",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129888",
+          "author": "Sunny1698",
+          "title": "en, 重心下移，周线上$117-121那儿有个缺口",
+          "published_at": "2026-12-14 13:29:00"
+        },
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "129957",
+            "author": "10miDream",
+            "title": "非常便宜了！",
+            "depth": 3,
+            "in_reply_to": "129946",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 08:43:00"
+          },
+          {
+            "post_id": "129993",
+            "author": "Sunny1698",
+            "title": "是啊，喜欢的这里买的话拿一段时间也许会有好的回报",
+            "depth": 3,
+            "in_reply_to": "129946",
+            "body_bytes": 154,
+            "published_at": "2026-12-15 13:21:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -8.0,
+      "content_sha256": "60dc36eced0315df2479d0b12ad2b3780249b59e3ef1b96290a72a4dfdf49e61",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "9727e0d8f6cd2bb0a1f2",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 07:04:00",
+      "title": "本来就还不是在熊市，等突破失败了再说吧。",
+      "url": "https://bbs.wenxuecity.com/cfzh/129933.html",
+      "excerpt": "本来就还不是在熊市，等突破失败了再说吧。",
+      "content_chars": 20,
+      "images_count": 0,
+      "themes_hint": [
+        "失败复盘",
+        "趋势确认"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129933",
+      "parent_post_id": "129931",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "129919",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129931",
+          "author": "hahaha2025",
+          "title": "什么时候牛市开始？V型反转？",
+          "published_at": "2026-12-15 06:44:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129935",
+            "author": "小松松",
+            "title": "这次的走势跟以往不同。2018， 2025 都是坏消息落地后几天急跌迅速到底，这次是加息消息出来以后横盘震荡，每天",
+            "depth": 4,
+            "in_reply_to": "129933",
+            "body_bytes": 117,
+            "published_at": "2026-12-15 07:09:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -7.1,
+      "content_sha256": "99e53f53df6c394335138b409ca8c0908007dc65f76a7d65090a5ac5c550a987",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "831043880465768ee656",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 07:14:00",
+      "title": "可以翻一下2025 3月和4月的posts, 也是一样的这次不同。",
+      "url": "https://bbs.wenxuecity.com/cfzh/129937.html",
+      "excerpt": "可以翻一下2025 3月和4月的posts, 也是一样的这次不同。\n比这悲观多了，  苹果一天都是跌9.2%,\n其实每一次跌的时候都应该是一样的感觉，只不过过去了， 就觉得之前的跌的很快很容易，目前这次不一样。\n其实如果SPY像第二种情况跌破664/665,  645/644,  跌到624/625，  也是好事。",
+      "content_chars": 158,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "SPY"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129937",
+      "parent_post_id": "129935",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129919",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129935",
+          "author": "小松松",
+          "title": "这次的走势跟以往不同。2018， 2025 都是坏消息落地后几天急跌迅速到底，这次是加息消息出来以后横盘震荡，每天",
+          "published_at": "2026-12-15 07:09:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129955",
+            "author": "dancingpig",
+            "title": "我现在每天祈祷苹果跌跌跌 ：）",
+            "depth": 6,
+            "in_reply_to": "129937",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 08:35:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -7.2,
+      "content_sha256": "589b316fb862ac41fab742b3809324cbedf8362abc0037f1e55966cff0dbc227",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "8ffd5e2957bedfac0bc8",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 08:55:00",
+      "title": "apple to 230, 我就再加",
+      "url": "https://bbs.wenxuecity.com/cfzh/129963.html",
+      "excerpt": "apple to 230, 我就再加\n![](images/129963_1.gif)\ngood night. You have a nice day~~",
+      "content_chars": 77,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129963",
+      "parent_post_id": "129955",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129919",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129955",
+          "author": "dancingpig",
+          "title": "我现在每天祈祷苹果跌跌跌 ：）",
+          "published_at": "2026-12-15 08:35:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129979",
+            "author": "dancingpig",
+            "title": "Good night, 我没有库存的苹果所以少苛刻，跌到280-300就会加。",
+            "depth": 8,
+            "in_reply_to": "129963",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 11:02:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -8.9,
+      "content_sha256": "6bd890881f21bc6349feb1af766598e2c0bff0406e48a3fadb5244f90dec7ec8",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "56c742a077f8f09559bf",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 07:34:00",
+      "title": "2025 四月份暴涨后，然后又跌了一次， 就是暴涨后的跌也是很恐慌的，",
+      "url": "https://bbs.wenxuecity.com/cfzh/129940.html",
+      "excerpt": "2025 四月份暴涨后，然后又跌了一次， 就是暴涨后的跌也是很恐慌的，\n好像到5月份都很悲观。",
+      "content_chars": 47,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129940",
+      "parent_post_id": "129935",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129919",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129935",
+          "author": "小松松",
+          "title": "这次的走势跟以往不同。2018， 2025 都是坏消息落地后几天急跌迅速到底，这次是加息消息出来以后横盘震荡，每天",
+          "published_at": "2026-12-15 07:09:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129944",
+            "author": "小松松",
+            "title": "我觉得现在就是类似于4 月暴涨后的那次回撤。利空基本上出尽了。",
+            "depth": 6,
+            "in_reply_to": "129940",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 07:51:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -7.6,
+      "content_sha256": "2cdd47ac906212adb3f2ed57f8e61cd9186b32ab8eae5d9ae9d88ceb6c751f76",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "482cb65a1dcf4d3919d0",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 08:50:00",
+      "title": "还没有像2025年四月份那样暴涨突破，",
+      "url": "https://bbs.wenxuecity.com/cfzh/129960.html",
+      "excerpt": "还没有像2025年四月份那样暴涨突破，\n要看反弹， 才会知道是2022或者2025，之前说过。\n现在还不是2022.  不管是2025还是2022，都会反弹的， 就是要看反弹的力度和量，  但根据基本面反弹后变成2022年的概率不大。\n前阵子说过如果是跟2025年相似，是有可能跌到spy664/665, 645/644的，有机会到624、625，\n2025调整比11月20号深， 所以说如果能到664/665其实是好事。",
+      "content_chars": 211,
+      "images_count": 0,
+      "themes_hint": [
+        "趋势确认"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129960",
+      "parent_post_id": "129944",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129919",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129944",
+          "author": "小松松",
+          "title": "我觉得现在就是类似于4 月暴涨后的那次回撤。利空基本上出尽了。",
+          "published_at": "2026-12-15 07:51:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129964",
+            "author": "小松松",
+            "title": "嗯嗯，大盘迟早会给出方向的。同意基本面上不支持2022 的走法。",
+            "depth": 8,
+            "in_reply_to": "129960",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 09:03:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -8.8,
+      "content_sha256": "7719f3973e0d1043a8d41de7dde28e4b227b8ac6ff200d2f0cdd2c3c061d1b85",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "8789e9d56592fec34f54",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-15 08:54:00",
+      "title": "嗯嗯，看反弹",
+      "url": "https://bbs.wenxuecity.com/cfzh/129962.html",
+      "excerpt": "嗯嗯，看反弹",
+      "content_chars": 6,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "129962",
+      "parent_post_id": "129947",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "129947",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "129947",
+          "author": "我是一只井底蛙",
+          "title": "就目前状况，像bog妹妹说的，确实不能说是“熊市”，从图上看",
+          "published_at": "2026-12-15 08:00:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -8.9,
+      "content_sha256": "fc4815379088525411b8aef2612fd5ba75d1336369c0927058d0dd9e2ba11106",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "11b3711c8c59ecd05cc1",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "dindindon",
+      "published_at": "2026-12-15 08:29:00",
+      "title": "12/15 标普五百",
+      "url": "https://bbs.wenxuecity.com/cfzh/129954.html",
+      "excerpt": "12/15 标普五百\n11/07\n股指有可能再回来测试10月5日尚未确认的低点7350.35, 不论测试的结果如何,\n反弹的下一个\n短期性阶段峰值\n大约在十二月初\n。 到时候, 从展现出来的实际高点再来判断是否与明年春天的高点相连接。真正的看点是在明年的春天夏天交接的时候。不过这样的说法已经超出短期讨论的范围, 这里就是留下一个伏笔。\n12/01\n新月开始\n月头旺\n12/06\n标普五百从10月6日高点的下行, 穿过1月28日的高点7002.28, 说明此番下跌的后续发展并不乐观,\n有重新测试低点的可能性\n。\n预期十二月初阶段性高点的时间框架切割点在12月7日至12月9日, 部分原因是因为上一个高点是在10月6日, 按照江恩WD.Gann的概念, 六十度是12月7日。\n12/15 标普五百 测试低点的行动仍在继续",
+      "content_chars": 863,
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "129954",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129954",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "129956",
+            "author": "hahaha2025",
+            "title": "标普五百 测试低点的行动仍在继续, 测低行动可能继续到十二月下旬",
+            "depth": 1,
+            "in_reply_to": "129954",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 08:40:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -8.5,
+      "content_sha256": "bf330dc0511b073efcfaacf5cd4f91f8bbeb3cda366aa4320c1655f9ca3acdc7",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "0ebb94bbf48df0cbece3",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "dindindon",
+      "published_at": "2026-12-15 10:13:00",
+      "title": "12/15 CRCL",
+      "url": "https://bbs.wenxuecity.com/cfzh/129975.html",
+      "excerpt": "12/15 CRCL\n08/11 Circle Internet Group (CRCL)\nCRCL是一个金融衍生产品, 个人建议远离这种复杂普通人看不懂的东东, 今日的新闻, 那又是花街一小撮人在那边煽风点火。郑重声明, 纯属个人意见 请勿抛砖。\n09/04\nCRCL 这一波上冲的动能也差不多用尽了, 属于下降趋势中的一个counter-trend反弹。华尔街分析师对 Circle Internet Group (CRCL) 的看法存在极大的分歧：\n极度乐观派\n：花旗集团（Citi）最高目标价看至243 美元。\n看空派\n: 摩根士丹利（Morgan Stanley）将其评级下调至“减持”，目标价砍至 37 美元\n12/15 CRCL 创下新低，11/02 摩根士丹利向下修正目标价从37到34。\n摩根士丹利先后",
+      "content_chars": 594,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "129975",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129975",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-16T06:32:09Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -10.2,
+      "content_sha256": "4ef73a649d19f3e1198cc4ed2a506878b6920ddff73d5331a2233ec5866cf2ef",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "9f297083c3ad79fa9f37",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "dindindon",
+      "published_at": "2026-12-15 11:26:00",
+      "title": "12/15 回顾华尔街主要投行2026年年底的预测目标。",
+      "url": "https://bbs.wenxuecity.com/cfzh/129981.html",
+      "excerpt": "12/15 回顾华尔街主要投行2026年年底的预测目标。\n1月18日  华尔街密集发布2026年市场展望:\n7500 - 8000 摩根大通 (JPMorgan)\n8000 德意志银行 (Deutsche Bank)\n8100 奥本海默 (Oppenheimer)\n7800 摩根士丹利 (Morgan Stanley)\n7500 汇丰 (HSBC)\n7400 巴克萊 (Barclays)\n7200 富国銀行 (Wells Fargo)\n7700 Tom Lee ZT:\n华尔街神算子Tom Lee预测标普500年底达7700点\n12/15  回顾华尔街主要投行2026年年底的预测目标。\n标普五百今年的开盘价是6887.01, 目前价位在~6943。以目前的态势，华尔街年初的预测可以说是全军覆没。",
+      "content_chars": 351,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "129981",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129981",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 5,
+        "replies": [
+          {
+            "post_id": "129982",
+            "author": "名校FAN",
+            "title": "嗯；我家LG就老笑话这些预测，说都是坐在一起的同事，太了解他们啦，哈哈",
+            "depth": 1,
+            "in_reply_to": "129981",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 11:35:00"
+          },
+          {
+            "post_id": "129984",
+            "author": "SGZ",
+            "title": "这几年都是这样，没准过",
+            "depth": 1,
+            "in_reply_to": "129981",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 11:44:00"
+          },
+          {
+            "post_id": "129987",
+            "author": "jliu6667",
+            "title": "If the S&P 500 finishes December 2026 in the red",
+            "depth": 1,
+            "in_reply_to": "129981",
+            "body_bytes": 11310,
+            "published_at": "2026-12-15 12:02:00"
+          },
+          {
+            "post_id": "129989",
+            "author": "NewLeaf2021",
+            "title": "花街谈展望=秀才论打仗",
+            "depth": 1,
+            "in_reply_to": "129981",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 12:32:00"
+          },
+          {
+            "post_id": "129997",
+            "author": "ozstart",
+            "title": "富国靠谱",
+            "depth": 1,
+            "in_reply_to": "129981",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 13:51:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-16T06:32:10Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -11.4,
+      "content_sha256": "16880b126ab011fad637ff118850377c9c545d8a7593c1e320267511a83bd4a0",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "081ea5c13b7bc153b323",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "低手只会用均线",
+      "published_at": "2026-12-15 13:45:00",
+      "title": "明天关注SPX",
+      "url": "https://bbs.wenxuecity.com/cfzh/129996.html",
+      "excerpt": "明天关注SPX\n1. RSI接近30\n2. K~1\n3. 股价刚跌破布林带下沿\n4. 明天股价进一步往下跌破布林带下沿, 超反弹买点? 不知道对科技股影响有多大?\n![](images/129996_1.jpg)",
+      "content_chars": 106,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "129996",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "129996",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 6,
+        "replies": [
+          {
+            "post_id": "129998",
+            "author": "bigbadwolf",
+            "title": "出了Lower High， 拼命不能出Lower low.",
+            "depth": 1,
+            "in_reply_to": "129996",
+            "body_bytes": 99,
+            "published_at": "2026-12-15 13:54:00"
+          },
+          {
+            "post_id": "130001",
+            "author": "小松松",
+            "title": "SPY 和QQQ不同步是个问题。 这次回调时间长的原因也是如此",
+            "depth": 1,
+            "in_reply_to": "129996",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 13:58:00"
+          },
+          {
+            "post_id": "130002",
+            "author": "小松松",
+            "title": "希望SPY 的RSI破30 是整轮回调的底部",
+            "depth": 1,
+            "in_reply_to": "129996",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 14:00:00"
+          },
+          {
+            "post_id": "130003",
+            "author": "hahaha2025",
+            "title": "qqq 破了632，很大可能要去 606，580也有可能",
+            "depth": 1,
+            "in_reply_to": "129996",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 14:04:00"
+          },
+          {
+            "post_id": "130004",
+            "author": "西糖胡同",
+            "title": "SPY可能要到670ish",
+            "depth": 1,
+            "in_reply_to": "129996",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 14:54:00"
+          },
+          {
+            "post_id": "130005",
+            "author": "10miDream",
+            "title": "多谢提醒",
+            "depth": 1,
+            "in_reply_to": "129996",
+            "body_bytes": 0,
+            "published_at": "2026-12-15 15:05:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-16T06:32:10Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-15T23:45:55+00:00",
+      "publication_lag_hours": -13.8,
+      "content_sha256": "9fd2cf9464f50bc6f2692899e83ba4d5752589a5993a254206b11011ac4dd7b4",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
     }
   ],
-  "updated_at": "2026-12-16T02:15:44Z",
+  "updated_at": "2026-12-16T06:32:10Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
