@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T02:42:27+00:00",
+ "generated_at": "2026-12-17T18:24:47+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 526,
-  "ce5": 14
+  "gemini": 528,
+  "ce5": 1
  },
  "lookback_days": 21,
- "records_scanned": 540,
+ "records_scanned": 529,
  "records_excluded_by_flags": 3,
  "claims": [
   {
@@ -2065,6 +2065,57 @@
    "instrument": "stock",
    "price": null,
    "sentence_sha256": "4ef73a649d19f3e1198cc4ed2a506878b6920ddff73d5331a2233ec5866cf2ef",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "1fa57540e6fcc3441831",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130024.html",
+   "published_at": "2026-12-15 18:03:00",
+   "first_seen": "2026-12-17T02:42:27Z",
+   "provenance": "near_publication_observed",
+   "symbol": "AAPL",
+   "stance": "bearish",
+   "status": "opinion",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "76a6023e0c37e23578bf5c78a3a10f9905b603eb72d28a06e7d045c802d65505",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "1fa57540e6fcc3441831",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130024.html",
+   "published_at": "2026-12-15 18:03:00",
+   "first_seen": "2026-12-17T02:42:27Z",
+   "provenance": "near_publication_observed",
+   "symbol": "AAPL",
+   "stance": "hold",
+   "status": "executed",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "76a6023e0c37e23578bf5c78a3a10f9905b603eb72d28a06e7d045c802d65505",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "9931eddaa55124ff6440",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130025.html",
+   "published_at": "2026-12-15 18:12:00",
+   "first_seen": "2026-12-17T02:42:27Z",
+   "provenance": "near_publication_observed",
+   "symbol": "PLTR",
+   "stance": "hold",
+   "status": "executed",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "19118846836e3b7fc23bc325e61091d6b384c4c98eab9eb39a71a8b777c236b6",
    "extractor": "gemini-claims-0.2"
   }
  ],
