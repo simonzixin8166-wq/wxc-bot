@@ -77,3 +77,11 @@ rows, daily = s.run(index, set(), set(), max_calls=0, post=ok, get_image=img)
 assert rows == [] and daily["calls"] == 0 and daily["stop"] == "budget"
 
 print("owner image shadow tests OK")
+
+# Owner 2026-12-17: per-run cap 8 (was 5), never past the Pacific day's total minus the learning loop's reserve
+assert s.MAX_CALLS == 8 and s.DAY_TOTAL == 20 and s.LOOP_RESERVE == 3
+assert s.day_budget(8, 2) == 8          # backlog done: text shadow ~2 calls -> images get the full 8
+assert s.day_budget(8, 10) == 7         # text backlog still running: 20 - 3 - 10
+assert s.day_budget(8, 14) == 3 and s.day_budget(8, 17) == 0 and s.day_budget(8, 25) == 0
+assert s.day_budget(0, 0) == 0          # IMAGE_SHADOW_MAX_CALLS=0 rollback still wins
+print("PASS image shadow budget: 8 per run, capped by what is left of the Pacific quota day")
