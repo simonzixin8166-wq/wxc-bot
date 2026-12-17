@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-17T17:54:48Z",
+  "generated_at": "2026-12-17T22:00:36Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -123,13 +123,13 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 117,
-  "pending_total": 117,
+  "content_backlog_after_run": 116,
+  "pending_total": 116,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 0,
-  "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 0,
+  "admitted_from_pending": 1,
+  "nonforward_timestamp_unknown_admitted": 1,
+  "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -195,22 +195,28 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "EkLNw903TwY",
-      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
+      "author": "Andrei Jikh",
+      "video_id": "bP5MglQ_gR8",
+      "title": "Your Wealth Is About To Be Extracted",
+      "published_at": "",
+      "transcript_status": "available",
+      "content_quality": "Q4",
+      "content_provider": "pickscribe.com",
       "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
+      "content_chars": 733,
+      "symbols": [
+        "BE"
+      ],
+      "operations": 0,
+      "admission": "research_feed_nonforward_timestamp_unknown",
+      "was_pending": true
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 117,
+    "provider_waiting_pending": 116,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
