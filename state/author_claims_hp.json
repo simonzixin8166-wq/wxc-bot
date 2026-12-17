@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T21:42:13+00:00",
+ "generated_at": "2026-12-17T02:42:27+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 512,
-  "ce5": 18
+  "gemini": 526,
+  "ce5": 14
  },
  "lookback_days": 21,
- "records_scanned": 530,
+ "records_scanned": 540,
  "records_excluded_by_flags": 3,
  "claims": [
   {
@@ -1983,6 +1983,40 @@
    "extractor": "gemini-claims-0.2"
   },
   {
+   "record_id": "82f2289329e9244a3c76",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/129909.html",
+   "published_at": "2026-12-14 22:32:00",
+   "first_seen": "2026-12-16T06:32:22Z",
+   "provenance": "near_publication_observed",
+   "symbol": "SPY",
+   "stance": "bullish",
+   "status": "opinion",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "880597161c90a99fc4b04762bc8c8160792f00bb89dafcaae03b0fce0cfeaea3",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "bb01d07cfea08e874c5e",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/129910.html",
+   "published_at": "2026-12-14 22:36:00",
+   "first_seen": "2026-12-16T06:32:22Z",
+   "provenance": "near_publication_observed",
+   "symbol": "ORCL",
+   "stance": "avoid",
+   "status": "opinion",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "991ad97efb69121f38c633827530fc8d50798b7c1b830bef2b624ee1d141a5e4",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
    "record_id": "f6acfc7f6f8993ba8057",
    "author": "bogbog",
    "source_kind": "forum",
@@ -1993,11 +2027,45 @@
    "symbol": "NVDA",
    "stance": "add",
    "status": "executed",
-   "hp_gate": "first_person_executed_trade",
+   "hp_gate": "gemini_label",
    "instrument": "stock",
    "price": null,
-   "sentence_sha256": "abbb84837f415ad557f2d27485ae7e1d91439d592a471d17829fa18ece241dd8",
-   "extractor": "ce-5-hp"
+   "sentence_sha256": "60dc36eced0315df2479d0b12ad2b3780249b59e3ef1b96290a72a4dfdf49e61",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "8ffd5e2957bedfac0bc8",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/129963.html",
+   "published_at": "2026-12-15 08:55:00",
+   "first_seen": "2026-12-16T06:32:22Z",
+   "provenance": "near_publication_observed",
+   "symbol": "AAPL",
+   "stance": "add",
+   "status": "conditional",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "6bd890881f21bc6349feb1af766598e2c0bff0406e48a3fadb5244f90dec7ec8",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "0ebb94bbf48df0cbece3",
+   "author": "dindindon",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/129975.html",
+   "published_at": "2026-12-15 10:13:00",
+   "first_seen": "2026-12-16T06:32:22Z",
+   "provenance": "near_publication_observed",
+   "symbol": "CRCL",
+   "stance": "avoid",
+   "status": "opinion",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "4ef73a649d19f3e1198cc4ed2a506878b6920ddff73d5331a2233ec5866cf2ef",
+   "extractor": "gemini-claims-0.2"
   }
  ],
  "claims_status": "experimental_unvalidated",
