@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-17T22:00:36Z",
+  "generated_at": "2026-12-18T01:29:08Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,15 +19,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "2LH-KaKKDRI",
+      "previous_anchor_video_id": "pM8YyE6xErg",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "2LH-KaKKDRI",
-        "title": "美股 见底了吗？重要：机构重启AI放贷！一根阳线改变信仰！TSM、AMD、MU举例！",
-        "url": "https://www.youtube.com/watch?v=2LH-KaKKDRI",
-        "published_at": "2026-12-17",
+        "video_id": "pM8YyE6xErg",
+        "title": "美股 最简单部分近尾声！MU财报大幅回吐！AVGO、MRVL、NVDA、AMD、AMZN、META、MSFT！",
+        "url": "https://www.youtube.com/watch?v=pM8YyE6xErg",
+        "published_at": "2026-12-18",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -123,13 +123,13 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 116,
-  "pending_total": 116,
+  "content_backlog_after_run": 117,
+  "pending_total": 117,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 1,
-  "nonforward_timestamp_unknown_admitted": 1,
-  "feed_records_added": 1,
+  "admitted_from_pending": 0,
+  "nonforward_timestamp_unknown_admitted": 0,
+  "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -139,6 +139,17 @@
   "historical_backlog_total": 67,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "pM8YyE6xErg",
+      "title": "美股 最简单部分近尾声！MU财报大幅回吐！AVGO、MRVL、NVDA、AMD、AMZN、META、MSFT！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "2LH-KaKKDRI",
@@ -184,39 +195,22 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "2AA9iBj_QN4",
-      "title": "美股 美联储沃什放鹰：不关心股市！真要命，NVDA 炒作10-Q按分钟！什么不变？新增什么？AMZN、MSFT被欧盟、司法部一起锤！",
+      "author": "Andrei Jikh",
+      "video_id": "U1A_-l6WJU8",
+      "title": "Bitcoin Is Crashing, AI Threatens Encryption",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "bP5MglQ_gR8",
-      "title": "Your Wealth Is About To Be Extracted",
-      "published_at": "",
-      "transcript_status": "available",
-      "content_quality": "Q4",
-      "content_provider": "pickscribe.com",
-      "rule_candidate_allowed": false,
-      "content_chars": 733,
-      "symbols": [
-        "BE"
-      ],
-      "operations": 0,
-      "admission": "research_feed_nonforward_timestamp_unknown",
-      "was_pending": true
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 116,
+    "provider_waiting_pending": 117,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
