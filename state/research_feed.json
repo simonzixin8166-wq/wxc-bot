@@ -251009,9 +251009,1470 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "afe62dad894769b9a5b0",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 15:50:00",
+      "title": "小松松最乐观, 看的远。 三心怎么不见了？ 他在股市跌的时候也一般比较正能量",
+      "url": "https://bbs.wenxuecity.com/cfzh/130135.html",
+      "excerpt": "小松松最乐观, 看的远。 三心怎么不见了？ 他在股市跌的时候也一般比较正能量",
+      "content_chars": 38,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130135",
+      "parent_post_id": "130094",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130047",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130094",
+          "author": "小松松",
+          "title": "对，中长期没问题。",
+          "published_at": "2026-12-16 12:39:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130142",
+            "author": "小松松",
+            "title": "三心家里有事暂时不能来了。希望他一切都好。其实美股长牛，目前公司盈利又好，闭着眼熬过这一段就好。谢谢bog 妹妹的智慧和",
+            "depth": 5,
+            "in_reply_to": "130135",
+            "body_bytes": 45,
+            "published_at": "2026-12-16 16:42:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-18T01:39:33Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 8.2,
+      "content_sha256": "c2978426f7f7503280a40d60de933ec4ccc935c2556c10c2c392c966a0a5e3b3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "18cf3efa04df07025d7d",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 15:44:00",
+      "title": "我也希望有更多的钱可以囤货， 太多便宜优质资产，",
+      "url": "https://bbs.wenxuecity.com/cfzh/130133.html",
+      "excerpt": "我也希望有更多的钱可以囤货， 太多便宜优质资产，\n![](images/130133_1.gif)",
+      "content_chars": 49,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130133",
+      "parent_post_id": "130122",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130047",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130122",
+          "author": "Lazymm",
+          "title": "大机构不缺，我缺 ^-^ 下回我也出来点儿。哈哈哈，九十月份没想调仓的另一个原因是没看到stealing sell",
+          "published_at": "2026-12-16 14:46:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:33Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 8.3,
+      "content_sha256": "2f3c3bcd42cee7c1b85aa40727b52c2d22795c7dc7ce5b28ef6ada3fa9d34528",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "6fbaf3e9c06e109c134f",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 15:47:00",
+      "title": "Holiday. 应该到圣诞后的那一周量会开始大一些，大钱开始采购新一轮财报的公司，",
+      "url": "https://bbs.wenxuecity.com/cfzh/130134.html",
+      "excerpt": "Holiday. 应该到圣诞后的那一周量会开始大一些，大钱开始采购新一轮财报的公司，\n主要几个大科技都应该是非常好的财报",
+      "content_chars": 60,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130134",
+      "parent_post_id": "130118",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130095",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130118",
+          "author": "SGZ",
+          "title": "今天成交量不大，不好太乐观",
+          "published_at": "2026-12-16 14:19:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 8.2,
+      "content_sha256": "f41ab8b18f08cedf130453b42a05e819e1c4c9f9c99bc12a79d1caad82f166d9",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "256a9e99a0c5712a03cf",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 16:14:00",
+      "title": "这是NVDA在118被拉起的原因吗？",
+      "url": "https://bbs.wenxuecity.com/cfzh/130139.html",
+      "excerpt": "这是NVDA在118被拉起的原因吗？\n![](images/130139_1.gif)\n还好暂时没跌破我说的比较难跌下去的118-120， 嘻嘻",
+      "content_chars": 72,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "NVDA"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130139",
+      "parent_post_id": "130117",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130117",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130117",
+          "author": "香虞",
+          "title": "Anthropic is reportedly in talks to purchase $17B NVDA  chip",
+          "published_at": "2026-12-16 14:14:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 7.8,
+      "content_sha256": "8d3ffa5c7006bc81f5b718027ad8f60aed30ddb86d5a4229aebf5494886cc8d3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "481bf6ca7f30344b35be",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 16:16:00",
+      "title": "不知道，这几天没在美国，没听八卦。 但是$NVDA即使下面的6个月0增长也值190",
+      "url": "https://bbs.wenxuecity.com/cfzh/130140.html",
+      "excerpt": "不知道，这几天没在美国，没听八卦。 但是$NVDA即使下面的6个月0增长也值190",
+      "content_chars": 41,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "NVDA"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130140",
+      "parent_post_id": "130138",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130138",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130138",
+          "author": "chyang98",
+          "title": "有人认可其观点吗？",
+          "published_at": "2026-12-16 16:13:00"
+        },
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "130144",
+            "author": "名校FAN",
+            "title": "我刚从香港回来，哈哈",
+            "depth": 2,
+            "in_reply_to": "130140",
+            "body_bytes": 0,
+            "published_at": "2026-12-16 16:49:00"
+          },
+          {
+            "post_id": "130152",
+            "author": "huahuaflower",
+            "title": "Bog MM 是不是去出席霍启山婚礼了 哈哈哈",
+            "depth": 2,
+            "in_reply_to": "130140",
+            "body_bytes": 0,
+            "published_at": "2026-12-16 18:23:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 7.7,
+      "content_sha256": "88d84c599e06e03e2972ed50135203fa9124c61eb2e4777898c9100ecffee2d3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "357cead3c667b13e4b9c",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 17:50:00",
+      "title": "欢迎来香港。 我过两天还会回到香港，",
+      "url": "https://bbs.wenxuecity.com/cfzh/130149.html",
+      "excerpt": "欢迎来香港。 我过两天还会回到香港，\n要去参加演唱会， 这事肯定不能耽误，哈哈\n![](images/130149_1.gif)",
+      "content_chars": 64,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130149",
+      "parent_post_id": "130144",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130138",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130144",
+          "author": "名校FAN",
+          "title": "我刚从香港回来，哈哈",
+          "published_at": "2026-12-16 16:49:00"
+        },
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "130150",
+            "author": "桃花源里人家",
+            "title": "是去演唱？",
+            "depth": 4,
+            "in_reply_to": "130149",
+            "body_bytes": 0,
+            "published_at": "2026-12-16 18:12:00"
+          },
+          {
+            "post_id": "130158",
+            "author": "名校FAN",
+            "title": "哈哈，Enjoy",
+            "depth": 4,
+            "in_reply_to": "130149",
+            "body_bytes": 0,
+            "published_at": "2026-12-16 19:36:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 6.2,
+      "content_sha256": "fa93138559068922aa5bed2c8c4baf5f04628770ab46563c9c03c733b4578f33",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "711c2696f46f63aa0123",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-16 18:16:00",
+      "title": "nah, 就我这唱歌水平，骗我外婆差不多。 去追星，哈哈哈",
+      "url": "https://bbs.wenxuecity.com/cfzh/130151.html",
+      "excerpt": "nah, 就我这唱歌水平，骗我外婆差不多。 去追星，哈哈哈\n主要是跟朋友们去看演唱会\n![](images/130151_1.gif)",
+      "content_chars": 67,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130151",
+      "parent_post_id": "130150",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130138",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130150",
+          "author": "桃花源里人家",
+          "title": "是去演唱？",
+          "published_at": "2026-12-16 18:12:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130160",
+            "author": "Lazymm",
+            "title": "About Life 华仔耶",
+            "depth": 6,
+            "in_reply_to": "130151",
+            "body_bytes": 0,
+            "published_at": "2026-12-16 19:38:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": 5.7,
+      "content_sha256": "d9b1a99469fe4a508a615c92329dbb6a39d680139baeb19d66c23f7637746606",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "9f1c985ddc2e8c54f9ed",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 07:09:00",
+      "title": "香港婚禮精緻嘅食物, 我只关心这个,哈哈哈,开个玩笑.",
+      "url": "https://bbs.wenxuecity.com/cfzh/130197.html",
+      "excerpt": "香港婚禮精緻嘅食物, 我只关心这个,哈哈哈,开个玩笑.",
+      "content_chars": 27,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130197",
+      "parent_post_id": "130152",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130138",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130152",
+          "author": "huahuaflower",
+          "title": "Bog MM 是不是去出席霍启山婚礼了 哈哈哈",
+          "published_at": "2026-12-16 18:23:00"
+        },
+        "reply_count": 0,
+        "replies": [],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.2,
+      "content_sha256": "12fc5b7420ab3e1751a8ed4bf839da6bfce80737eb8984cc48adee6374697aeb",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "3aa32964f3e18eabf567",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "低手只会用均线",
+      "published_at": "2026-12-17 05:52:00",
+      "title": "今天关注QQQ",
+      "url": "https://bbs.wenxuecity.com/cfzh/130178.html",
+      "excerpt": "今天关注QQQ\nhttps://finviz.com/stock?t=QQQ&p=d",
+      "content_chars": 42,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "QQQ"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "130178",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130178",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "130179",
+            "author": "MarkUp",
+            "title": "Appreciate it! SOXL profits need somewhere to go",
+            "depth": 1,
+            "in_reply_to": "130178",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 06:09:00"
+          },
+          {
+            "post_id": "130183",
+            "author": "香虞",
+            "title": "刚才干活  错过了均线兄的帖子  是要关注交易量和e8/e21和s50吗？",
+            "depth": 1,
+            "in_reply_to": "130178",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 06:29:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -5.9,
+      "content_sha256": "0755cda4bc4f7a29be0644a1403a938d8d4a10bdaefdf9b68a651405bad87706",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "f306e167bb0ca301fe75",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "低手只会用均线",
+      "published_at": "2026-12-17 06:33:00",
+      "title": "见贴中Link",
+      "url": "https://bbs.wenxuecity.com/cfzh/130184.html",
+      "excerpt": "见贴中Link",
+      "content_chars": 7,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130184",
+      "parent_post_id": "130183",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130178",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130183",
+          "author": "香虞",
+          "title": "刚才干活  错过了均线兄的帖子  是要关注交易量和e8/e21和s50吗？",
+          "published_at": "2026-12-17 06:29:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130187",
+            "author": "香虞",
+            "title": "多谢",
+            "depth": 3,
+            "in_reply_to": "130184",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 06:51:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -6.5,
+      "content_sha256": "7c3ff1324859006fc035cd03cc260720aea2d7b2d4f5c2acd60f0976907b4042",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "f078c0524ccf0e8bd321",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 07:12:00",
+      "title": "恭喜呀, 美国股市的优质股票越跌价值越大,每次市场恢复的时候都是\"财富\"暴涨,",
+      "url": "https://bbs.wenxuecity.com/cfzh/130199.html",
+      "excerpt": "恭喜呀, 美国股市的优质股票越跌价值越大,每次市场恢复的时候都是\"财富\"暴涨,\n蛙兄胆大心细, 不negative,心态好,不发财都难.",
+      "content_chars": 68,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130199",
+      "parent_post_id": "130180",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130180",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130180",
+          "author": "我是一只井底蛙",
+          "title": "赌一把：盘前129.48加仓英伟达，用尽了最后一颗子弹。现在英伟达成为最大持仓，8%",
+          "published_at": "2026-12-17 06:16:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130201",
+            "author": "小松松",
+            "title": "说得对！",
+            "depth": 2,
+            "in_reply_to": "130199",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 07:15:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:34Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.2,
+      "content_sha256": "3a98ca96bd26c47f7f6e84ae4bfce92c2154b153f53ba6da97351f81b425c401",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "54d6fd0d26b8e3381933",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 07:27:00",
+      "title": "我的“应该不需要一周到的685”，",
+      "url": "https://bbs.wenxuecity.com/cfzh/130209.html",
+      "excerpt": "我的“应该不需要一周到的685”，\nlol,  说的太aggressive哈，保守说应该是1-2周左右。\n其实我只是想表达， qqq有机会去625-30，  因为大钱要买进， 但是是要强力快速拉起的，\n还有想表达的即使是熊市也会反弹的，到了685左右我们会比较清楚会是2025， 还是2022， 而不是现在就是2022， 不用太悲观",
+      "content_chars": 166,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "QQQ"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "QQQ",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "b973731d046647a0b475449959697da059a76129c9287d981e199d5c82625d22",
+          "evidence_chars": 46
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130209",
+      "parent_post_id": "130205",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130190",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130205",
+          "author": "小松松",
+          "title": "就算死猫跳也一般4 到5 天，QQQ 如果站稳E20 后面是675，685。",
+          "published_at": "2026-12-17 07:19:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130216",
+            "author": "小松松",
+            "title": "嗯嗯，照这个速度，你说的一周回685 是可能实现滴～2022 的宏观环境比现在差很多，大盘其实没有理由走出2022。只是",
+            "depth": 3,
+            "in_reply_to": "130209",
+            "body_bytes": 219,
+            "published_at": "2026-12-17 07:33:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.5,
+      "content_sha256": "92856c1598d3407dc95f8eb00b4b9193890ca13fc4e4a6592a1278ecf1fa680b",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "ed42449a9761d6b22d8a",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 07:35:00",
+      "title": "一月份SPY应该还有机会调整一下，",
+      "url": "https://bbs.wenxuecity.com/cfzh/130217.html",
+      "excerpt": "一月份SPY应该还有机会调整一下，\n因为大钱要买进，\n所以我说cautiously bullish 包括2027年的一月份， 但是之后2027还是维持strongly bullish的观点",
+      "content_chars": 94,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "SPY"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130217",
+      "parent_post_id": "130216",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130190",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130216",
+          "author": "小松松",
+          "title": "嗯嗯，照这个速度，你说的一周回685 是可能实现滴～2022 的宏观环境比现在差很多，大盘其实没有理由走出2022。只是",
+          "published_at": "2026-12-17 07:33:00"
+        },
+        "reply_count": 3,
+        "replies": [
+          {
+            "post_id": "130245",
+            "author": "dancingpig",
+            "title": "有道理！",
+            "depth": 5,
+            "in_reply_to": "130217",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 10:49:00"
+          },
+          {
+            "post_id": "130246",
+            "author": "Blueberrydonut",
+            "title": "谢谢bog妹妹分享可以看明白的马前炮:)",
+            "depth": 5,
+            "in_reply_to": "130217",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 10:51:00"
+          },
+          {
+            "post_id": "130249",
+            "author": "家里好",
+            "title": "那我节日不消费了， 攒下来 1月份加仓:)",
+            "depth": 5,
+            "in_reply_to": "130217",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 11:09:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.6,
+      "content_sha256": "fc0980beb247219c8526c8b0c33b87388a0b0361dfb5373855c43cd3b5155f3f",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "62cc4e285075c9f06de2",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 07:56:00",
+      "title": "需要连续站上蛙兄说的neckline 800两天， 站上了下一站就是1040-1050左右",
+      "url": "https://bbs.wenxuecity.com/cfzh/130225.html",
+      "excerpt": "需要连续站上蛙兄说的neckline 800两天， 站上了下一站就是1040-1050左右",
+      "content_chars": 45,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130225",
+      "parent_post_id": "130198",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130192",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130198",
+          "author": "oldsoul88",
+          "title": "Mu站上800后，算突破了吧",
+          "published_at": "2026-12-17 07:10:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130231",
+            "author": "oldsoul88",
+            "title": "谢谢，记住了，我要祝福您财源滚滚。",
+            "depth": 3,
+            "in_reply_to": "130225",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 08:30:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.9,
+      "content_sha256": "14d26c48b318eca04646da1d1b4620953c8062d5919d8f84004c9a8077f1b067",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "0cdcc8c04f5f91bbfcc2",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 07:37:00",
+      "title": "这个很重要，2022就是这个很长时间下不来",
+      "url": "https://bbs.wenxuecity.com/cfzh/130218.html",
+      "excerpt": "这个很重要，2022就是这个很长时间下不来",
+      "content_chars": 21,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130218",
+      "parent_post_id": "130206",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130206",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130206",
+          "author": "牛经沧海",
+          "title": "VIX破位了",
+          "published_at": "2026-12-17 07:23:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130224",
+            "author": "牛经沧海",
+            "title": "真金白银的市场心理体现LOL",
+            "depth": 2,
+            "in_reply_to": "130218",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 07:49:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.6,
+      "content_sha256": "b65657907d4cee85078aa82b45868fc53adcdcfead292413717f5abaf4fc8da5",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "54bff53980010589c45b",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "dindindon",
+      "published_at": "2026-12-17 07:24:00",
+      "title": "12/17   标普五百",
+      "url": "https://bbs.wenxuecity.com/cfzh/130207.html",
+      "excerpt": "12/17   标普五百\n11/07\n反弹的下一个\n短期性阶段峰值\n大约在十二月初。 到时候, 从展现出来的实际高点再来判断是否与明年春天的高点相连接。真正的看点是在明年的春天夏天交接的时候。不过这样的说法已经超出短期讨论的范围, 这里就是留下一个伏笔。\n12/15\n标普五百 测试低点的行动仍在继续, 测低行动\n可能\n继续到十二月下旬。\n网路上, 12/13, 分析师免费信息是这样说的:  \"从时间维度来看，这一中期周期的底部可能已在11月下旬的低点（标普500指数现货：6882.66点）处形成,  尽管这一点尚未得到确认。换言之，我们仍在等待该中期周期波段出现向上转折的信号，而目前尚未观察到这一迹象。\"\n[请理解免费的信息不能要求太多]\n12/17   标普五百\n[1] 测试低点在12月15日找到一个阶段性的",
+      "content_chars": 716,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "130207",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130207",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 5,
+        "replies": [
+          {
+            "post_id": "130211",
+            "author": "pittrecon888",
+            "title": "\"目前初步关注仍然集中在2027年X月底至X月初\" 关键时间点涂黑了 LOL",
+            "depth": 1,
+            "in_reply_to": "130207",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 07:30:00"
+          },
+          {
+            "post_id": "130214",
+            "author": "Learning2T",
+            "title": "thanks, just when i was wondering. your posts are must read",
+            "depth": 1,
+            "in_reply_to": "130207",
+            "body_bytes": 15,
+            "published_at": "2026-12-17 07:31:00"
+          },
+          {
+            "post_id": "130215",
+            "author": "traveleer",
+            "title": "也就是说年底rally，见好就收？",
+            "depth": 1,
+            "in_reply_to": "130207",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 07:33:00"
+          },
+          {
+            "post_id": "130227",
+            "author": "HiJudy",
+            "title": "叮咚姐这么多年了还是一直看熊。。。",
+            "depth": 1,
+            "in_reply_to": "130207",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 08:05:00"
+          },
+          {
+            "post_id": "130233",
+            "author": "wxy088",
+            "title": "美国国债出问题是迟早到事情。马斯克跟床铺闹翻也是因为国债的问题。老马雄心勃勃，靠政府效率部平衡预算，太天真了。",
+            "depth": 1,
+            "in_reply_to": "130207",
+            "body_bytes": 311,
+            "published_at": "2026-12-17 08:50:00"
+          }
+        ],
+        "replies_with_body": 2
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.4,
+      "content_sha256": "16103114c5d773aec1ef7c49575529bb3f2eaa1728db4ad460dd1d61c84ab055",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "1a201ef1261f7f93feb0",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "dindindon",
+      "published_at": "2026-12-17 07:41:00",
+      "title": "引用的第一个帖子已经把大约时间写在那里,是明摆着在秃头上会动的虱子,一步一步来,最后在前脑勺还是后脑勺,现在不知",
+      "url": "https://bbs.wenxuecity.com/cfzh/130220.html",
+      "excerpt": "引用的第一个帖子已经把大约时间写在那里,是明摆着在秃头上会动的虱子,一步一步来,最后在前脑勺还是后脑勺,现在不知",
+      "content_chars": 56,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130220",
+      "parent_post_id": "130211",
+      "attribution_fallback": "owner_export_title_only",
+      "thread_context": {
+        "root_post_id": "130207",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130211",
+          "author": "pittrecon888",
+          "title": "\"目前初步关注仍然集中在2027年X月底至X月初\" 关键时间点涂黑了 LOL",
+          "published_at": "2026-12-17 07:30:00"
+        },
+        "reply_count": 2,
+        "replies": [
+          {
+            "post_id": "130222",
+            "author": "小松松",
+            "title": "12 月初确实达到峰值。目前的反弹能不能持续到明年春天形成新的阶段性高点有待观察 （ 也就是说目前是反弹还是V",
+            "depth": 3,
+            "in_reply_to": "130220",
+            "body_bytes": 39,
+            "published_at": "2026-12-17 07:47:00"
+          },
+          {
+            "post_id": "130226",
+            "author": "pittrecon888",
+            "title": "不好意思，看贴不仔细，请叮咚姐继续发帖",
+            "depth": 3,
+            "in_reply_to": "130220",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 07:57:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "title_only",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -7.7,
+      "content_sha256": "78c56dd0e030ef6af68125596348d3931b70835a268c99a524f16549e6e78ea3",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "853b39559ffd8676746c",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "bogbog",
+      "published_at": "2026-12-17 08:07:00",
+      "title": "其实美国股市一直是向上的，公司盈利摆在那里。 只是once a while,  需要些corrections,",
+      "url": "https://bbs.wenxuecity.com/cfzh/130228.html",
+      "excerpt": "其实美国股市一直是向上的，公司盈利摆在那里。 只是once a while,  需要些corrections,\n有时候大一些久一点的correction,  有时候短一些。",
+      "content_chars": 86,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130228",
+      "parent_post_id": "130227",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130207",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130227",
+          "author": "HiJudy",
+          "title": "叮咚姐这么多年了还是一直看熊。。。",
+          "published_at": "2026-12-17 08:05:00"
+        },
+        "reply_count": 3,
+        "replies": [
+          {
+            "post_id": "130235",
+            "author": "dancingpig",
+            "title": "+1",
+            "depth": 3,
+            "in_reply_to": "130228",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 10:12:00"
+          },
+          {
+            "post_id": "130236",
+            "author": "Lazymm",
+            "title": "+2",
+            "depth": 3,
+            "in_reply_to": "130228",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 10:17:00"
+          },
+          {
+            "post_id": "130250",
+            "author": "10miDream",
+            "title": "+3，所以是可以闭眼常持大盘指数的",
+            "depth": 3,
+            "in_reply_to": "130228",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 11:18:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -8.1,
+      "content_sha256": "9b42d72a6532857c680f2157b9d80e11874feb2b11e0bc27c2c3501ad02389bc",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "3f91349e5e143edd7a54",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "dindindon",
+      "published_at": "2026-12-17 10:45:00",
+      "title": "12/17 进入长期潜水状态。保持QQH联络。",
+      "url": "https://bbs.wenxuecity.com/cfzh/130242.html",
+      "excerpt": "12/17 进入长期潜水状态。保持QQH联络。\n12/10 岁末回顾与前瞻\n12/17 进入长期潜水状态、开始清理过渡性帖子、 保持QQH联络。",
+      "content_chars": 72,
+      "images_count": 0,
+      "themes_hint": [
+        "长期持有纪律"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "post",
+      "source_entry_key": "130242",
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130242",
+        "is_reply": false,
+        "in_reply_to": null,
+        "reply_count": 11,
+        "replies": [
+          {
+            "post_id": "130244",
+            "author": "江南雨",
+            "title": "谢谢分析和分享!",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 10:48:00"
+          },
+          {
+            "post_id": "130248",
+            "author": "香虞",
+            "title": "希望叮叮姐继续分享   股市不可知  猜测中有30%正确已经很好了  三心经常给出3-4个路线  每个路线25-33%的",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 18,
+            "published_at": "2026-12-17 11:07:00"
+          },
+          {
+            "post_id": "130251",
+            "author": "danren",
+            "title": "Happy Holiday！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 11:23:00"
+          },
+          {
+            "post_id": "130252",
+            "author": "名校FAN",
+            "title": "祝叮咚姐节日快乐！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 11:24:00"
+          },
+          {
+            "post_id": "130257",
+            "author": "云青青",
+            "title": "叮咚姐节日快乐！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 11:50:00"
+          },
+          {
+            "post_id": "130258",
+            "author": "记住这个日子",
+            "title": "谢谢无私奉献！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:02:00"
+          },
+          {
+            "post_id": "130259",
+            "author": "千岩泉",
+            "title": "感谢你的分享",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:10:00"
+          },
+          {
+            "post_id": "130264",
+            "author": "wxy088",
+            "title": "关键时候还是出来提示大家，预测很准！功德无量！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:16:00"
+          },
+          {
+            "post_id": "130274",
+            "author": "Zaplet",
+            "title": "谢谢您的分享，节日快乐！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:32:00"
+          },
+          {
+            "post_id": "130287",
+            "author": "mfsiv",
+            "title": "叮咚姐节日快乐！感谢您的分享！！",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 13:05:00"
+          },
+          {
+            "post_id": "130302",
+            "author": "Lazymm",
+            "title": "谢谢叮咚姐！Happy Holidays! 期待来年归来",
+            "depth": 1,
+            "in_reply_to": "130242",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 13:46:00"
+          }
+        ],
+        "replies_with_body": 1
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -10.8,
+      "content_sha256": "6857199ee62cbec48876995163a2a8ce0c7166cbcfa93e6ed01ae139fec00ea9",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "0f89e17773aebf114a5a",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "低手只会用均线",
+      "published_at": "2026-12-17 11:48:00",
+      "title": "如果你遇到2018/2022, 如何操作?",
+      "url": "https://bbs.wenxuecity.com/cfzh/130256.html",
+      "excerpt": "如果你遇到2018/2022, 如何操作?\n![](images/130256_1.jpg)\n![](images/130256_2.jpg)",
+      "content_chars": 71,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130256",
+      "parent_post_id": "130253",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130253",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130253",
+          "author": "香虞",
+          "title": "Bear trap. 三心的判断是如果spx跌下7050就会接着跌，MM让spx连着3天跌下7050，然后跳开拉起",
+          "published_at": "2026-12-17 11:30:00"
+        },
+        "reply_count": 3,
+        "replies": [
+          {
+            "post_id": "130260",
+            "author": "小松松",
+            "title": "所以说以200 日均线为参考点是比较准确的。",
+            "depth": 2,
+            "in_reply_to": "130256",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:11:00"
+          },
+          {
+            "post_id": "130265",
+            "author": "牛经沧海",
+            "title": "均线能保命，但确实慢",
+            "depth": 2,
+            "in_reply_to": "130256",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:16:00"
+          },
+          {
+            "post_id": "130278",
+            "author": "云青青",
+            "title": "和您前贴分享的QQQ图对比一下，希望画2018的线",
+            "depth": 2,
+            "in_reply_to": "130256",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 12:44:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -11.8,
+      "content_sha256": "208eea8099a2693989990eecfd7c6ceae7b27de75347e68f8341a2dea8fe379e",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "bf5d72c2413ec6676426",
+      "source": "wenxuecity",
+      "source_kind": "forum",
+      "author": "低手只会用均线",
+      "published_at": "2026-12-17 12:56:00",
+      "title": "在200天线之下, 我进入防守状态, 避免犯大错. 这时, 我不会去交易个股, 但会基于大概率的拐点交易指数.",
+      "url": "https://bbs.wenxuecity.com/cfzh/130282.html",
+      "excerpt": "在200天线之下, 我进入防守状态, 避免犯大错. 这时, 我不会去交易个股, 但会基于大概率的拐点交易指数.\n例如, 我前天发贴说买SPY做超卖反弹. 我有时也卖空.",
+      "content_chars": 84,
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [
+        "SPY"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "SPY",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "64828999073ab1fde260ca2567346f6e84f2fcb288f6a059dc6932ffbc94c1a3",
+          "evidence_chars": 20
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": "reply",
+      "source_entry_key": "130282",
+      "parent_post_id": "130265",
+      "attribution_fallback": null,
+      "thread_context": {
+        "root_post_id": "130253",
+        "is_reply": true,
+        "in_reply_to": {
+          "post_id": "130265",
+          "author": "牛经沧海",
+          "title": "均线能保命，但确实慢",
+          "published_at": "2026-12-17 12:16:00"
+        },
+        "reply_count": 1,
+        "replies": [
+          {
+            "post_id": "130298",
+            "author": "小松松",
+            "title": "卖空是指做空吗？",
+            "depth": 4,
+            "in_reply_to": "130282",
+            "body_bytes": 0,
+            "published_at": "2026-12-17 13:23:00"
+          }
+        ],
+        "replies_with_body": 0
+      },
+      "captured_at": "2026-12-18T01:39:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forum_export",
+      "forum_board": "cfzh",
+      "body_status": "body_exported",
+      "owner_export_retrieved_at": "2026-12-17T23:45:31+00:00",
+      "publication_lag_hours": -12.9,
+      "content_sha256": "68bb29806e19b230d08bc85a4d4a2b8c473da141f525667fa8f53c8dc0af9a55",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forum_export_timely"
     }
   ],
-  "updated_at": "2026-12-17T22:00:36Z",
+  "updated_at": "2026-12-18T01:39:36Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
