@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-19T01:15:44Z",
+  "generated_at": "2026-12-19T07:51:01Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -27,12 +27,11 @@
         "video_id": "WQCJfFODFVM",
         "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
         "url": "https://www.youtube.com/watch?v=WQCJfFODFVM",
-        "published_at": "2026-12-19",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -65,12 +64,11 @@
         "video_id": "k2oUdITxVyc",
         "title": "特斯拉和SpaceX合并事件烂尾！接下来将何去何从，重要更新及操作建议",
         "url": "https://www.youtube.com/watch?v=k2oUdITxVyc",
-        "published_at": "2026-12-14",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -132,9 +130,9 @@
   "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
     "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
+    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
   },
   "historical_backlog_total": 67,
   "discovery_complete": true,
