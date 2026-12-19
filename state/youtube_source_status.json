@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-18T20:31:17Z",
+  "generated_at": "2026-12-19T01:15:44Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,15 +19,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "pM8YyE6xErg",
+      "previous_anchor_video_id": "WQCJfFODFVM",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "pM8YyE6xErg",
-        "title": "美股 最简单部分近尾声！MU财报大幅回吐！AVGO、MRVL、NVDA、AMD、AMZN、META、MSFT！",
-        "url": "https://www.youtube.com/watch?v=pM8YyE6xErg",
-        "published_at": "2026-12-18",
+        "video_id": "WQCJfFODFVM",
+        "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
+        "url": "https://www.youtube.com/watch?v=WQCJfFODFVM",
+        "published_at": "2026-12-19",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -101,7 +101,7 @@
       "discovery_complete": true,
       "latest": {
         "video_id": "kogjyJTh9fg",
-        "title": "They're Setting Up The Al Bailout",
+        "title": "Your Wealth Is About To Be Extracted",
         "url": "https://www.youtube.com/watch?v=kogjyJTh9fg",
         "published_at": "2026-12-15",
         "rss_status": "ok",
@@ -123,8 +123,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 117,
-  "pending_total": 117,
+  "content_backlog_after_run": 118,
+  "pending_total": 118,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -139,6 +139,17 @@
   "historical_backlog_total": 67,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "WQCJfFODFVM",
+      "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "pM8YyE6xErg",
@@ -193,24 +204,13 @@
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "U1A_-l6WJU8",
-      "title": "Bitcoin Is Crashing, AI Threatens Encryption",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 117,
+    "provider_waiting_pending": 118,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
