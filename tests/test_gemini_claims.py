@@ -290,6 +290,25 @@ assert all(r["error_type"] and r["hint"] for r in _new if r["kind"] == "hard_cas
 print(f"PASS hard-case set v2: +{sum(r['kind'] == 'hard_case' for r in _new)} hard cases, "
       f"+{sum(r['kind'] == 'verified_example' for r in _new)} verified examples (W49), v1 unchanged")
 
+# v3 (W51 weekly audit + Owner rulings 2026-12-14): v2 unchanged except the one row the Owner re-ruled (R10 on
+# 528bf308..., gold -> no label, supersedes 2026-12-07), plus the W50 R9 case and the W51 audited batch; same guards.
+_HC3 = _HC.with_name("hard_cases_v3.jsonl")
+_v3_lines = [x for x in _HC3.read_text(encoding="utf-8").splitlines() if x.strip()]
+_RERULED = "528bf308a9422ea3b6ec"
+_same = [(a, b) for a, b in zip(_v2_lines, _v3_lines[:len(_v2_lines)]) if json.loads(a)["record_id"] != _RERULED]
+assert len(_same) == len(_v2_lines) - 1 and all(a == b for a, b in _same), "v3 keeps v2 except the re-ruled row"
+_rr = [json.loads(x) for x in _v3_lines if json.loads(x)["record_id"] == _RERULED]
+assert len(_rr) == 1 and _rr[0]["gold_labels"] == [] and _rr[0]["audited_by"] == "owner" and "R10" in _rr[0]["hint"]
+_new3 = [json.loads(x) for x in _v3_lines[len(_v2_lines):]]
+assert _new3 and all(set(r) == _allowed and r["set"] == "dev_hard_cases_v3" and r["audit_batch"] in ("2026-W50", "2026-W51")
+                     for r in _new3)
+assert not [r for r in _new3 if r["source_entry_key"] in _frozen | _dev], "frozen-test / dev posts never become examples"
+assert len({json.loads(x)["record_id"] for x in _v3_lines}) == len(_v3_lines)
+assert all(r["error_type"] and r["hint"] for r in _new3 if r["kind"] == "hard_case")
+assert [r["record_id"] for r in _new3 if r["audit_batch"] == "2026-W50"] == ["dccb4a11bcf27bac0911"]
+print(f"PASS hard-case set v3: +{sum(r['kind'] == 'hard_case' for r in _new3)} hard cases, "
+      f"+{sum(r['kind'] == 'verified_example' for r in _new3)} verified examples (W50 R9, W51), one Owner re-ruling")
+
 # December self-correction loop (Owner 2026-12-04): audited in-context examples, off by default
 import understanding_examples as ue  # noqa: E402
 _block, _meta = ue.build()
@@ -343,3 +362,20 @@ _os.environ.pop("GEMINI_CLAIMS_EXAMPLES")
 _wfc = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "gemini-claims.yml").read_text(encoding="utf-8")
 assert "format('-ex{0}', inputs.examples)" in _wfc and "GEMINI_CLAIMS_EXAMPLES_FILE: ${{ inputs.examples || 'v1' }}" in _wfc
 print("PASS A/B arm: examples v1/v2 by input, own artifact tag, frozen sets refused, production unchanged")
+# A/B arm (Owner rulings R6-R10, 2026-12-14): reading rules by input, off by default, never on frozen sets
+os.environ.pop("GEMINI_CLAIMS_RULES", None)
+_, _ = gc.label_batch([{"id": "x1", "text": "FIXTURE 今天买了点 QQQ"}], post=_fake_post)
+assert "R9" not in _seen["prompt"] and not gc.rules_on(), "rules arm off by default: production prompt unchanged"
+os.environ["GEMINI_CLAIMS_RULES"] = "r10"
+_, _ = gc.label_batch([{"id": "x1", "text": "FIXTURE 今天买了点 QQQ"}], post=_fake_post)
+assert _seen["prompt"].index("R6") < _seen["prompt"].index("R10") < _seen["prompt"].index("ITEMS\n- id: x1")
+assert gc.main(["--set", "forum_test"]) == 2 and gc.main(["--set", "test"]) == 2, "frozen sets refuse the rules arm"
+os.environ.pop("GEMINI_CLAIMS_RULES")
+assert "rules:" in _wfc and "GEMINI_CLAIMS_RULES: ${{ inputs.rules == 'r10' && 'r10' || '' }}" in _wfc
+assert "${{ inputs.rules == 'r10' && '-r10' || '' }}" in _wfc, "the rules arm keeps its own artifact tag"
+os.environ["GEMINI_CLAIMS_EXAMPLES_FILE"] = "v3"
+_ue = importlib.reload(_ue)
+assert _ue.VERSION == "hc-v3" and _ue.HARD.exists() and _ue.build()[0], "examples v3 builds a block"
+os.environ.pop("GEMINI_CLAIMS_EXAMPLES_FILE")
+_ue = importlib.reload(_ue)
+print("PASS A/B arm: R6-R10 rules by input, off by default, frozen sets refused; examples v3 available")
