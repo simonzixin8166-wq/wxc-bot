@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-19T23:00:24Z",
+  "generated_at": "2026-12-20T04:54:33Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,20 +19,19 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "WQCJfFODFVM",
+      "previous_anchor_video_id": "ohzq1yX__MY",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "WQCJfFODFVM",
-        "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
-        "url": "https://www.youtube.com/watch?v=WQCJfFODFVM",
-        "published_at": "2026-12-19",
-        "rss_status": "ok",
+        "video_id": "ohzq1yX__MY",
+        "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
+        "url": "https://www.youtube.com/watch?v=ohzq1yX__MY",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -123,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 118,
-  "pending_total": 118,
+  "content_backlog_after_run": 119,
+  "pending_total": 119,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -132,7 +131,7 @@
   "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
     "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
     "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
@@ -196,21 +195,18 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "To4tuWcPOGE",
-      "title": "美股 美联储：嘘，别声张，我印钞！新动向，高盛下调29财年AVGO盈利！META突破！计划内加仓一只！SPY后续看点！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
+      "video_id": "ohzq1yX__MY",
+      "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
       "admission": "pending_content",
       "was_pending": true,
-      "pending_reason": "missing_learning_text"
+      "pending_reason": "awaiting_publication_date"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 118,
+    "provider_waiting_pending": 119,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
