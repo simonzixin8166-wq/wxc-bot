@@ -1,49 +1,15 @@
 {
- "generated_at": "2026-12-19T17:36:17+00:00",
+ "generated_at": "2026-12-20T01:19:31+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 490,
-  "ce5": 1
+  "gemini": 487,
+  "ce5": 12
  },
  "lookback_days": 21,
- "records_scanned": 491,
+ "records_scanned": 499,
  "records_excluded_by_flags": 3,
  "claims": [
-  {
-   "record_id": "882955989c46f066d85c",
-   "author": "unclestocknotes (Substack)",
-   "source_kind": "blog",
-   "url": "https://unclestocknotes.substack.com/p/crowdstrike-439-zscaler-30",
-   "published_at": "2026-11-29",
-   "first_seen": "2026-11-29T21:17:01Z",
-   "provenance": "near_publication_observed",
-   "symbol": "CRWD",
-   "stance": "avoid",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "52bf36efe16c5f92415dcc78ce794c833db4bbd3c32668ce25bb0407cc57fb2b",
-   "extractor": "gemini-claims-0.2"
-  },
-  {
-   "record_id": "4272e00e243bb2d6958d",
-   "author": "BrightLine",
-   "source_kind": "blog",
-   "url": "https://blog.wenxuecity.com/myblog/82458/202611/22947.html",
-   "published_at": "2026-11-29",
-   "first_seen": "2026-11-30T03:39:30Z",
-   "provenance": "near_publication_observed",
-   "symbol": "TSLA",
-   "stance": "bullish",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "8a201dcfff8125dc5e100940ba650b397a196ebd186e0d0c5884608747cd9c6b",
-   "extractor": "gemini-claims-0.2"
-  },
   {
    "record_id": "71b4c88094aea2121155",
    "author": "三心三意",
