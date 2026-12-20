@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T01:19:31+00:00",
+ "generated_at": "2026-12-20T17:43:31+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 487,
-  "ce5": 12
+  "gemini": 489,
+  "ce5": 2
  },
  "lookback_days": 21,
- "records_scanned": 499,
+ "records_scanned": 491,
  "records_excluded_by_flags": 3,
  "claims": [
   {
@@ -1997,6 +1997,74 @@
    "instrument": "stock",
    "price": null,
    "sentence_sha256": "b10ffd92a718c11671e8c8158d94a443c74fa19254ffbabcc910cdb9e0ede533",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "e42f04087a0d8a6d47ea",
+   "author": "BrightLine",
+   "source_kind": "blog",
+   "url": "https://blog.wenxuecity.com/myblog/82458/202612/13171.html",
+   "published_at": "2026-12-19",
+   "first_seen": "2026-12-20T01:19:32Z",
+   "provenance": "near_publication_observed",
+   "symbol": "NVDA",
+   "stance": "sell",
+   "status": "executed",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "1df8b4b1d028b3b15fd549d627f5932bb80eebf151de8a4aa69a8d8a7de6b193",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "5dfd826759a8773fcdb4",
+   "author": "低手只会用均线",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130452.html",
+   "published_at": "2026-12-19 07:09:00",
+   "first_seen": "2026-12-20T01:19:32Z",
+   "provenance": "near_publication_observed",
+   "symbol": "PANW",
+   "stance": "buy",
+   "status": "conditional",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "3770ae3acedb48bcf24466a693afc772ce6819cd6c8d8251961941b7b6db5eff",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "5dfd826759a8773fcdb4",
+   "author": "低手只会用均线",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130452.html",
+   "published_at": "2026-12-19 07:09:00",
+   "first_seen": "2026-12-20T01:19:32Z",
+   "provenance": "near_publication_observed",
+   "symbol": "CSCO",
+   "stance": "buy",
+   "status": "conditional",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "3770ae3acedb48bcf24466a693afc772ce6819cd6c8d8251961941b7b6db5eff",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "5dfd826759a8773fcdb4",
+   "author": "低手只会用均线",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130452.html",
+   "published_at": "2026-12-19 07:09:00",
+   "first_seen": "2026-12-20T01:19:32Z",
+   "provenance": "near_publication_observed",
+   "symbol": "ANET",
+   "stance": "buy",
+   "status": "conditional",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "3770ae3acedb48bcf24466a693afc772ce6819cd6c8d8251961941b7b6db5eff",
    "extractor": "gemini-claims-0.2"
   }
  ],
