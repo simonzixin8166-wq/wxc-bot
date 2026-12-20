@@ -62,6 +62,24 @@ PRICE_RULE = """- price (optional): a price the AUTHOR states for THIS label, co
 def price_on() -> bool:
     return os.getenv("GEMINI_CLAIMS_PRICE") == "1"
 
+
+# Owner rulings 2026-12-14 (R6-R10, Claude project claude/understanding/owner_rulings_2026-12-14.md): candidate
+# reading rules for the next prompt version, A/B on the dev sets only, off by default (production prompt unchanged)
+RULES_R10 = """Extra reading rules (Owner rulings R6-R10):
+- R6 a stop-loss given with or after a buy ("买入 X，止损 93") = a separate label X sell/conditional; keep the buy label.
+- R7 a resting order or "if it gets to <price> I buy" ("120-125 有我的小单等着") = buy/conditional; the ticker may come
+  from the thread title (ticker_source "context").
+- R8 a clear buy call with a price ("今天唯一该买的是 X @25") = buy/conditional, not bullish/opinion.
+- R9 when the author says the call itself is a guess or a joke ("猜的", "瞎猜", "开玩笑", "别信"), label no
+  direction for it: labels [].
+- R10 bullish and bearish statements about the same ticker in one item with no clear net direction (a lower
+  support level plus "not a bear market") = no label for that ticker.
+"""
+
+
+def rules_on() -> bool:
+    return os.getenv("GEMINI_CLAIMS_RULES") == "r10"
+
 PROMPT = """You label author claims in one public investment post (Chinese forum post or blog article).
 Return ONLY JSON: {"labels": [ {"symbol": "...", "stance": "...", "status": "...", "instrument": "...",
 "holder": "author", "ticker_source": "text"} ], "note": null}
@@ -293,6 +311,8 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
         if it.get("context"):
             lines.append(f"  REPLYING TO: {it['context']}")
     prompt = FORUM_PROMPT.replace("{items}", "\n".join(lines))
+    if rules_on():
+        prompt = prompt.replace("ITEMS\n", RULES_R10 + "\nITEMS\n", 1)
     if price_on():
         prompt = prompt.replace("ITEMS\n", PRICE_RULE + "\nITEMS\n", 1)
     ex_meta = None
@@ -455,6 +475,9 @@ def main(argv=None) -> int:
         # frozen sets are measured once, with the production prompt; an A/B arm never touches them (W49 gap 2)
         print("refused: in-context examples are for the dev sets only; frozen test sets are measured once")
         return 2
+    if rules_on() and a.set in ("test", "forum_test"):
+        print("refused: the R6-R10 rules are an A/B arm for the dev sets only; frozen test sets are measured once")
+        return 2
     if price_on() and a.set in ("test", "forum_test"):
         print("refused: the price field is an A/B arm for the dev sets only; frozen test sets are measured once")
         return 2
@@ -522,6 +545,8 @@ def main(argv=None) -> int:
            "gold": GOLD_FILES[a.set],
            "score": score(scored, {k: v for k, v in gold.items() if k in scored}) if gold else None,
            "answers": answers, "production_use": False, "note": "labels only; no source text stored"}
+    if rules_on():
+        rep["arm"] = {"rules": "r10"}   # A/B arm: Owner rulings R6-R10 in the prompt (dev sets only)
     if gold and a.set in DEV_SETS:
         rep["errors"] = score_errors(scored, {k: v for k, v in gold.items() if k in scored})
     if price_on():

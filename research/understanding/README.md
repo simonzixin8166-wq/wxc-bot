@@ -16,3 +16,13 @@ a mixed support-level view labelled bullish, and a sector word mapped to an inve
 Same guards (no frozen-test or forum-dev post, ids and labels only). Owner adjudication 2026-12-07: the SPY mixed-view hard case (528bf308…) is short-term bearish
 (gold `bearish/opinion`, `audited_by=owner`). `understanding_examples.py` still reads v1 until a
 shadow A/B shows the frozen-test and weekly-audit scores do not drop.
+
+`hard_cases_v3.jsonl` — 2026-12-20: v2 unchanged except one row, plus two audited batches. The SPY mixed-view row
+(528bf308…) follows the Owner's later ruling R10 (2026-12-14: no clear net direction = no label), which supersedes the
+2026-12-07 adjudication. Added: the W50 case the Owner re-ruled under R9 (a target the author calls a guess = no label)
+and the W51 weekly audit (seed 202651; 4 hard cases: three self-declared guesses, one "大盘" mapped to SPY; 14 verified
+examples). Two W51 items the Owner is asked about (a "not investment advice" disclaimer; long-hold SPY/QQQ as bullish vs
+hold) are left out until answered. Same guards. Production still reads v1 / no examples.
+
+Reading rules R6–R10 (Owner 2026-12-14) are a separate A/B arm: `GEMINI_CLAIMS_RULES=r10` (workflow input `rules`), dev
+sets only, off by default.
