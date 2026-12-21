@@ -80,7 +80,8 @@ ans, meta = gc.label_post("t", "x", post=post_503_twice)
 assert calls == [gc.MODELS[0], gc.MODELS[0], gc.MODELS[1]] and meta["model"] == gc.MODELS[1]
 calls.clear()
 ans, meta = gc.label_post("t", "x", post=lambda url, json=None, **k: calls.append(json["model"]) or R(400))
-assert calls == gc.MODELS[:2] and meta == {"model": None, "status": 400}      # a client error is not retried
+assert calls == gc.MODELS[:2] and meta == {"model": None, "status": 400,
+        "http": {"requests": 2, "failed": {"400": 2}}}      # a client error is not retried
 calls.clear()
 
 
@@ -99,7 +100,8 @@ def post_timeout(url, json=None, timeout=None, headers=None):
 
 
 ans, meta = gc.label_post("t", "x", post=post_timeout)
-assert ans["note"] == "unavailable" and meta == {"model": None, "status": "ReadTimeout"}
+assert ans["note"] == "unavailable" and meta == {
+    "model": None, "status": "ReadTimeout", "http": {"requests": 4, "failed": {"ReadTimeout": 4}}}
 calls.clear()
 
 
