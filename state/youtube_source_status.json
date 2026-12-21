@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-21T08:50:15Z",
+  "generated_at": "2026-12-21T19:48:46Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -194,12 +194,15 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "ohzq1yX__MY",
-      "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
+      "author": "Andrei Jikh",
+      "video_id": "X6C-2XE_4DM",
+      "title": "AI Just Attacked Bitcoin",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
       "admission": "pending_content",
       "was_pending": true,
-      "pending_reason": "awaiting_publication_date"
+      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {
