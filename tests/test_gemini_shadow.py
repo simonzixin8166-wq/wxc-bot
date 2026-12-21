@@ -214,3 +214,49 @@ _os.environ.pop("GEMINI_SHADOW_FORCE", None)
 _wf = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "gemini-shadow.yml").read_text(encoding="utf-8")
 assert 'cron: "35 23 * * *"' in _wf and 'cron: "5 8 * * *"' not in _wf and _wf.count("GEMINI_SHADOW_FORCE") == 2
 print("PASS understanding after the learning loop: 21:45-08:00 UTC window, late crons write nothing, force works")
+
+# E-28 (2026-12-21): one label call can send up to four requests on a busy server; the ledger used to show only 1 and
+# hid every 503 that a retry or the second model recovered (12/20 23:37Z: 13 calls recorded, 26 requests sent)
+import os as _os28  # noqa: E402
+import gemini_claims as _g28  # noqa: E402
+import gemini_shadow as _s28  # noqa: E402
+_os28.environ.setdefault("GEMINI_API_KEY", "k")
+_waits28 = (_g28.PAUSE, _g28.RETRY_WAIT, _g28.RATE_WAIT, _g28.requests.post)
+_g28.PAUSE = _g28.RETRY_WAIT = _g28.RATE_WAIT = 0
+
+
+class _R28:
+    def __init__(self, code):
+        self.status_code = code
+
+    def json(self):
+        return {"outputs": [{"text": '{"labels": [], "ambiguous": false}'}]}
+
+
+def _run28(codes):
+    seq = iter(codes)
+
+    def post(*a, **k):
+        c = next(seq)
+        if isinstance(c, Exception):
+            raise c
+        return _R28(c)
+    _g28.requests.post = post
+    recs = [{"id": f"h{i}", "intake_provenance": "owner_forward", "captured_at": "2026-12-20T00:00:00+00:00",
+             "title": "FIXTURE", "excerpt": "FIXTURE"} for i in range(3)]
+    return _s28.run(recs, set(), textpack=lambda x: None)[1]
+
+
+# first post: primary model busy twice, second model answers; second post: a timeout, then the retry answers; third: ok
+_d28 = _run28([503, 503, 200, _g28.requests.Timeout(), 200, 200])
+assert _d28["calls"] == 3 and _d28["coverage"] == 1.0 and _d28["errors"] == {}, _d28
+assert _d28["http"] == {"requests": 6, "failed": {"503": 2, "Timeout": 1}}, _d28["http"]
+# every model busy: four requests for one call; then a repeated 429 stops the run and its requests are still counted
+_d28 = _run28([503, 503, 503, 503, 429, 429])
+assert _d28["quota_stop"] == "http_429" and _d28["calls"] == 1, _d28
+assert _d28["http"] == {"requests": 6, "failed": {"503": 4, "429": 2}}, _d28["http"]
+# the day cap still reads label calls, not requests (no quota rule changed here)
+assert _s28.calls_today([dict(_d28, run_at="2026-12-21T00:00:00+00:00")],
+                        _s28.datetime(2026, 12, 21, 1, tzinfo=_s28.timezone.utc)) == 1
+_g28.PAUSE, _g28.RETRY_WAIT, _g28.RATE_WAIT, _g28.requests.post = _waits28
+print("PASS shadow http accounting: requests really sent and recovered failures recorded, budget rule unchanged")

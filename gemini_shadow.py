@@ -233,7 +233,7 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
     back = backfill_eligible(records, done, now.date().isoformat()) if backfill else []
     back_ids = {r["id"] for r in back}
     answers, meta, stop = {}, {"calls": 0, "quota_stop": False, "text_basis": Counter(), "models": Counter(),
-                                "errors": Counter(), "backfill_calls": 0, "tokens": {}}, False
+                                "errors": Counter(), "backfill_calls": 0, "tokens": {}, "http": {"requests": 0, "failed": {}}}, False
 
     def budget_left(is_back=False):
         if is_back and meta["backfill_calls"] >= BACKFILL_MAX_CALLS:
@@ -262,11 +262,13 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
         if kind == "batch":
             try:
                 got, m = label_batch([_forum_item(r) for r in item])
-            except RuntimeError:
+            except RuntimeError as e:
+                gc.add_http(meta["http"], getattr(e, "http", None))
                 meta["quota_stop"] = "http_429"; stop = True
                 break
             meta["calls"] += 1; meta["models"][str(m.get("model"))] += 1; meta["backfill_calls"] += is_back
             gc.add_usage(meta["tokens"], m.get("usage"), m.get("model"))
+            gc.add_http(meta["http"], m.get("http"))
             if m.get("model") is None:
                 meta["errors"][str(m.get("status"))] += 1
             for r in item:
@@ -279,11 +281,13 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
             body = body or (r.get("excerpt") or "")
             try:
                 ans, m = label_post(r.get("title") or "", body)
-            except RuntimeError:
+            except RuntimeError as e:
+                gc.add_http(meta["http"], getattr(e, "http", None))
                 meta["quota_stop"] = "http_429"; stop = True
                 break
             meta["calls"] += 1; meta["models"][str(m.get("model"))] += 1; meta["text_basis"][basis] += 1
             gc.add_usage(meta["tokens"], m.get("usage"), m.get("model"))
+            gc.add_http(meta["http"], m.get("http"))
             meta["backfill_calls"] += is_back
             if m.get("model") is None:
                 meta["errors"][str(m.get("status"))] += 1
@@ -329,6 +333,9 @@ def run(records: list[dict], done: set, max_calls: int | None = None, label_post
              "ce4_only_pairs": st["ce4_only_pairs"], "calls": meta["calls"], "quota_stop": meta["quota_stop"],
              "text_basis": dict(meta["text_basis"]), "models": dict(meta["models"]), "errors": dict(meta["errors"]),
              "tokens": meta["tokens"],
+             # requests really sent (busy retries and the second model included); `calls` keeps counting label calls, and
+             # the day cap still reads `calls` until it is known whether a 503 uses free-tier quota (E-28)
+             "http": meta["http"],
              "retried": sum(1 for r in todo if r["id"] in retry), "batch": SHADOW_BATCH,
              "trial": max_calls is not None, "remaining": len(todo) - n,
              "quota_day": {"cap": SHADOW_DAY_CAP, "used_before_run": used_today,

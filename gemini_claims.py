@@ -211,10 +211,31 @@ def check_prices(ans: dict, text: str) -> int:
     return n
 
 
-def _call(post, headers: dict, prompt: str):
+class QuotaStop(RuntimeError):
+    """A repeated 429. `http` holds the requests already sent for this prompt, so the ledger does not lose them."""
+
+    def __init__(self, http: dict):
+        super().__init__("quota")
+        self.http = http
+
+
+def add_http(acc: dict, h: dict | None) -> dict:
+    """Accumulate the HTTP requests really sent: {requests, failed: {status: n}}. One label call can send up to four
+    (two per model) when the server is busy; `calls` counts it once."""
+    if h:
+        acc["requests"] = acc.get("requests", 0) + int(h.get("requests") or 0)
+        f = acc.setdefault("failed", {})
+        for k, v in (h.get("failed") or {}).items():
+            f[k] = f.get(k, 0) + v
+    return acc
+
+
+def _call(post, headers: dict, prompt: str, http: dict | None = None):
     """Send one prompt: each model in turn, a busy answer (5xx, timeout, dropped connection) retried once on the same
     model after RETRY_WAIT; a 429 waits RATE_WAIT once and raises RuntimeError('quota') if it repeats.
-    Returns (response, model, last_status); response is None when every model failed."""
+    Returns (response, model, last_status); response is None when every model failed. `http`, when given, is filled
+    with every request sent and every failed status, including the ones a retry or the next model later recovered."""
+    http = http if http is not None else {}
     last, rate_waited = None, False
     for i, model in enumerate(MODELS):
         if i:
@@ -222,6 +243,7 @@ def _call(post, headers: dict, prompt: str):
         attempt = 0
         while attempt < 2:
             _budget(1)
+            add_http(http, {"requests": 1})
             try:
                 r = post(ENDPOINT, json={"model": model, "input": [{"type": "text", "text": prompt}]}, timeout=TIMEOUT,
                          headers=headers)
@@ -231,9 +253,11 @@ def _call(post, headers: dict, prompt: str):
                 last = r.status_code
                 if r.status_code == 200:
                     return r, model, 200
+            add_http(http, {"failed": {str(last): 1}})
+            if isinstance(last, int):
                 if r.status_code == 429:
                     if rate_waited:
-                        raise RuntimeError("quota")
+                        raise QuotaStop(http)
                     rate_waited = True
                     time.sleep(RATE_WAIT)
                     continue          # same model, same attempt
@@ -288,15 +312,16 @@ def label_post(title: str, text: str, post=None) -> tuple[dict, dict]:
     prompt = PROMPT.replace("{title}", title or "").replace("{text}", text or "(no body; the title is the whole post)")
     if price_on():
         prompt = prompt.replace("\nPOST\n", "\n" + PRICE_RULE + "\nPOST\n", 1)
-    r, model, last = _call(post, headers, prompt)
+    http = {}
+    r, model, last = _call(post, headers, prompt, http)
     if r is not None:
         raw = r.json()
         ans, dropped = clean(_extract_json(raw))
-        meta = {"model": model, "status": 200, "dropped_labels": dropped, "usage": usage(raw)}
+        meta = {"model": model, "status": 200, "dropped_labels": dropped, "usage": usage(raw), "http": http}
         if price_on():
             meta["dropped_prices"] = check_prices(ans, f"{title or ''}\n{text or ''}")
         return ans, meta
-    return {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}, {"model": None, "status": last}
+    return {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}, {"model": None, "status": last, "http": http}
 
 
 def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
@@ -323,7 +348,8 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
         if block:
             prompt = prompt.replace("ITEMS\n", block + "ITEMS\n", 1)
     unavailable = {"labels": [], "ambiguous": False, "note": "unavailable", "reply_role": None}
-    r, model, last = _call(post, headers, prompt)
+    http = {}
+    r, model, last = _call(post, headers, prompt, http)
     if r is not None:
         raw = r.json()
         parsed = _extract_json(raw) or {}
@@ -337,11 +363,11 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
                 got[str(a["id"])] = ans
                 dropped += d
         meta = {"model": model, "status": 200, "dropped_labels": dropped, "missing": len(items) - len(got),
-                "usage": usage(raw), "examples": ex_meta}
+                "usage": usage(raw), "examples": ex_meta, "http": http}
         if price_on():
             meta["dropped_prices"] = dropped_prices
         return ({it["id"]: got.get(it["id"], unavailable) for it in items}, meta)
-    return {it["id"]: unavailable for it in items}, {"model": None, "status": last, "examples": ex_meta}
+    return {it["id"]: unavailable for it in items}, {"model": None, "status": last, "examples": ex_meta, "http": http}
 
 
 def load_forum_dev(which: str = "forum_dev") -> list[dict]:
