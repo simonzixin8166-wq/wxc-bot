@@ -258003,9 +258003,50 @@
       "content_sha256": "01c423d86096c30702456d8bf607bdb78a0db05f0f44a69bede2793d0c8bd972",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "da58c23cbf8aa2a9a0df",
+      "source": "wenxuecity",
+      "source_kind": "blog",
+      "author": "unclestocknotes (Substack)",
+      "published_at": "2026-12-22",
+      "title": "美股三天大漲，現在該追嗎？(公開版)",
+      "url": "https://unclestocknotes.substack.com/p/b06",
+      "excerpt": "View this post on the web at https://unclestocknotes.substack.com/p/b06\r\n\r\n反彈是真的，反轉還沒有確認。可以適度參與市場，但不要因為害怕錯過，就一次投入所有資金。市場連漲三天之後，我們要確認的是：變的只有股價，還是造成下跌的問題也改善了。\r\n這幾天發生了什麼事\r\nS&P 500 從 10 月的歷史高點一路跌了約 11.8%，在 12 月 15 日見到低點。接下來三個交易日反彈 5.9%，是 2025 年 4 月以來最大的三日漲幅，週五收在 7,301.33 點，離高點還有約 6.6%。\r\n股市下跌的時候，大家問大叔還會跌多少；連漲三天之後，大家又問是不是該趕快買回去。這兩個問題，其實都是情緒在發問。\r\n為什麼大叔不急著追\r\n這波上漲的買盤",
+      "content_chars": 5667,
+      "images_count": 0,
+      "themes_hint": [
+        "Sell Put",
+        "INTC"
+      ],
+      "symbols": [
+        "SPY",
+        "BE"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": null,
+      "source_entry_key": null,
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": null,
+      "captured_at": "2026-12-22T19:54:20Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forward",
+      "owner_forward_item_id": "C-ade98ca9fe0a",
+      "owner_forward_retrieved_at": "2026-12-22T06:52:26+00:00",
+      "publication_lag_hours": -6.9,
+      "content_sha256": "ade98ca9fe0aa7868a09ff9b5a103391f9c3cd1373a8887a396ed0c2d75cbf0e",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forward_timely"
     }
   ],
-  "updated_at": "2026-12-22T03:27:45Z",
+  "updated_at": "2026-12-22T19:54:20Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
