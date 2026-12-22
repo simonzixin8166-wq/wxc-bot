@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T19:48:47.445928+00:00",
+  "generated_at": "2026-12-22T02:07:30.859008+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
-  "seen": 265,
+  "seen": 267,
   "stages": {
-    "formal_feed_text": 46,
+    "formal_feed_text": 47,
     "historical_backlog": 58,
-    "metadata_only": 127,
+    "metadata_only": 128,
     "pending_unprobed": 1,
     "provider_boilerplate": 32,
     "transcript_readable": 1
   },
   "stages_sum_equals_seen": true,
   "learning_layers": {
-    "text_available": 47,
+    "text_available": 48,
     "semantically_understood": 36,
     "falsifiable_claims_or_rule_capable": 6,
     "matured_outcomes": 0,
@@ -26,7 +26,7 @@
       "historical_backlog": 9
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 64,
+      "metadata_only": 65,
       "formal_feed_text": 33,
       "historical_backlog": 7,
       "pending_unprobed": 1
@@ -37,7 +37,7 @@
     },
     "老李玩钱": {
       "metadata_only": 28,
-      "formal_feed_text": 13,
+      "formal_feed_text": 14,
       "historical_backlog": 16,
       "transcript_readable": 1
     }

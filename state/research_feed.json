@@ -255078,9 +255078,49 @@
       "content_sha256": "57af25c4c325cbe0bf981dbebf5a0b10a42b6a16f62c31397b138aa0d00d336d",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forward_timely"
+    },
+    {
+      "id": "265aaa7e35643168d02b",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "老李玩钱",
+      "published_at": "2026-12-22",
+      "title": "3支老牌价值股！值得买入布局",
+      "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
+      "excerpt": "大家好,我是老李最近我看有些朋友跟我反应说说老李啊仔细看了一下你这个账户发现在这一波美股下跌的回调中你这个账户其实也并没有跌的很严重有时候看你经常做这个Holy谢的直播啊单日啊账户就血亏多少多少钱啊虽然说这个啊金额的绝对值是比较大但是仔细去看的话亏损幅度的百分比其实还没有我的账户亏得多我这心里就感觉到有一些不平衡有些朋友就问了说老李你是怎么做到的在股市下跌回调过程中还能减少账户亏损的幅度其实没有什么其他特别的方式就是我经常在视频或者直播中跟大家强调的我觉得主要有三点那么第一点就是仓位控制咱们真的是老生常谈第二点就是我经常说到的现金守门员咱们在保证股票持仓的同时一定要留有足够的现金和子弹已被不时之需大家看我这个账户当中一直都保持着一定的现金水位我这个账户在我的印象当中也就是在投资的整个过程中我记得现金仓位就没有下",
+      "content_chars": 4640,
+      "semantic_content_chars": 2458,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 4,
+        "removed_units": 2,
+        "removed_ratio": 0.5,
+        "promotion_noise_detected": true
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-22T02:07:02Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16037",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-21T21:39:36Z",
+  "updated_at": "2026-12-22T02:07:05Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",

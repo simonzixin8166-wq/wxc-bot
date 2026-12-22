@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-21T19:48:46Z",
+  "generated_at": "2026-12-22T02:07:30Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,19 +19,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "ohzq1yX__MY",
+      "previous_anchor_video_id": "eFeRihJKhGk",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "ohzq1yX__MY",
-        "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
-        "url": "https://www.youtube.com/watch?v=ohzq1yX__MY",
-        "published_at": "",
+        "video_id": "eFeRihJKhGk",
+        "title": "美股 芯片半导体再承压！出口管制法案全票通过！ASML、AMAT、LRCX、KLAC、TSM！",
+        "url": "https://www.youtube.com/watch?v=eFeRihJKhGk",
+        "published_at": "2026-12-22",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -56,15 +57,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "k2oUdITxVyc",
+      "previous_anchor_video_id": "Inn_HpBBvYU",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "k2oUdITxVyc",
-        "title": "特斯拉和SpaceX合并事件烂尾！接下来将何去何从，重要更新及操作建议",
-        "url": "https://www.youtube.com/watch?v=k2oUdITxVyc",
-        "published_at": "2026-12-14",
+        "video_id": "Inn_HpBBvYU",
+        "title": "3支老牌价值股！值得买入布局",
+        "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
+        "published_at": "2026-12-22",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -102,12 +103,11 @@
         "video_id": "kogjyJTh9fg",
         "title": "Your Wealth Is About To Be Extracted",
         "url": "https://www.youtube.com/watch?v=kogjyJTh9fg",
-        "published_at": "2026-12-15",
+        "published_at": "",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -122,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 119,
-  "pending_total": 119,
+  "content_backlog_after_run": 120,
+  "pending_total": 120,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 0,
@@ -138,6 +138,17 @@
   "historical_backlog_total": 67,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "eFeRihJKhGk",
+      "title": "美股 芯片半导体再承压！出口管制法案全票通过！ASML、AMAT、LRCX、KLAC、TSM！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "WQCJfFODFVM",
@@ -192,24 +203,13 @@
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "X6C-2XE_4DM",
-      "title": "AI Just Attacked Bitcoin",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 119,
+    "provider_waiting_pending": 120,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
