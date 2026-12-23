@@ -273,6 +273,12 @@ TOKEN_KEYS = (("promptTokenCount", "input"), ("candidatesTokenCount", "output"),
               ("totalTokenCount", "total"))
 
 
+def served(raw) -> str | None:
+    """The model name the response itself gives. The requested name is not proof: since 2026-10-08 Google routes
+    gemini-3.5-flash to gemini-3.6-flash (official changelog). None when the response does not say."""
+    return (raw.get("model") or raw.get("modelVersion")) if isinstance(raw, dict) else None
+
+
 def usage(raw) -> dict | None:
     """Token counts Gemini reports for one call. The Interactions API (ENDPOINT) returns
     usage{total_input_tokens, total_output_tokens, total_thought_tokens, total_tokens}; generateContent returns
@@ -317,7 +323,7 @@ def label_post(title: str, text: str, post=None) -> tuple[dict, dict]:
     if r is not None:
         raw = r.json()
         ans, dropped = clean(_extract_json(raw))
-        meta = {"model": model, "status": 200, "dropped_labels": dropped, "usage": usage(raw), "http": http}
+        meta = {"model": model, "model_served": served(raw), "status": 200, "dropped_labels": dropped, "usage": usage(raw), "http": http}
         if price_on():
             meta["dropped_prices"] = check_prices(ans, f"{title or ''}\n{text or ''}")
         return ans, meta
@@ -362,7 +368,7 @@ def label_batch(items: list[dict], post=None) -> tuple[dict, dict]:
                     dropped_prices += check_prices(ans, texts[str(a["id"])])
                 got[str(a["id"])] = ans
                 dropped += d
-        meta = {"model": model, "status": 200, "dropped_labels": dropped, "missing": len(items) - len(got),
+        meta = {"model": model, "model_served": served(raw), "status": 200, "dropped_labels": dropped, "missing": len(items) - len(got),
                 "usage": usage(raw), "examples": ex_meta, "http": http}
         if price_on():
             meta["dropped_prices"] = dropped_prices
