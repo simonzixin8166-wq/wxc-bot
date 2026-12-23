@@ -13,6 +13,7 @@ os.environ["GEMINI_CLAIMS_PAUSE"] = "0"
 # frozen-test-set case was refused. Tests start from production defaults and set them only where needed.
 for _k in ("GEMINI_CLAIMS_EXAMPLES", "GEMINI_CLAIMS_EXAMPLES_FILE", "GEMINI_CLAIMS_PRICE"):
     os.environ.pop(_k, None)
+os.environ.pop("GEMINI_CLAIMS_PIN_MODEL", None)   # the workflow passes A/B inputs to the test step too (#140)
 import gemini_claims as gc  # noqa: E402
 
 gc.PAUSE = 0
@@ -381,3 +382,45 @@ assert _ue.VERSION == "hc-v3" and _ue.HARD.exists() and _ue.build()[0], "example
 os.environ.pop("GEMINI_CLAIMS_EXAMPLES_FILE")
 _ue = importlib.reload(_ue)
 print("PASS A/B arm: R6-R10 rules by input, off by default, frozen sets refused; examples v3 available")
+# A/B arm (Owner 2026-12-23): pinned model, no fallback to another model, frozen sets refused, served model + HTTP in report
+assert gc.PIN == "" and gc.MODELS == ["gemini-3.5-flash", "gemini-3.8-flash"], "production order unchanged by default"
+os.environ["GEMINI_CLAIMS_PIN_MODEL"] = "gemini-3.8-flash"
+_gp = importlib.reload(gc)
+_gp.PAUSE = _gp.RETRY_WAIT = _gp.RATE_WAIT = 0
+_asked = []
+
+
+class _R:
+    def __init__(self, code):
+        self.status_code = code
+
+    def json(self):
+        return {"model": "served-x", "outputs": [{"text": '{"answers": []}'}]}
+
+
+def _busy_then_ok(url, json=None, timeout=None, headers=None):
+    _asked.append(json["model"])
+    return _R(503 if len(_asked) == 1 else 200)
+
+
+_gp._budget = lambda n=0: {"calls": 0}
+_h = {}
+assert _gp._call(_busy_then_ok, {}, "p", _h)[1] == "gemini-3.8-flash" and _asked == ["gemini-3.8-flash"] * 2
+assert _h == {"requests": 2, "failed": {"503": 1}}, _h
+_asked.clear()
+assert _gp._call(lambda *a, **k: (_asked.append(k["json"]["model"]), _R(503))[1], {}, "p")[0] is None
+assert set(_asked) == {"gemini-3.8-flash"}, "all busy: unanswered, never another model"
+assert _gp.main(["--set", "forum_test"]) == 2 and _gp.main(["--set", "test"]) == 2, "frozen sets refuse a pinned model"
+_real_post = _gp.requests.post
+_gp.requests.post = lambda url, **k: _R(200)
+import tempfile as _tf
+with _tf.TemporaryDirectory() as _d:
+    assert _gp.main(["--set", "forum_dev", "--batch", "20", "--limit", "20", "--out", f"{_d}/r.json"]) == 0
+    _rep = json.loads(Path(f"{_d}/r.json").read_text(encoding="utf-8"))
+_gp.requests.post = _real_post
+assert _rep["arm"] == {"model": "gemini-3.8-flash"} and _rep["meta"]["models_served"] == {"served-x": 1}, _rep["meta"]
+assert _rep["meta"]["http"] == {"requests": 1, "failed": {}}, _rep["meta"]
+os.environ.pop("GEMINI_CLAIMS_PIN_MODEL")
+importlib.reload(gc)
+assert "GEMINI_CLAIMS_PIN_MODEL: ${{ inputs.model }}" in _wfc and "format('-{0}', inputs.model)" in _wfc
+print("PASS A/B arm: pinned model without fallback, frozen sets refused, served model and HTTP requests in the report")

@@ -41,6 +41,11 @@ on:
         description: "A/B: 'r10' adds the Owner reading rules R6-R10 (2026-12-14) to the forum prompt (dev sets only; empty = off, as in production)"
         required: false
         default: ""
+      model:
+        description: "A/B: pin one model with no fallback (dev sets only; empty = production order)"
+        type: choice
+        options: ["", gemini-3.5-flash, gemini-3.6-flash, gemini-3.8-flash]
+        default: ""
 
 permissions:
   contents: read
@@ -60,7 +65,7 @@ jobs:
       LIMIT: ${{ inputs.limit }}
       OFFSET: ${{ inputs.offset }}
       # a spot check (batch/limit) starts fresh and keeps its own artifact, never mixed with the measured report
-      TAG: ${{ inputs.batch != '' && format('-b{0}', inputs.batch) || '' }}${{ inputs.limit != '' && format('-n{0}', inputs.limit) || '' }}${{ inputs.offset != '' && format('-o{0}', inputs.offset) || '' }}${{ inputs.examples != '' && format('-ex{0}', inputs.examples) || '' }}${{ inputs.price == '1' && '-price' || '' }}${{ inputs.rules == 'r10' && '-r10' || '' }}
+      TAG: ${{ inputs.batch != '' && format('-b{0}', inputs.batch) || '' }}${{ inputs.limit != '' && format('-n{0}', inputs.limit) || '' }}${{ inputs.offset != '' && format('-o{0}', inputs.offset) || '' }}${{ inputs.examples != '' && format('-ex{0}', inputs.examples) || '' }}${{ inputs.price == '1' && '-price' || '' }}${{ inputs.rules == 'r10' && '-r10' || '' }}${{ inputs.model != '' && format('-{0}', inputs.model) || '' }}
       # A/B arm (W49 gap 2): examples on only when asked; its TAG keeps it off the measured report and the resume path
       GEMINI_CLAIMS_EXAMPLES: ${{ inputs.examples != '' && '1' || '' }}
       GEMINI_CLAIMS_EXAMPLES_FILE: ${{ inputs.examples || 'v1' }}
@@ -68,6 +73,8 @@ jobs:
       GEMINI_CLAIMS_PRICE: ${{ inputs.price == '1' && '1' || '' }}
       # A/B arm (Owner rulings 2026-12-14): reading rules R6-R10, off unless asked
       GEMINI_CLAIMS_RULES: ${{ inputs.rules == 'r10' && 'r10' || '' }}
+      # A/B arm (Owner 2026-12-23): one pinned model, no fallback, off unless asked
+      GEMINI_CLAIMS_PIN_MODEL: ${{ inputs.model }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

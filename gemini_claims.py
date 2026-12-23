@@ -38,6 +38,11 @@ ROOT = Path(__file__).resolve().parent
 GOLD = ROOT / "research" / "gold"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions"
 MODELS = [m.strip() for m in os.getenv("GEMINI_CLAIMS_MODELS", "gemini-3.5-flash,gemini-3.8-flash").split(",") if m.strip()]
+# A/B arm (Owner 2026-12-23): one pinned model and no fallback, so a busy server never mixes two models in one arm
+# (12/12: the control arm was 4 calls 3.5-flash + 2 calls 3.8-flash). Dev sets only, off by default.
+PIN = os.getenv("GEMINI_CLAIMS_PIN_MODEL", "").strip()
+if PIN:
+    MODELS = [PIN]
 DAILY_CAP = int(os.getenv("GEMINI_CLAIMS_DAILY_CAP", "80"))
 PAUSE = float(os.getenv("GEMINI_CLAIMS_PAUSE", "5"))
 TIMEOUT = int(os.getenv("GEMINI_CLAIMS_TIMEOUT", "120"))
@@ -494,6 +499,12 @@ def _load_previous(path: str | None, which: str) -> dict:
     return {k: v for k, v in (prev.get("answers") or {}).items() if v.get("note") != "unavailable"}
 
 
+def _count_served(meta: dict, m: dict) -> None:
+    add_http(meta["http"], m.get("http"))
+    k = str(m.get("model_served"))
+    meta["models_served"][k] = meta["models_served"].get(k, 0) + 1
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", choices=("dev", "test", "forum_dev", "forum_test"), default="dev")
@@ -513,6 +524,9 @@ def main(argv=None) -> int:
     if price_on() and a.set in ("test", "forum_test"):
         print("refused: the price field is an A/B arm for the dev sets only; frozen test sets are measured once")
         return 2
+    if PIN and a.set in ("test", "forum_test"):
+        print("refused: a pinned model is an A/B arm for the dev sets only; frozen test sets are measured once")
+        return 2
     if (a.batch or a.limit or a.offset) and a.set != "forum_dev":
         ap.error("--batch/--limit/--offset are for the forum dev set only; frozen test sets are measured once as frozen")
     batch = a.batch or FORUM_BATCH
@@ -526,7 +540,7 @@ def main(argv=None) -> int:
     answers = _load_previous(a.resume, a.set)
     resumed = len(answers)
     meta = {"calls": 0, "resumed": resumed, "batch": batch if a.set in FORUM_SETS else None, "unavailable_text": 0, "model_unavailable": 0, "dropped_labels": 0,
-            "quota_stop": False, "models": {}, "tokens": {}}
+            "quota_stop": False, "models": {}, "models_served": {}, "http": {"requests": 0, "failed": {}}, "tokens": {}}
     todo = [it for it in items if it["item_id"] not in answers]
     if a.set in FORUM_SETS:
         for k in range(0, len(todo), batch):
@@ -536,11 +550,13 @@ def main(argv=None) -> int:
             chunk = todo[k:k + batch]
             try:
                 got, m = label_batch([{"id": it["item_id"], "text": it["text"], "context": it.get("context")} for it in chunk])
-            except RuntimeError:
+            except RuntimeError as e:
+                add_http(meta["http"], getattr(e, "http", None))
                 meta["quota_stop"] = "http_429"
                 break
             meta["calls"] += 1
             add_usage(meta["tokens"], m.get("usage"), m.get("model"))
+            _count_served(meta, m)
             meta["dropped_labels"] += m.get("dropped_labels", 0)
             meta["dropped_prices"] = meta.get("dropped_prices", 0) + m.get("dropped_prices", 0)
             meta["models"][str(m.get("model"))] = meta["models"].get(str(m.get("model")), 0) + 1
@@ -558,11 +574,13 @@ def main(argv=None) -> int:
             break
         try:
             ans, m = label_post(it["title"], it["text"])
-        except RuntimeError:
+        except RuntimeError as e:
+            add_http(meta["http"], getattr(e, "http", None))
             meta["quota_stop"] = "http_429"
             break
         meta["calls"] += 1
         add_usage(meta["tokens"], m.get("usage"), m.get("model"))
+        _count_served(meta, m)
         meta["dropped_labels"] += m.get("dropped_labels", 0)
         meta["dropped_prices"] = meta.get("dropped_prices", 0) + m.get("dropped_prices", 0)
         meta["models"][str(m.get("model"))] = meta["models"].get(str(m.get("model")), 0) + 1
@@ -579,6 +597,8 @@ def main(argv=None) -> int:
            "answers": answers, "production_use": False, "note": "labels only; no source text stored"}
     if rules_on():
         rep["arm"] = {"rules": "r10"}   # A/B arm: Owner rulings R6-R10 in the prompt (dev sets only)
+    if PIN:
+        rep["arm"] = {**rep.get("arm", {}), "model": PIN}
     if gold and a.set in DEV_SETS:
         rep["errors"] = score_errors(scored, {k: v for k, v in gold.items() if k in scored})
     if price_on():
