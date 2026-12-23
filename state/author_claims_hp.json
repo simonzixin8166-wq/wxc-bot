@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T19:54:37+00:00",
+ "generated_at": "2026-12-23T02:46:50+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 423,
-  "ce5": 12
+  "gemini": 427,
+  "ce5": 39
  },
  "lookback_days": 21,
- "records_scanned": 435,
+ "records_scanned": 466,
  "records_excluded_by_flags": 2,
  "claims": [
   {
@@ -1810,6 +1810,23 @@
    "instrument": "stock",
    "price": null,
    "sentence_sha256": "958ed2cd7525e3bc0078f224c2fc8d1867825639d9b5de19707b173f5c14ecc1",
+   "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "c45cc854d2f3cc19f6e3",
+   "author": "三心三意",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/130740.html",
+   "published_at": "2026-12-21 14:00:00",
+   "first_seen": "2026-12-22T03:27:58Z",
+   "provenance": "near_publication_observed",
+   "symbol": "SOXL",
+   "stance": "avoid",
+   "status": "opinion",
+   "hp_gate": "gemini_label",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "6a1d49619446d2a2d8b634ef1d6d7c8681e3a7c0e0be937213050255f78a7f87",
    "extractor": "gemini-claims-0.2"
   }
  ],
