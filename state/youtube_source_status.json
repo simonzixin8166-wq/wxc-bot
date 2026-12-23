@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-23T13:41:09Z",
+  "generated_at": "2026-12-23T19:57:26Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -95,19 +95,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "kogjyJTh9fg",
+      "previous_anchor_video_id": "7-thgLAYWd0",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "kogjyJTh9fg",
-        "title": "Your Wealth Is About To Be Extracted",
-        "url": "https://www.youtube.com/watch?v=kogjyJTh9fg",
-        "published_at": "",
+        "video_id": "7-thgLAYWd0",
+        "title": "This Is Financial Advice",
+        "url": "https://www.youtube.com/watch?v=7-thgLAYWd0",
+        "published_at": "2026-12-23",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -126,9 +127,9 @@
   "pending_total": 121,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 0,
+  "admitted_from_pending": 1,
   "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 0,
+  "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -138,6 +139,21 @@
   "historical_backlog_total": 67,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "Andrei Jikh",
+      "video_id": "7-thgLAYWd0",
+      "title": "This Is Financial Advice",
+      "published_at": "2026-12-23",
+      "transcript_status": "available",
+      "content_quality": "Q4",
+      "content_provider": "pickscribe.com",
+      "rule_candidate_allowed": false,
+      "content_chars": 733,
+      "symbols": [],
+      "operations": 0,
+      "admission": "research_feed",
+      "was_pending": true
+    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "vdzxXEctjqA",
@@ -186,17 +202,6 @@
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "2LH-KaKKDRI",
       "title": "美股 见底了吗？重要：机构重启AI放贷！一根阳线改变信仰！TSM、AMD、MU举例！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "tDqr3XHIgnY",
-      "title": "美股 JPM：市场还不够痛！多机构下调标普目标价！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
