@@ -48,6 +48,13 @@ assert daily["gemini_pairs"] == 4 and daily["both_pairs"] == 2 and daily["direct
 r5 = next(r for r in rows if r["record_id"] == "r5")
 assert r5["ce4_labels"] == [{"symbol": "AMD", "stance": "sell"}] and {l["symbol"] for l in r5["labels"]} == {"AMD", "TSM"}
 
+# the served model comes from the response (3.5-flash is routed to 3.6-flash since 2026-10-08); silent -> "None"
+assert daily["models"] == {"m": 2} and daily["models_served"] == {"None": 2}, daily
+assert gs.gc.served({"model": "gemini-3.6-flash"}) == "gemini-3.6-flash" and gs.gc.served({}) is None and gs.gc.served(None) is None
+_, _ds = gs.run(records, set(), backfill=False, label_post=lambda t, x: (post(t, x)[0], {"model": "a", "model_served": "b"}),
+                label_batch=lambda i: (batch(i)[0], {"model": "a", "model_served": "b"}), textpack=lambda i: None, now=NOW)
+assert _ds["models"] == {"a": 2} and _ds["models_served"] == {"b": 2}, _ds
+
 # 429 on the first call: everything falls back to the production ce-4 claims, marked as such
 def batch429(items):
     raise RuntimeError("quota")
