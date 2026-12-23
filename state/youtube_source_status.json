@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-23T05:56:13Z",
+  "generated_at": "2026-12-23T13:41:09Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -27,11 +27,12 @@
         "video_id": "vdzxXEctjqA",
         "title": "美股 美国家庭，抄底现金不多！标普下调NVDA信用评级！INTC、AVGO、AMZN！CTA更新！",
         "url": "https://www.youtube.com/watch?v=vdzxXEctjqA",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-23",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -64,11 +65,12 @@
         "video_id": "Inn_HpBBvYU",
         "title": "3支老牌价值股！值得买入布局",
         "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-22",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -102,7 +104,7 @@
         "title": "Your Wealth Is About To Be Extracted",
         "url": "https://www.youtube.com/watch?v=kogjyJTh9fg",
         "published_at": "",
-        "rss_status": "error:HTTPError",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
           "duration"
@@ -129,9 +131,9 @@
   "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
+    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
   "historical_backlog_total": 67,
   "discovery_complete": true,
