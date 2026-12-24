@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T19:57:26.991235+00:00",
+  "generated_at": "2026-12-24T00:18:25.244180+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
-  "seen": 269,
+  "seen": 270,
   "stages": {
     "formal_feed_text": 47,
     "historical_backlog": 58,
     "metadata_only": 129,
-    "pending_unprobed": 1,
+    "pending_unprobed": 2,
     "provider_boilerplate": 33,
     "transcript_readable": 1
   },
@@ -29,7 +29,7 @@
       "metadata_only": 66,
       "formal_feed_text": 33,
       "historical_backlog": 7,
-      "pending_unprobed": 1
+      "pending_unprobed": 2
     },
     "unknown": {
       "metadata_only": 3,
@@ -55,7 +55,7 @@
   },
   "backlog_eta": {
     "content_work_budget_per_run": 6,
-    "pending_unprobed": 1,
+    "pending_unprobed": 2,
     "runs_to_probe_all_pending": 1,
     "note": "free-first: bounded per-run budget, provider limits respected"
   },

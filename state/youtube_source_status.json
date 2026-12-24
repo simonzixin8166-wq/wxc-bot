@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-23T19:57:26Z",
+  "generated_at": "2026-12-24T00:18:24Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,20 +19,19 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "vdzxXEctjqA",
+      "previous_anchor_video_id": "Y03b4IQbPWs",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "vdzxXEctjqA",
-        "title": "美股 美国家庭，抄底现金不多！标普下调NVDA信用评级！INTC、AVGO、AMZN！CTA更新！",
-        "url": "https://www.youtube.com/watch?v=vdzxXEctjqA",
-        "published_at": "2026-12-23",
+        "video_id": "Y03b4IQbPWs",
+        "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
+        "url": "https://www.youtube.com/watch?v=Y03b4IQbPWs",
+        "published_at": "",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -123,13 +122,13 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 121,
-  "pending_total": 121,
+  "content_backlog_after_run": 122,
+  "pending_total": 122,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 1,
+  "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 1,
+  "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -139,21 +138,6 @@
   "historical_backlog_total": 67,
   "discovery_complete": true,
   "new_video_diagnostics": [
-    {
-      "author": "Andrei Jikh",
-      "video_id": "7-thgLAYWd0",
-      "title": "This Is Financial Advice",
-      "published_at": "2026-12-23",
-      "transcript_status": "available",
-      "content_quality": "Q4",
-      "content_provider": "pickscribe.com",
-      "rule_candidate_allowed": false,
-      "content_chars": 733,
-      "symbols": [],
-      "operations": 0,
-      "admission": "research_feed",
-      "was_pending": true
-    },
     {
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "vdzxXEctjqA",
@@ -208,13 +192,21 @@
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "Y03b4IQbPWs",
+      "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "awaiting_publication_date"
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 121,
+    "provider_waiting_pending": 122,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
