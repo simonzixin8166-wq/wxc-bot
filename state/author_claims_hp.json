@@ -1,32 +1,15 @@
 {
- "generated_at": "2026-12-23T19:34:56+00:00",
+ "generated_at": "2026-12-24T02:53:02+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 430,
-  "ce5": 4
+  "gemini": 420,
+  "ce5": 41
  },
  "lookback_days": 21,
- "records_scanned": 434,
- "records_excluded_by_flags": 2,
+ "records_scanned": 461,
+ "records_excluded_by_flags": 3,
  "claims": [
-  {
-   "record_id": "88d82ac9d9e1660aac34",
-   "author": "三心三意",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/128319.html",
-   "published_at": "2026-12-02 20:12:00",
-   "first_seen": "2026-12-04T11:12:03Z",
-   "provenance": "delayed_capture",
-   "symbol": "SOXL",
-   "stance": "hold",
-   "status": "executed",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "27d479e74fe5057d2a1fb857e038e34d0dba49e4924dcdf293665decd0788e90",
-   "extractor": "gemini-claims-0.2"
-  },
   {
    "record_id": "8a7e98887382d81bc096",
    "author": "三心三意",
@@ -2015,6 +1998,23 @@
    "price": null,
    "sentence_sha256": "7fb941c27f3b7869ef04a83bed920c2ac24bfd5eb88f26553db747d7577e3f81",
    "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "0a6f13732de5cd340b48",
+   "author": "三心三意",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/131025.html",
+   "published_at": "2026-12-23 11:53:00",
+   "first_seen": "2026-12-24T02:52:47Z",
+   "provenance": "unprovable",
+   "symbol": "AVGO",
+   "stance": "sell",
+   "status": "executed",
+   "hp_gate": "first_person_executed_trade",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "6d1b4457059f4fd3677f186839543c35f4b0a099598e050f735c80ddf0253587",
+   "extractor": "ce-5-hp"
   }
  ],
  "claims_status": "experimental_unvalidated",
