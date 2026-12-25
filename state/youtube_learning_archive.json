@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T19:48:07+00:00",
+  "generated_at": "2026-12-25T23:57:28+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -152,8 +152,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:29+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:23+00:00"
     },
     {
       "archive_id": "yt_hist_338824bdf8e5f04c",
@@ -449,25 +448,31 @@
       "title": "美股 META杀红眼，抢游戏地盘！ORCL遇到更大麻烦！GOOG、AMZN继续等人！COST纹丝不动！",
       "role": "rule_supply",
       "url": "https://www.youtube.com/watch?v=6NOiINBIbew",
-      "quality": "Q5",
-      "provider": "metadata_only",
-      "provider_url": "",
-      "content_origin": "metadata_only",
-      "timestamp_evidence": false,
-      "rule_candidate_capable_at_source": false,
-      "historical_learning_eligible": false,
-      "text_chars_seen": 0,
-      "text_hash": null,
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3779",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 3357,
+      "text_hash": "6650f27e336bad84cb282687be02a9f504d10d43bbb1f62d54662959c42dfe6a",
       "content_filtering": {
         "filter": "youtube_promotion_noise_v1",
-        "input_units": 0,
+        "input_units": 3,
         "removed_units": 0,
         "removed_ratio": 0.0,
         "promotion_noise_detected": false
       },
       "excerpt": "",
-      "symbols": [],
-      "themes": [],
+      "symbols": [
+        "META"
+      ],
+      "themes": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
       "macro_topics": [],
       "operations": [],
       "portfolio_rules": [],
@@ -480,8 +485,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:31+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:23+00:00"
     },
     {
       "archive_id": "yt_hist_d0d45e5f4fde70e3",
@@ -490,39 +494,99 @@
       "title": "美股 META真快、ORCL哪里止跌？ASML、LRCX潜在突破！神准摩根大通：战术看涨！CTA：不大跌主买！",
       "role": "rule_supply",
       "url": "https://www.youtube.com/watch?v=CpXRqkEIscI",
-      "quality": "Q5",
-      "provider": "metadata_only",
-      "provider_url": "",
-      "content_origin": "metadata_only",
-      "timestamp_evidence": false,
-      "rule_candidate_capable_at_source": false,
-      "historical_learning_eligible": false,
-      "text_chars_seen": 0,
-      "text_hash": null,
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3976",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 6579,
+      "text_hash": "5e305fb96dfbdebe940050d1ff70fc3ebecd8ecafa3200a4bee8269f16f1371a",
       "content_filtering": {
         "filter": "youtube_promotion_noise_v1",
-        "input_units": 0,
+        "input_units": 6,
         "removed_units": 0,
         "removed_ratio": 0.0,
         "promotion_noise_detected": false
       },
       "excerpt": "",
-      "symbols": [],
-      "themes": [],
+      "symbols": [
+        "MU",
+        "META"
+      ],
+      "themes": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认"
+      ],
       "macro_topics": [],
       "operations": [],
       "portfolio_rules": [],
       "lessons": [],
       "representative_points": [],
-      "claims": [],
-      "checkable_claims": 0,
+      "claims": [
+        {
+          "symbol": "META",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "be9fb038f69f2cf6b5c02d9af1bcfdbeec96947d81d50dfff1087b9a9ee5a040",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "ORCL",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "be9fb038f69f2cf6b5c02d9af1bcfdbeec96947d81d50dfff1087b9a9ee5a040",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "VOO",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "33273f63ec87bec8cdbdc85a517a907b1b8c398c31d373b1426b490bcaa9187a",
+          "evidence_chars": 159
+        },
+        {
+          "symbol": "QQQ",
+          "stance": "bearish",
+          "stance_cues": [
+            "bearish"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "ab2be7ac97921658e92c9c2b4278fe03fb72344db25501039cda46300a6cf556",
+          "evidence_chars": 137
+        }
+      ],
+      "checkable_claims": 4,
       "provider_boilerplate": false,
       "forward_evidence_eligible": false,
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:38+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:25+00:00"
     },
     {
       "archive_id": "yt_hist_0893fff08937fd37",
@@ -603,8 +667,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:19+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:18+00:00"
     },
     {
       "archive_id": "yt_hist_3ae8021e19f6b076",
@@ -644,8 +707,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:27+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:21+00:00"
     },
     {
       "archive_id": "yt_hist_20dd2bb19c558537",
@@ -685,8 +747,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:40+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:28+00:00"
     },
     {
       "archive_id": "yt_hist_1bb847d3923b3543",
@@ -777,39 +838,126 @@
       "title": "华尔街突然集体看多：标普500剑指8000点！我为什么反而开始慌了...",
       "role": "rule_supply",
       "url": "https://www.youtube.com/watch?v=6_ov90oJ8Ig",
-      "quality": "Q5",
-      "provider": "metadata_only",
-      "provider_url": "",
-      "content_origin": "metadata_only",
-      "timestamp_evidence": false,
-      "rule_candidate_capable_at_source": false,
-      "historical_learning_eligible": false,
-      "text_chars_seen": 0,
-      "text_hash": null,
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3855",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 2760,
+      "text_hash": "0d20bcb153e056bf0e5ca479b1f91352047eec1c47c3b964609c5e5fb5bd5e16",
       "content_filtering": {
         "filter": "youtube_promotion_noise_v1",
-        "input_units": 0,
-        "removed_units": 0,
-        "removed_ratio": 0.0,
-        "promotion_noise_detected": false
+        "input_units": 11,
+        "removed_units": 2,
+        "removed_ratio": 0.18181818181818182,
+        "promotion_noise_detected": true
       },
       "excerpt": "",
-      "symbols": [],
-      "themes": [],
+      "symbols": [
+        "AVGO"
+      ],
+      "themes": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
       "macro_topics": [],
-      "operations": [],
+      "operations": [
+        {
+          "symbols": [
+            "AVGO"
+          ],
+          "actions": [
+            "add",
+            "buy"
+          ],
+          "attribution": "author_plan",
+          "attribution_confidence": "medium"
+        }
+      ],
       "portfolio_rules": [],
       "lessons": [],
       "representative_points": [],
-      "claims": [],
-      "checkable_claims": 0,
+      "claims": [
+        {
+          "symbol": "AVGO",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "7abd7527178d0004f9aa1d8646ea45c471fc05be097e2f4733c36d87f67d3e5b",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "ORCL",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "7abd7527178d0004f9aa1d8646ea45c471fc05be097e2f4733c36d87f67d3e5b",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "AVGO",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "0349e5d94ddc990e44dbc30463c7a1f8efb0b4140b82671c7a3bd8fa02fe1404",
+          "evidence_chars": 150
+        },
+        {
+          "symbol": "ORCL",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "0349e5d94ddc990e44dbc30463c7a1f8efb0b4140b82671c7a3bd8fa02fe1404",
+          "evidence_chars": 150
+        },
+        {
+          "symbol": "AVGO",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "eedcae60071511adea17163fc358629694c480c2a58801aeb7f450901ce0cdc9",
+          "evidence_chars": 37
+        }
+      ],
+      "checkable_claims": 5,
       "provider_boilerplate": false,
       "forward_evidence_eligible": false,
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:33+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:24+00:00"
     },
     {
       "archive_id": "yt_hist_62e5d086de149e44",
@@ -859,39 +1007,323 @@
       "title": "美股7巨头价格点位更新！谁该买，谁该等？全方位分析及操作建议",
       "role": "rule_supply",
       "url": "https://www.youtube.com/watch?v=CUYS6bDAGFM",
-      "quality": "Q5",
-      "provider": "metadata_only",
-      "provider_url": "",
-      "content_origin": "metadata_only",
-      "timestamp_evidence": false,
-      "rule_candidate_capable_at_source": false,
-      "historical_learning_eligible": false,
-      "text_chars_seen": 0,
-      "text_hash": null,
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3854",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 5271,
+      "text_hash": "e292ead0b7ee69f41fd9b9d50d48d012cd3e99743cbce6b64d3b0c6d6b73e991",
       "content_filtering": {
         "filter": "youtube_promotion_noise_v1",
-        "input_units": 0,
-        "removed_units": 0,
-        "removed_ratio": 0.0,
-        "promotion_noise_detected": false
+        "input_units": 11,
+        "removed_units": 1,
+        "removed_ratio": 0.09090909090909091,
+        "promotion_noise_detected": true
       },
       "excerpt": "",
-      "symbols": [],
-      "themes": [],
+      "symbols": [
+        "TSLA",
+        "NVDA"
+      ],
+      "themes": [
+        "风险管理",
+        "长期持有纪律",
+        "TSLA"
+      ],
       "macro_topics": [],
       "operations": [],
       "portfolio_rules": [],
       "lessons": [],
       "representative_points": [],
-      "claims": [],
-      "checkable_claims": 0,
+      "claims": [
+        {
+          "symbol": "NVDA",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "3d7338d1387307b539b340e1bdacfa70321271ff22d10f0cb03ff44744ffa9dc",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "NVDA",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": "short",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "66f2aaccfc51475920b592f95dbf0c8ef04424e97c391f09568cf677d2f7e9b8",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "NVDA",
+          "stance": "hold",
+          "stance_cues": [
+            "hold",
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "c4223062ce6499b4dfcdec173d943238107b2ea7b44a9f8627536c109bf44d9c",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "NVDA",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": "short",
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "7c03fea8b93bcdcd7c6897f33d35fbb069bb498d7138a62f55e18f4e0e653332",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "NVDA",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "91edca696ed128ca19044a800e4bf75c7f53438fa8a21026263fe828667ae4d9",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "GOOGL",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "91edca696ed128ca19044a800e4bf75c7f53438fa8a21026263fe828667ae4d9",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "GOOGL",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": "medium",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "3320b11ffb79e452b1e91b6bc9aeca67fc9f41aa76a16292fd3f2e84b1a87ca5",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "GOOGL",
+          "stance": "hold",
+          "stance_cues": [
+            "hold",
+            "add",
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "ec4b423cf027812b2b4037fdd12f70260fae9fc9deafe7bee9fff3680686e15d",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "GOOGL",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "0ebeb45881af4a81bdabdd7b0291b834b3ce3b8efa87e04fa909fa06daf90d7d",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "hold",
+          "stance_cues": [
+            "hold",
+            "add",
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "9b09dcf96b46fcb9338991fbab13f86192c986f9b5de39b6f8a9bde2667b9965",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "GOOGL",
+          "stance": "hold",
+          "stance_cues": [
+            "hold",
+            "add",
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "9b09dcf96b46fcb9338991fbab13f86192c986f9b5de39b6f8a9bde2667b9965",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": "medium",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "290c95c9af7cb8e0aeb06f2782839d3fee42c84839aec2b56c0af5b6774be703",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "489bdc85048f5a9c0aeab8f279ebdf7850df90dea3f3362f7a80d1b734aa06d1",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "trim",
+          "stance_cues": [
+            "trim",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "ca478ec6f56e3db3e859f17bb21488ecb693091d00f6dfe02070117b80342839",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "hold",
+          "stance_cues": [
+            "hold",
+            "trim",
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "1f6f80f8381623d308e61497ffb6fcaf11dd18b75f020f5f0cc62ced5c1192ed",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "b3a8d8e5bdf75b8ac4d5dd9475abc1cbb0303af5df8030475e3dac1fdfcfee84",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "AAPL",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "0ec6a500d0caa1ff2ebad4cf08f2a5b93979cc1ce4b6e42cb93cd418dc2a41db",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "AMZN",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "0ec6a500d0caa1ff2ebad4cf08f2a5b93979cc1ce4b6e42cb93cd418dc2a41db",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "AAPL",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy",
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "87567630d5dc84bec1f0eecaf221c95a8939aefa863c4cd72fcd1467490eab8c",
+          "evidence_chars": 150
+        },
+        {
+          "symbol": "TSLA",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "6bb44e9262ffb32a6dd8dbd5ec4001591070b0b45ea4c5c4dfc616fe67b0d5d8",
+          "evidence_chars": 160
+        }
+      ],
+      "checkable_claims": 20,
       "provider_boilerplate": false,
       "forward_evidence_eligible": false,
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-18T20:30:36+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-25T23:57:25+00:00"
     },
     {
       "archive_id": "yt_hist_8eb11bcd35844155",
@@ -1110,11 +1542,11 @@
     "records": 23,
     "backlog_candidates_included": 8,
     "backlog_batch_limit": 8,
-    "q1_q2_learning_eligible": 6,
-    "q5_metadata_only": 16,
+    "q1_q2_learning_eligible": 10,
+    "q5_metadata_only": 12,
     "rule_supply_records": 11,
     "market_context_records": 12,
-    "structured_operations": 0
+    "structured_operations": 1
   },
   "guardrails": [
     "This archive is never appended to research_feed.",

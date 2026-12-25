@@ -265588,9 +265588,70 @@
       "timestamp_evidence": true,
       "rule_candidate_allowed": true,
       "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "07826e2f1c4ea1004ad2",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 NVDA、META不同意AI放缓！加息后，标普、利率走势！SPY、QQQ、SOXX、SMH较差的情况，跌至哪里？",
+      "url": "https://www.youtube.com/watch?v=EB4-BTw4ETQ",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno 现在是美东时间26年9月15号 周二晚上的8点25分今天呢 四大指数是再次收跌 费城半导体指数是高开低走标普11个板块 今天也比较的糟糕啊 只有能源和基础材料两个上涨 有9个板块下跌今天的10年期国债收益率是收盘占上了5%创下了2007年以来的新高那么市场在明天的美联储利率决议之前是谨慎交易那么今天的节目我先跟踪一下关于昨天讲过的AI放缓的提议看来有很多人是不同意的然后给大家看一下以及有一些大的指数包括像标普QQQ还有费半的两个ETF如果发生较差的情况会跑到哪里给大家做一点提前的心理建设好咱们首先谈一下关于AI的话题昨天谈到AI模型的三个巨头达里奥还有马斯克和奥特曼是纷纷表示说希望能够放缓AI的开发看来这个点子并非符合其他人的想法Meta的扎克伯格还有英伟达的黄仁勋持",
+      "content_chars": 5615,
+      "semantic_content_chars": 5615,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "META",
+        "SPY",
+        "QQQ",
+        "SMH"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "SMH"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-25T23:57:54Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3664",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-25T13:39:36Z",
+  "updated_at": "2026-12-25T23:57:54Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",

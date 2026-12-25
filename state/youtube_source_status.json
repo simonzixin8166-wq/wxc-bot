@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-25T19:48:37Z",
+  "generated_at": "2026-12-25T23:57:55Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -123,20 +123,20 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 117,
-  "pending_total": 117,
+  "content_backlog_after_run": 116,
+  "pending_total": 116,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 0,
-  "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 0,
+  "admitted_from_pending": 1,
+  "nonforward_timestamp_unknown_admitted": 1,
+  "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
     "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
     "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
-  "historical_backlog_total": 67,
+  "historical_backlog_total": 63,
   "discovery_complete": true,
   "new_video_diagnostics": [
     {
@@ -184,33 +184,43 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "lzEklzBnx_o",
-      "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
-      "content_quality": "Q4",
-      "content_provider": "pickscribe.com",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
       "author": "Andrei Jikh",
-      "video_id": "BpuKpyCk0Us",
-      "title": "How I'd Invest $10,000 Right Now",
+      "video_id": "DFSWsJ_y1-M",
+      "title": "China Just Won The AI Race",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "EB4-BTw4ETQ",
+      "title": "美股 NVDA、META不同意AI放缓！加息后，标普、利率走势！SPY、QQQ、SOXX、SMH较差的情况，跌至哪里？",
+      "published_at": "",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "rule_candidate_allowed": true,
+      "content_chars": 5615,
+      "symbols": [
+        "NVDA",
+        "META",
+        "SPY",
+        "QQQ",
+        "SMH"
+      ],
+      "operations": 1,
+      "admission": "research_feed_nonforward_timestamp_unknown",
+      "was_pending": true
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 117,
+    "provider_waiting_pending": 116,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
