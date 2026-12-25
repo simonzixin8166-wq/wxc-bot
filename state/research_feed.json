@@ -265235,9 +265235,362 @@
       "content_sha256": "203e67ac38cf62a8ebf033816f8102bee0e4f492f943b68f16abd877cabe758d",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "734201db2bfb731e2e77",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-24",
+      "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
+      "url": "https://www.youtube.com/watch?v=Y03b4IQbPWs",
+      "excerpt": "大家好,欢迎回到视野环球财经,我是Ryno现在是美东时间,26年12月23号,周三晚上的6点30分今天是本周的最后一期节目明天还有半个交易日,咱们的节目就不更新了大家也安安心心踏踏实实的过好圣诞节那么本周的会员节目也会按照惯例停更所以今天提前祝大家圣诞快乐而有个平稳的圣诞行情能够让大家开开心心的迎接全新的2027年好咱们来说一下今天的市场走势最近这几天的成交量很显然都在萎缩主要是大家都休假了所以整个的成交也比较的清淡不过好在今天的市场和昨天相比还是表现不错昨天纳指还跌的比较多今天就收复了一些今天的四大指数上行纳指今天零涨还相当的不错几乎是收复了昨天的全部跌幅前天的收盘价是差不多的位置那么整个半导体的表现今天也还可以整个30只成分股是25只上涨只有5只下跌最主要的原因是半导体板块可能因为美国总统川普不会签署芯片出",
+      "content_chars": 6332,
+      "semantic_content_chars": 6332,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "SPY",
+        "QQQ"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "clear",
+            "add",
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "add",
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-25T13:39:22Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16112",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "108b7d3502be05dd3923",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-23",
+      "title": "美股 美国家庭，抄底现金不多！标普下调NVDA信用评级！INTC、AVGO、AMZN！CTA更新！",
+      "url": "https://www.youtube.com/watch?v=vdzxXEctjqA",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年12月22号周二晚上的7点15分今天的市场是集体呈压,受到昨天芯片出口管制法案的影响,今天的半导体表现非常的差,是跌了4.6%那么在四大指数中,纳指100表现是尤其疲软,低开后是一路走低,最低下跌2.1%那么午后虽然反弹但反弹的也只是回到开盘价位置全天是下跌1.3%标普总体表现不算特别的差 今天标普有309只成分股上涨 191只下跌 今天的倒置表现最后只微跌了0.04%所以这个半导体看起来还是在歪歪扭扭这个圣诞行情似乎尽管前段时间有所反弹吧但是离它所需要的高点去突破往前走趋势性的行情还路比较的远所以大家只能够耐心的等一等好那么今天的节目咱们会聊一下12月的消费者信心指数还有今天看到一个关于美联储的金融资产报告涉及到美国家庭目前的股票的情况以及还有可用",
+      "content_chars": 6751,
+      "semantic_content_chars": 5392,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 1,
+        "removed_ratio": 0.16666666666666666,
+        "promotion_noise_detected": true
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律",
+        "INTC"
+      ],
+      "symbols": [
+        "INTC",
+        "NVDA",
+        "AVGO",
+        "AMZN",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "INTC",
+            "NVDA",
+            "AMD"
+          ],
+          "actions": [
+            "buy",
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "INTC",
+            "NVDA",
+            "AMD"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-25T13:39:24Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16072",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "e4d07d6ddc3c13eddeef",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-22",
+      "title": "美股 芯片半导体再承压！出口管制法案全票通过！ASML、AMAT、LRCX、KLAC、TSM！",
+      "url": "https://www.youtube.com/watch?v=eFeRihJKhGk",
+      "excerpt": "大家好,欢迎回到视野环球财经,我是Ryno现在是美东时间,26年12月21号,周一晚上的6点55分由于本周是圣诞节前的交易短周,只有三个半交易日周四下午提前收盘,周五是不开盘所以今天整体的交头是比较清淡的今天的四大指数是小幅缩量上涨其中纳指100的涨幅最小最主要是受到ANT的下跌拖累那么上个星期呢ANT是在加入纳指100成分股的这个消息啊包括被动买盘之下是连续上涨了好几天那么今天是开始回落截止到今天为止呢ANT整个的权重啊在纳指100里边差不多是4.7%是第六大成分股高于META和博通但是低于SpaceX未来呢向ANT和SpaceX的走势预计会对纳指100的影响就比较大所以呢相当于是整个在今年之后纳指100这边又来了两个庞然大物当然了现在的ANT的这个势由于刚刚上市不久所以我也没有办法给大家提供更多的技术面的一",
+      "content_chars": 5934,
+      "semantic_content_chars": 5935,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "AMAT",
+        "META",
+        "TSM"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-25T13:39:25Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16035",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "7304c4ba7bdfc119e186",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-19",
+      "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
+      "url": "https://www.youtube.com/watch?v=WQCJfFODFVM",
+      "excerpt": "大家好,欢迎回到视野环球财经,我是Ryno,现在是美东时间20年12月18号周晚上的6点45分。正代老人提前是送来了礼物啊三天时间把标普可以涨的所有的简单部分是一点不差的全部涨完今天标普是收到了7301点那么这个星期呢整个标普是上涨了3.3%纳指100这个星期上涨了5.7%这个指数看上去涨得还不错啊但实际上如果你拆开来看还是人工智能半导体相关股票贡献最大咱们可以对照着这张图表来看一下其实费城半导体指数啊这个星期是上涨了11%是5月以来的最佳单周表现科技板块XLK是上涨了7%但是等全众标普指数只上涨了不到2%特别是整个的半导体和人工智能两天时间如果按照高盛的一篮子的AI指数它是上涨了14%是自2002年以来半导体板块相对于标普500指数表现第二好的两日涨幅的股票之后实际上标普五百指数本周是基本保持不变所以之前跌的",
+      "content_chars": 7324,
+      "semantic_content_chars": 7325,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 7,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "MU"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "MU"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "add",
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [
+        "admit_wrong"
+      ],
+      "method_signals": [],
+      "captured_at": "2026-12-25T13:39:27Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/15931",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "c6a3aca21c1128309a45",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-18",
+      "title": "美股 最简单部分近尾声！MU财报大幅回吐！AVGO、MRVL、NVDA、AMD、AMZN、META、MSFT！",
+      "url": "https://www.youtube.com/watch?v=pM8YyE6xErg",
+      "excerpt": "大家好欢迎回到视野环球财经我是Ryno现在是美东时间26年12月17号周四晚上的7点20分今天市场是大幅上涨让大家回血的第二根大阳线来了标普是大涨了3%纳指100暴涨了4.3%今天的标普是创下了年内的第二号的单日表现年内上涨最好的那天是黄仁勋的回归那么今天有一件事啊也是推动了整体市场情绪不错啊就是今天商务部长卢特尼克在讲话中呢是为黄仁勋辩护啊所以也是推动了英伟达大涨同时也提振了整个半导体的市场情绪不过呢说实话啊这个行情涨得太快了今天伴随着各股指数的大涨很多的股票其实都已经顶到了屋檐了再加上今天美光盘后是财报大跌截至我录节目的时候是已经完全回吐了盘中的所有涨幅咱们稍后讲解另外今天还会跟踪几只个股包括等会讲一下美光的财报还有我们标题上的一些个股的情况有一些强一些的有一些是顶到了比较重要的地方来过一下为什么说我们反弹",
+      "content_chars": 8234,
+      "semantic_content_chars": 8234,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 7,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "MU",
+        "AVGO",
+        "AMZN",
+        "MRVL",
+        "MSFT",
+        "META",
+        "AMD",
+        "SPY",
+        "QQQ"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "MU"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "SPY"
+          ],
+          "actions": [
+            "buy",
+            "sell",
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "QQQ"
+          ],
+          "actions": [
+            "add"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-25T13:39:28Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/15887",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-25T02:43:27Z",
+  "updated_at": "2026-12-25T13:39:36Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
