@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-25T13:39:36Z",
+  "generated_at": "2026-12-25T19:48:37Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -127,9 +127,9 @@
   "pending_total": 117,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 5,
+  "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 5,
+  "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -140,109 +140,48 @@
   "discovery_complete": true,
   "new_video_diagnostics": [
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "Y03b4IQbPWs",
-      "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
-      "published_at": "2026-12-24",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 6332,
-      "symbols": [
-        "TSLA",
-        "NVDA",
-        "SPY",
-        "QQQ"
-      ],
-      "operations": 2,
-      "admission": "research_feed",
-      "was_pending": true
+      "author": "Andrei Jikh",
+      "video_id": "U1A_-l6WJU8",
+      "title": "Bitcoin Is Crashing, AI Threatens Encryption",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "X6C-2XE_4DM",
+      "title": "AI Just Attacked Bitcoin",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "vdzxXEctjqA",
-      "title": "美股 美国家庭，抄底现金不多！标普下调NVDA信用评级！INTC、AVGO、AMZN！CTA更新！",
-      "published_at": "2026-12-23",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 6751,
-      "symbols": [
-        "INTC",
-        "NVDA",
-        "AVGO",
-        "AMZN",
-        "AMD"
-      ],
-      "operations": 2,
-      "admission": "research_feed",
-      "was_pending": true
+      "video_id": "EkLNw903TwY",
+      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "eFeRihJKhGk",
-      "title": "美股 芯片半导体再承压！出口管制法案全票通过！ASML、AMAT、LRCX、KLAC、TSM！",
-      "published_at": "2026-12-22",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 5934,
-      "symbols": [
-        "NVDA",
-        "AMAT",
-        "META",
-        "TSM"
-      ],
-      "operations": 0,
-      "admission": "research_feed",
-      "was_pending": true
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "WQCJfFODFVM",
-      "title": "美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！",
-      "published_at": "2026-12-19",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 7324,
-      "symbols": [
-        "TSLA",
-        "MU"
-      ],
-      "operations": 2,
-      "admission": "research_feed",
-      "was_pending": true
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "pM8YyE6xErg",
-      "title": "美股 最简单部分近尾声！MU财报大幅回吐！AVGO、MRVL、NVDA、AMD、AMZN、META、MSFT！",
-      "published_at": "2026-12-18",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 8234,
-      "symbols": [
-        "NVDA",
-        "MU",
-        "AVGO",
-        "AMZN",
-        "MRVL",
-        "MSFT",
-        "META",
-        "AMD",
-        "SPY",
-        "QQQ"
-      ],
-      "operations": 4,
-      "admission": "research_feed",
-      "was_pending": true
+      "video_id": "ohzq1yX__MY",
+      "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
     },
     {
       "author": "RhinoFinance / 视野环球财经",
@@ -250,6 +189,17 @@
       "title": "（会员第312期）板块重要前瞻26年11月28日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
       "content_quality": "Q4",
       "content_provider": "pickscribe.com",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "BpuKpyCk0Us",
+      "title": "How I'd Invest $10,000 Right Now",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
       "admission": "pending_content",
       "was_pending": true,
