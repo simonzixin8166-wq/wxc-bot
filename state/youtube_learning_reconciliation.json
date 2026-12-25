@@ -1,13 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T00:12:13.085167+00:00",
+  "generated_at": "2026-12-25T05:55:22.948845+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
   "seen": 270,
   "stages": {
     "formal_feed_text": 47,
     "historical_backlog": 58,
-    "metadata_only": 130,
-    "pending_unprobed": 1,
+    "metadata_only": 131,
     "provider_boilerplate": 33,
     "transcript_readable": 1
   },
@@ -26,10 +25,9 @@
       "historical_backlog": 9
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 67,
+      "metadata_only": 68,
       "formal_feed_text": 33,
-      "historical_backlog": 7,
-      "pending_unprobed": 1
+      "historical_backlog": 7
     },
     "unknown": {
       "metadata_only": 3,
@@ -55,8 +53,8 @@
   },
   "backlog_eta": {
     "content_work_budget_per_run": 6,
-    "pending_unprobed": 1,
-    "runs_to_probe_all_pending": 1,
+    "pending_unprobed": 0,
+    "runs_to_probe_all_pending": 0,
     "note": "free-first: bounded per-run budget, provider limits respected"
   },
   "guardrails": [
