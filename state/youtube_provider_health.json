@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T12:56:15+00:00",
+  "generated_at": "2026-12-26T18:52:28+00:00",
   "non_gating": true,
   "historical_diagnostic_only": true,
-  "probe_count": 29,
-  "available_count": 14,
-  "rule_candidate_capable_count": 13,
+  "probe_count": 30,
+  "available_count": 15,
+  "rule_candidate_capable_count": 14,
   "probes": [
     {
       "author": "Andrei Jikh",
@@ -200,6 +200,21 @@
       "timestamp_evidence": true,
       "rule_candidate_allowed": true,
       "chars": 6122,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "OyiGHowGOSI",
+      "title": "美股 MSFT中秋送大礼突破！META歇脚，TSM高看！QQQ、SOXX、SPY！",
+      "role": "rule_supply",
+      "status": "available",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3801",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "chars": 6312,
       "note": "Derived from the same historical acquisition pass; no second provider request."
     },
     {

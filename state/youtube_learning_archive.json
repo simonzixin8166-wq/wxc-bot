@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T12:56:15+00:00",
+  "generated_at": "2026-12-26T18:52:28+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -246,7 +246,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-26T12:56:15+00:00"
+      "last_probe_at": "2026-12-26T12:56:15+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_f21cfe3237c5fd7c",
@@ -691,6 +692,109 @@
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
       "last_probe_at": "2026-12-26T12:56:13+00:00"
+    },
+    {
+      "archive_id": "yt_hist_2fbc504d24f882b7",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "OyiGHowGOSI",
+      "title": "美股 MSFT中秋送大礼突破！META歇脚，TSM高看！QQQ、SOXX、SPY！",
+      "role": "rule_supply",
+      "url": "https://www.youtube.com/watch?v=OyiGHowGOSI",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3801",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 6312,
+      "text_hash": "52835cf7a5d8b99bb4de43f7807379f511e7a49b1309f1a570cdb8eff06b0e33",
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "excerpt": "",
+      "symbols": [
+        "NVDA",
+        "META",
+        "QQQ",
+        "SPY"
+      ],
+      "themes": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [
+        {
+          "symbol": "META",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": 690.0,
+          "evidence_sha256": "7fc4b8ddf4cbabe08c3abe13c096ebd8837a14a77bb00f772139c6fa9eaba167",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "MSFT",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": 690.0,
+          "evidence_sha256": "7fc4b8ddf4cbabe08c3abe13c096ebd8837a14a77bb00f772139c6fa9eaba167",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "TSM",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "5226e4ec949b8ed4d62f2933c49a78ac3d1acd74cd85117d529d08ef98ed057b",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "SPY",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "181b8b0dfeed54e30b3395b1407a345d167f635e55425844187db919f36f5977",
+          "evidence_chars": 160
+        }
+      ],
+      "checkable_claims": 4,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T18:52:28+00:00"
     },
     {
       "archive_id": "yt_hist_0893fff08937fd37",
@@ -1855,12 +1959,12 @@
     }
   ],
   "counts": {
-    "records": 29,
+    "records": 30,
     "backlog_candidates_included": 8,
     "backlog_batch_limit": 8,
-    "q1_q2_learning_eligible": 13,
+    "q1_q2_learning_eligible": 14,
     "q5_metadata_only": 15,
-    "rule_supply_records": 14,
+    "rule_supply_records": 15,
     "market_context_records": 15,
     "structured_operations": 1
   },

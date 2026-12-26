@@ -266658,9 +266658,68 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "3bdedec2fecda1054a3c",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 NVDA黄仁勋“喊单”奏效！AVGO有惊无险，PANW放缓代价！褐皮书：物价，消费，就业，增长！",
+      "url": "https://www.youtube.com/watch?v=RgGeU0w9GZo",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Reno现在是美东时间26年9月2号周三晚上的8点15分嗯今天的四大指数上涨罗素是在濒临破位前绝地反弹表现非常不错涨了1%标普的11个板块今天是9个上涨两个下跌没有延续昨天的普跌走势今天盘后博通的财报是波动很剧烈先是跌了6%然后又涨了2%那么现在又跌了1%稍后讲解一下博通的财报另外PMW昨天的财报今天给大家也过一下他现在的关键价格走势另外呢英伟达的黄仁勋呢今天是在G20的科技峰会上啊是大力的喊单AI的基础设施建设看来是非常奏效的股价也是硬生上涨咱们等会儿来看看这个问题还有一个话题呢是今天的这个美联储的八月的贺皮书啊其中咱们很久没有去跟这个贺皮书啊几个关键信息它和咱们之前所理解的市场呢正发生一些微妙的变化那么今天呢会从物价消费就业增长四个方面给大家做个总结好那么咱们还是首先看一下",
+      "content_chars": 6391,
+      "semantic_content_chars": 6391,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘"
+      ],
+      "symbols": [
+        "NVDA",
+        "AVGO",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA",
+            "AMD"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-26T18:52:56Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2516",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-26T12:56:37Z",
+  "updated_at": "2026-12-26T18:53:01Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",

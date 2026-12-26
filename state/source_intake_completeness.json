@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-26T18:03:24.383742+00:00",
+  "generated_at": "2026-12-26T18:53:02.162541+00:00",
   "complete": false,
   "coverage_complete": false,
   "semantic_learning_complete": false,
@@ -56,14 +56,14 @@
     "discovery_complete": true,
     "accounting_balanced": true,
     "seen": 270,
-    "feed_records": 89,
-    "historical_archive_records": 29,
-    "historical_semantic_learned": 13,
-    "pending": 113,
-    "historical_backlog": 60,
+    "feed_records": 90,
+    "historical_archive_records": 30,
+    "historical_semantic_learned": 14,
+    "pending": 112,
+    "historical_backlog": 59,
     "unaccounted": 0,
     "unaccounted_video_ids": [],
-    "unresolved_semantic": 173,
+    "unresolved_semantic": 171,
     "status": "ok"
   },
   "guardrails": [
