@@ -11,9 +11,9 @@ os.environ["GEMINI_API_KEY"] = "k"
 os.environ["GEMINI_CLAIMS_PAUSE"] = "0"
 # 2026-12-12: the A/B arm (examples=v2) passes these to the whole job, so the Tests step saw them and the
 # frozen-test-set case was refused. Tests start from production defaults and set them only where needed.
-for _k in ("GEMINI_CLAIMS_EXAMPLES", "GEMINI_CLAIMS_EXAMPLES_FILE", "GEMINI_CLAIMS_PRICE"):
-    os.environ.pop(_k, None)
-os.environ.pop("GEMINI_CLAIMS_PIN_MODEL", None)   # the workflow passes A/B inputs to the test step too (#140)
+# 2026-12-26: a list of names missed GEMINI_CLAIMS_RULES (run 51931695332), so clear the whole prefix.
+for _k in [k for k in os.environ if k.startswith("GEMINI_CLAIMS_") and k != "GEMINI_CLAIMS_PAUSE"]:
+    os.environ.pop(_k)
 import gemini_claims as gc  # noqa: E402
 
 gc.PAUSE = 0
