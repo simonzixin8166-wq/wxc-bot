@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T18:52:28+00:00",
+  "generated_at": "2026-12-26T23:40:44+00:00",
   "non_gating": true,
   "historical_diagnostic_only": true,
-  "probe_count": 30,
+  "probe_count": 31,
   "available_count": 15,
   "rule_candidate_capable_count": 14,
   "probes": [
@@ -295,6 +295,21 @@
     {
       "author": "unknown",
       "video_id": "JDZeHmH2GvE",
+      "title": "",
+      "role": "market_context",
+      "status": "metadata_only",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_allowed": false,
+      "chars": 0,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "unknown",
+      "video_id": "PdypXJ5gtKY",
       "title": "",
       "role": "market_context",
       "status": "metadata_only",

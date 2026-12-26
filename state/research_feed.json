@@ -266717,9 +266717,129 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "b5bebfb4102b272b2228",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "老李玩钱",
+      "published_at": "",
+      "title": "美股最重磅的一周：美联储会议及4大科技巨头财报提前展望，买入/加仓价格点位更新",
+      "url": "https://www.youtube.com/watch?v=Ue75SpWXfjo",
+      "excerpt": "大家好,我是老李本周咱们美股可谓是大势云集将会非常的劲爆非常的刺激四大科技巨头的财报叠加美联储的议席会议这其中微软跟Meta将会在本周三的盘后发布财报业绩然后另外两只科技巨头苹果跟亚马逊将会在本周四的盘后发布财报美联储为期两天的议席会议将会从明天开始然后在后天也就是本周三公布会议结果那么本期视频呢我会对这四大科技巨头的财报以及美联储的这次议席会议做一波前瞻和展望让大家做到心中有数但是咱们说正事之前依照国际惯例还是先来跟大家两账户今天半导体和存储又出现了回撤我账户里的英伟达跟AMD都下跌了不少账户今天整体下跌了1800多美金当前的账户总资产还勉强收在30万以上在上周五我加仓了五股甲骨文成交的价格是115块多少量加仓这个在我上周四的直播当中有具体说到加仓完之后我现在一共有55股的假股纹我对假股纹这只股票设定的目标仓",
+      "content_chars": 4195,
+      "semantic_content_chars": 2379,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 4,
+        "removed_units": 2,
+        "removed_ratio": 0.5,
+        "promotion_noise_detected": true
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律"
+      ],
+      "symbols": [
+        "NVDA",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA",
+            "AMD"
+          ],
+          "actions": [
+            "add"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-26T23:40:48Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3842",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "725ee77930686c97fe1e",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 NVDA、MRVL、INTU、CRWD、CRM财报波动！对冲基金上周大抛售！大逆转，Altman承认AI时间表看法错误！",
+      "url": "https://www.youtube.com/watch?v=Z9T89cdzuyo",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年8月24号周一晚上的8点25分今天的四大指数是道指赌涨 纳指领跌标普成分股今天多数走强有305只个股上涨 195只下跌11个板块今天有8个上涨 只有3个下跌但是费城半导体指数在英伟达财报前是罕见的集体走弱30只成分股是全均覆没一个涨的都没有这个就和标普大多数个股上涨的大背景形成了鲜明的对比看起来市场对于半导体现在也是有那么一点点信心不足当然原因很多一个是上个星期对冲基金是在更早一个星期之前不是一直在买吗然后上个星期其实出现了比较大的逆转因为今天我看到了报告等会儿给大家分析一下还有呢就是周末的时候 Sam Altman 是发表了一些对于AI时间表的一些比较悲观的言论咱们一会也来看一看哈好 另外今天的国债方面国债方面呢财政部长贝森特表示啊可能会动用接近1",
+      "content_chars": 7187,
+      "semantic_content_chars": 7187,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "MRVL",
+        "BE"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "trim",
+            "add",
+            "buy",
+            "sell"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-26T23:41:22Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2358",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-26T18:53:01Z",
+  "updated_at": "2026-12-26T23:41:36Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",

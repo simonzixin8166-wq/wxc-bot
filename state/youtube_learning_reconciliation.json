@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T18:53:02.504126+00:00",
+  "generated_at": "2026-12-26T23:41:37.372408+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
   "seen": 270,
   "stages": {
-    "formal_feed_text": 57,
-    "historical_backlog": 51,
-    "metadata_only": 120,
+    "formal_feed_text": 59,
+    "historical_backlog": 50,
+    "metadata_only": 119,
     "provider_boilerplate": 33,
     "transcript_readable": 9
   },
   "stages_sum_equals_seen": true,
   "learning_layers": {
-    "text_available": 66,
+    "text_available": 68,
     "semantically_understood": 43,
-    "falsifiable_claims_or_rule_capable": 22,
+    "falsifiable_claims_or_rule_capable": 24,
     "matured_outcomes": 0,
     "matured_outcomes_note": "no YouTube claim outcome tracker yet; never inferred"
   },
@@ -25,30 +25,30 @@
       "historical_backlog": 8
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 56,
-      "formal_feed_text": 43,
+      "metadata_only": 55,
+      "formal_feed_text": 44,
       "transcript_readable": 4,
       "historical_backlog": 5
     },
     "unknown": {
-      "metadata_only": 5,
-      "historical_backlog": 24
+      "metadata_only": 6,
+      "historical_backlog": 23
     },
     "老李玩钱": {
-      "metadata_only": 26,
-      "formal_feed_text": 14,
+      "metadata_only": 25,
+      "formal_feed_text": 15,
       "transcript_readable": 5,
       "historical_backlog": 14
     }
   },
   "inconsistencies": {
     "videos_in_multiple_state_files": {
-      "archive+backlog": 8,
+      "archive+backlog": 9,
       "archive+pending": 1
     }
   },
   "provider": {
-    "probes": 30,
+    "probes": 31,
     "available": 15,
     "rule_candidate_capable": 14
   },
