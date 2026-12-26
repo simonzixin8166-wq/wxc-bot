@@ -1,49 +1,15 @@
 {
- "generated_at": "2026-12-26T02:32:25+00:00",
+ "generated_at": "2026-12-26T18:03:38+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
   "gemini": 423,
-  "ce5": 17
+  "ce5": 7
  },
  "lookback_days": 21,
- "records_scanned": 440,
+ "records_scanned": 430,
  "records_excluded_by_flags": 3,
  "claims": [
-  {
-   "record_id": "cfd248aa08fe4badff3e",
-   "author": "bogbog",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/128747.html",
-   "published_at": "2026-12-05 07:00:00",
-   "first_seen": "2026-12-06T03:24:38Z",
-   "provenance": "near_publication_observed",
-   "symbol": "NVDA",
-   "stance": "bullish",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "3e7b1544473e2550c810a810d07b1b46393ba931f150bde4d590044e853e395d",
-   "extractor": "gemini-claims-0.2"
-  },
-  {
-   "record_id": "5405b53c83f149fdd44c",
-   "author": "bogbog",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/128752.html",
-   "published_at": "2026-12-05 07:24:00",
-   "first_seen": "2026-12-06T03:24:38Z",
-   "provenance": "near_publication_observed",
-   "symbol": "NVDA",
-   "stance": "buy",
-   "status": "conditional",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "89a0da0c3276929b80d7a5e63a8cf358815fa398f2514f93dbd66a9e8347248e",
-   "extractor": "gemini-claims-0.2"
-  },
   {
    "record_id": "75719130be8caa9d503a",
    "author": "bogbog",
@@ -1937,16 +1903,16 @@
    "source_kind": "forum",
    "url": "https://bbs.wenxuecity.com/cfzh/131304.html",
    "published_at": "2026-12-25 13:26:00",
-   "first_seen": "2026-12-26T02:32:10Z",
-   "provenance": "unprovable",
+   "first_seen": "2026-12-26T02:32:26Z",
+   "provenance": "near_publication_observed",
    "symbol": "SPY",
    "stance": "buy",
    "status": "executed",
-   "hp_gate": "first_person_executed_trade",
+   "hp_gate": "gemini_label",
    "instrument": "stock",
    "price": null,
-   "sentence_sha256": "71fbcb7884de3a3764858bfbf7f340c2c0780d4323d64c6d2fcf7ea91f6b5312",
-   "extractor": "ce-5-hp"
+   "sentence_sha256": "b3c430eda4f29ddd1eed39a4a65db6cc6426dfb5f4cb10b2d73d834d731e9e2c",
+   "extractor": "gemini-claims-0.2"
   }
  ],
  "claims_status": "experimental_unvalidated",
