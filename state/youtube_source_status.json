@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-25T23:57:55Z",
+  "generated_at": "2026-12-26T05:47:50Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -27,12 +27,11 @@
         "video_id": "Y03b4IQbPWs",
         "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
         "url": "https://www.youtube.com/watch?v=Y03b4IQbPWs",
-        "published_at": "2026-12-24",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -65,12 +64,11 @@
         "video_id": "Inn_HpBBvYU",
         "title": "3支老牌价值股！值得买入布局",
         "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "2026-12-22",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -103,12 +101,11 @@
         "video_id": "7-thgLAYWd0",
         "title": "This Is Financial Advice",
         "url": "https://www.youtube.com/watch?v=7-thgLAYWd0",
-        "published_at": "2026-12-23",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -127,16 +124,16 @@
   "pending_total": 116,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 1,
-  "nonforward_timestamp_unknown_admitted": 1,
-  "feed_records_added": 1,
+  "admitted_from_pending": 0,
+  "nonforward_timestamp_unknown_admitted": 0,
+  "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
+    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
   },
-  "historical_backlog_total": 63,
+  "historical_backlog_total": 61,
   "discovery_complete": true,
   "new_video_diagnostics": [
     {
@@ -184,9 +181,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "Andrei Jikh",
-      "video_id": "DFSWsJ_y1-M",
-      "title": "China Just Won The AI Race",
+      "author": "老李玩钱",
+      "video_id": "FK_7ldpLAjI",
+      "title": "$200,000本金美股账户2周年，表现如何？复盘总结，经验心得",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -195,25 +192,15 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "EB4-BTw4ETQ",
-      "title": "美股 NVDA、META不同意AI放缓！加息后，标普、利率走势！SPY、QQQ、SOXX、SMH较差的情况，跌至哪里？",
-      "published_at": "",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 5615,
-      "symbols": [
-        "NVDA",
-        "META",
-        "SPY",
-        "QQQ",
-        "SMH"
-      ],
-      "operations": 1,
-      "admission": "research_feed_nonforward_timestamp_unknown",
-      "was_pending": true
+      "author": "老李玩钱",
+      "video_id": "FqN2N9NJ00M",
+      "title": "美股：TSLA，GOOG！财报解读，操作建议",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
     }
   ],
   "intake_health": {

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T23:57:28+00:00",
+  "generated_at": "2026-12-26T05:47:17+00:00",
   "non_gating": true,
   "historical_diagnostic_only": true,
-  "probe_count": 23,
-  "available_count": 11,
-  "rule_candidate_capable_count": 10,
+  "probe_count": 27,
+  "available_count": 13,
+  "rule_candidate_capable_count": 12,
   "probes": [
     {
       "author": "Andrei Jikh",
@@ -233,6 +233,36 @@
       "note": "Derived from the same historical acquisition pass; no second provider request."
     },
     {
+      "author": "unknown",
+      "video_id": "Iv5V74WB6uo",
+      "title": "",
+      "role": "market_context",
+      "status": "metadata_only",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_allowed": false,
+      "chars": 0,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "unknown",
+      "video_id": "JDZeHmH2GvE",
+      "title": "",
+      "role": "market_context",
+      "status": "metadata_only",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_allowed": false,
+      "chars": 0,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
       "author": "老李玩钱",
       "video_id": "-Wz5ML0OMMk",
       "title": "2026存储和太空两大热门板块！如何布局，买入什么股票",
@@ -309,6 +339,21 @@
     },
     {
       "author": "老李玩钱",
+      "video_id": "F2QRfRammpI",
+      "title": "10月美股，回调即买入！我来告诉你为什么",
+      "role": "rule_supply",
+      "status": "available",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3949",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "chars": 2586,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "老李玩钱",
       "video_id": "FqN2N9NJ00M",
       "title": "美股：TSLA，GOOG！财报解读，操作建议",
       "role": "rule_supply",
@@ -320,6 +365,21 @@
       "timestamp_evidence": false,
       "rule_candidate_allowed": false,
       "chars": 0,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "老李玩钱",
+      "video_id": "JdXUvaBcY_E",
+      "title": "Anthropic本周即将上市！要不要参与？散户该如何参与",
+      "role": "rule_supply",
+      "status": "available",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/14312",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "chars": 2748,
       "note": "Derived from the same historical acquisition pass; no second provider request."
     },
     {

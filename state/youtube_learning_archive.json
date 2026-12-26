@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T23:57:28+00:00",
+  "generated_at": "2026-12-26T05:47:17+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -152,7 +152,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-25T23:57:23+00:00"
+      "last_probe_at": "2026-12-25T23:57:23+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_338824bdf8e5f04c",
@@ -667,7 +668,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-25T23:57:18+00:00"
+      "last_probe_at": "2026-12-25T23:57:18+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_3ae8021e19f6b076",
@@ -707,7 +709,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-25T23:57:21+00:00"
+      "last_probe_at": "2026-12-25T23:57:21+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_20dd2bb19c558537",
@@ -747,7 +750,88 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-25T23:57:28+00:00"
+      "last_probe_at": "2026-12-25T23:57:28+00:00",
+      "probe_skipped_backoff": true
+    },
+    {
+      "archive_id": "yt_hist_9f30c43af430fdc9",
+      "author": "unknown",
+      "video_id": "Iv5V74WB6uo",
+      "title": "",
+      "role": "market_context",
+      "url": "https://www.youtube.com/watch?v=Iv5V74WB6uo",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_capable_at_source": false,
+      "historical_learning_eligible": false,
+      "text_chars_seen": 0,
+      "text_hash": null,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 0,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "excerpt": "",
+      "symbols": [],
+      "themes": [],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [],
+      "checkable_claims": 0,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T05:47:15+00:00"
+    },
+    {
+      "archive_id": "yt_hist_ab2d6b0a61b3265d",
+      "author": "unknown",
+      "video_id": "JDZeHmH2GvE",
+      "title": "",
+      "role": "market_context",
+      "url": "https://www.youtube.com/watch?v=JDZeHmH2GvE",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_capable_at_source": false,
+      "historical_learning_eligible": false,
+      "text_chars_seen": 0,
+      "text_hash": null,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 0,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "excerpt": "",
+      "symbols": [],
+      "themes": [],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [],
+      "checkable_claims": 0,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T05:47:17+00:00"
     },
     {
       "archive_id": "yt_hist_1bb847d3923b3543",
@@ -1326,6 +1410,89 @@
       "last_probe_at": "2026-12-25T23:57:25+00:00"
     },
     {
+      "archive_id": "yt_hist_c00a0fa910ff5701",
+      "author": "老李玩钱",
+      "video_id": "F2QRfRammpI",
+      "title": "10月美股，回调即买入！我来告诉你为什么",
+      "role": "rule_supply",
+      "url": "https://www.youtube.com/watch?v=F2QRfRammpI",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/3949",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 2586,
+      "text_hash": "502bcf39867e43aba34ca6ac37dd49c04a23572040c134958acfcc99b96663a0",
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 3,
+        "removed_units": 1,
+        "removed_ratio": 0.3333333333333333,
+        "promotion_noise_detected": true
+      },
+      "excerpt": "",
+      "symbols": [],
+      "themes": [
+        "风险管理"
+      ],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [
+        {
+          "symbol": "VOO",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "236e22a21648db1f74ddc9f9d7caab177957f5d9f94d7e18c5b7acb1fb9859e9",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "ORCL",
+          "stance": "add",
+          "stance_cues": [
+            "add",
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "9169d6a5a9d7d92edab3013a5c97a2a681f352a8738863e46351a5f99faec640",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "ORCL",
+          "stance": "add",
+          "stance_cues": [
+            "add"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "d935326ccf81b9e763baf2a020e6aca7d71cacb66c5a81040a3abef03622ce60",
+          "evidence_chars": 160
+        }
+      ],
+      "checkable_claims": 3,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T05:47:13+00:00"
+    },
+    {
       "archive_id": "yt_hist_8eb11bcd35844155",
       "author": "老李玩钱",
       "video_id": "FqN2N9NJ00M",
@@ -1365,6 +1532,50 @@
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
       "last_probe_at": "2026-12-24T00:17:18+00:00",
       "probe_skipped_backoff": true
+    },
+    {
+      "archive_id": "yt_hist_bc23d4686950a750",
+      "author": "老李玩钱",
+      "video_id": "JdXUvaBcY_E",
+      "title": "Anthropic本周即将上市！要不要参与？散户该如何参与",
+      "role": "rule_supply",
+      "url": "https://www.youtube.com/watch?v=JdXUvaBcY_E",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/14312",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 2748,
+      "text_hash": "81c46ac2d649d65a6178f15b6c180a224502845e5ae20202b1e626373858a4b2",
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 4,
+        "removed_units": 1,
+        "removed_ratio": 0.25,
+        "promotion_noise_detected": true
+      },
+      "excerpt": "",
+      "symbols": [
+        "SOFI"
+      ],
+      "themes": [
+        "长期持有纪律"
+      ],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [],
+      "checkable_claims": 0,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T05:47:17+00:00"
     },
     {
       "archive_id": "yt_hist_3d3b40d0b65152ff",
@@ -1539,13 +1750,13 @@
     }
   ],
   "counts": {
-    "records": 23,
+    "records": 27,
     "backlog_candidates_included": 8,
     "backlog_batch_limit": 8,
-    "q1_q2_learning_eligible": 10,
-    "q5_metadata_only": 12,
-    "rule_supply_records": 11,
-    "market_context_records": 12,
+    "q1_q2_learning_eligible": 12,
+    "q5_metadata_only": 14,
+    "rule_supply_records": 13,
+    "market_context_records": 14,
     "structured_operations": 1
   },
   "guardrails": [
