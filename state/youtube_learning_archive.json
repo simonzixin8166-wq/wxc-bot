@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T05:47:17+00:00",
+  "generated_at": "2026-12-26T12:56:15+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -207,6 +207,46 @@
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
       "last_probe_at": "2026-12-11T18:06:04+00:00",
       "probe_skipped_backoff": true
+    },
+    {
+      "archive_id": "yt_hist_f30a1fa6d01f0494",
+      "author": "Andrei Jikh",
+      "video_id": "OiUiDCPDDoA",
+      "title": "The Global Energy Crisis Is About To Start",
+      "role": "market_context",
+      "url": "https://www.youtube.com/watch?v=OiUiDCPDDoA",
+      "quality": "Q5",
+      "provider": "pickscribe.com",
+      "provider_url": "https://pickscribe.com/v/OiUiDCPDDoA/",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": false,
+      "rule_candidate_capable_at_source": false,
+      "historical_learning_eligible": false,
+      "text_chars_seen": 338,
+      "text_hash": "22f7f45c1fb7518f3913082606193852799994c48f2968024071c8974ae3f044",
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 18,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "excerpt": "",
+      "symbols": [],
+      "themes": [],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [],
+      "checkable_claims": 0,
+      "provider_boilerplate": true,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T12:56:15+00:00"
     },
     {
       "archive_id": "yt_hist_f21cfe3237c5fd7c",
@@ -590,6 +630,69 @@
       "last_probe_at": "2026-12-25T23:57:25+00:00"
     },
     {
+      "archive_id": "yt_hist_80cf06b755dd8585",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "LWHKiYV-8pU",
+      "title": "美股 SMH突破，SOXX差一点！NKE财报灾难前瞻！Anthropic IPO可能强上，基本信息！",
+      "role": "rule_supply",
+      "url": "https://www.youtube.com/watch?v=LWHKiYV-8pU",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/4010",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 6122,
+      "text_hash": "fd1245562ff0c284779e125673484cdf62afd1b58133bd55756511280a4c6d84",
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "excerpt": "",
+      "symbols": [
+        "PYPL",
+        "NVDA",
+        "SMH",
+        "AMD"
+      ],
+      "themes": [
+        "风险管理",
+        "失败复盘",
+        "趋势确认"
+      ],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [
+        {
+          "symbol": "VOO",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "763f5dacabc8dc2f86d080a23b239ba8f0abc69d1260214778913b5dc8d961aa",
+          "evidence_chars": 160
+        }
+      ],
+      "checkable_claims": 1,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-26T12:56:13+00:00"
+    },
+    {
       "archive_id": "yt_hist_0893fff08937fd37",
       "author": "RhinoFinance / 视野环球财经",
       "video_id": "gm7968MOWmo",
@@ -791,7 +894,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-26T05:47:15+00:00"
+      "last_probe_at": "2026-12-26T05:47:15+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_ab2d6b0a61b3265d",
@@ -831,7 +935,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-26T05:47:17+00:00"
+      "last_probe_at": "2026-12-26T05:47:17+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_1bb847d3923b3543",
@@ -1750,13 +1855,13 @@
     }
   ],
   "counts": {
-    "records": 27,
+    "records": 29,
     "backlog_candidates_included": 8,
     "backlog_batch_limit": 8,
-    "q1_q2_learning_eligible": 12,
-    "q5_metadata_only": 14,
-    "rule_supply_records": 13,
-    "market_context_records": 14,
+    "q1_q2_learning_eligible": 13,
+    "q5_metadata_only": 15,
+    "rule_supply_records": 14,
+    "market_context_records": 15,
     "structured_operations": 1
   },
   "guardrails": [

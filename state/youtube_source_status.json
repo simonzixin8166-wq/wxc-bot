@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-26T05:47:50Z",
+  "generated_at": "2026-12-26T12:56:37Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -27,11 +27,12 @@
         "video_id": "Y03b4IQbPWs",
         "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
         "url": "https://www.youtube.com/watch?v=Y03b4IQbPWs",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-24",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -64,11 +65,12 @@
         "video_id": "Inn_HpBBvYU",
         "title": "3支老牌价值股！值得买入布局",
         "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-22",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -101,11 +103,12 @@
         "video_id": "7-thgLAYWd0",
         "title": "This Is Financial Advice",
         "url": "https://www.youtube.com/watch?v=7-thgLAYWd0",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-23",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -120,48 +123,68 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 116,
-  "pending_total": 116,
+  "content_backlog_after_run": 113,
+  "pending_total": 113,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 0,
-  "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 0,
+  "admitted_from_pending": 3,
+  "nonforward_timestamp_unknown_admitted": 3,
+  "feed_records_added": 3,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
+    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
-  "historical_backlog_total": 61,
+  "historical_backlog_total": 60,
   "discovery_complete": true,
   "new_video_diagnostics": [
     {
-      "author": "Andrei Jikh",
-      "video_id": "U1A_-l6WJU8",
-      "title": "Bitcoin Is Crashing, AI Threatens Encryption",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "X6C-2XE_4DM",
-      "title": "AI Just Attacked Bitcoin",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "Fu_h7lMTYU8",
+      "title": "美股 三个风险，现在如何？GOOG加速倒车！软件IGV，成分股跟踪！ORCL、PLTR、CRM、INTU、APP、ADBE！",
+      "published_at": "",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "rule_candidate_allowed": true,
+      "content_chars": 6981,
+      "symbols": [
+        "NVDA",
+        "GOOG",
+        "PLTR",
+        "ORCL",
+        "AMD"
+      ],
+      "operations": 1,
+      "admission": "research_feed_nonforward_timestamp_unknown",
+      "was_pending": true
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "EkLNw903TwY",
-      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
+      "video_id": "G_zzWcUSTfY",
+      "title": "美股 共识预期：半导体无路可退！QQQ、IWM、AMD、META！",
+      "published_at": "",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "rule_candidate_allowed": true,
+      "content_chars": 6554,
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "META",
+        "QQQ",
+        "AMD"
+      ],
+      "operations": 0,
+      "admission": "research_feed_nonforward_timestamp_unknown",
+      "was_pending": true
+    },
+    {
+      "author": "老李玩钱",
+      "video_id": "GsmAlvfOUFs",
+      "title": "6月必买3支股票",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -170,9 +193,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "ohzq1yX__MY",
-      "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
+      "author": "Andrei Jikh",
+      "video_id": "HIBozcOlQPY",
+      "title": "How I’m Preparing For The “Supercycle”",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -182,8 +205,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "FK_7ldpLAjI",
-      "title": "$200,000本金美股账户2周年，表现如何？复盘总结，经验心得",
+      "video_id": "MEQ814VtkrY",
+      "title": "战火打响美股竟安然无恙，什么情况？3月行情推演及展望",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -192,22 +215,32 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "老李玩钱",
-      "video_id": "FqN2N9NJ00M",
-      "title": "美股：TSLA，GOOG！财报解读，操作建议",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "MFB-Fp4F15A",
+      "title": "美股 罕见IGV压 SOXX一头！NFLX止跌雄起了吗？TSLA、WMT、SNDK！",
+      "published_at": "",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "rule_candidate_allowed": true,
+      "content_chars": 6209,
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "MU",
+        "NFLX",
+        "QQQ"
+      ],
+      "operations": 3,
+      "admission": "research_feed_nonforward_timestamp_unknown",
+      "was_pending": true
     }
   ],
   "intake_health": {
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 116,
+    "provider_waiting_pending": 113,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },

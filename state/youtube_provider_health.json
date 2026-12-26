@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T05:47:17+00:00",
+  "generated_at": "2026-12-26T12:56:15+00:00",
   "non_gating": true,
   "historical_diagnostic_only": true,
-  "probe_count": 27,
-  "available_count": 13,
-  "rule_candidate_capable_count": 12,
+  "probe_count": 29,
+  "available_count": 14,
+  "rule_candidate_capable_count": 13,
   "probes": [
     {
       "author": "Andrei Jikh",
@@ -65,6 +65,21 @@
       "timestamp_evidence": true,
       "rule_candidate_allowed": true,
       "chars": 11563,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "OiUiDCPDDoA",
+      "title": "The Global Energy Crisis Is About To Start",
+      "role": "market_context",
+      "status": "metadata_only",
+      "quality": "Q5",
+      "provider": "pickscribe.com",
+      "provider_url": "https://pickscribe.com/v/OiUiDCPDDoA/",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": false,
+      "rule_candidate_allowed": false,
+      "chars": 338,
       "note": "Derived from the same historical acquisition pass; no second provider request."
     },
     {
@@ -170,6 +185,21 @@
       "timestamp_evidence": true,
       "rule_candidate_allowed": true,
       "chars": 6579,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "LWHKiYV-8pU",
+      "title": "美股 SMH突破，SOXX差一点！NKE财报灾难前瞻！Anthropic IPO可能强上，基本信息！",
+      "role": "rule_supply",
+      "status": "available",
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/4010",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "chars": 6122,
       "note": "Derived from the same historical acquisition pass; no second provider request."
     },
     {

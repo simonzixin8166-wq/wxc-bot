@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T05:47:51.660620+00:00",
+  "generated_at": "2026-12-26T12:56:38.115858+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
   "seen": 270,
   "stages": {
-    "formal_feed_text": 53,
-    "historical_backlog": 54,
-    "metadata_only": 122,
+    "formal_feed_text": 56,
+    "historical_backlog": 52,
+    "metadata_only": 120,
     "pending_unprobed": 1,
     "provider_boilerplate": 33,
-    "transcript_readable": 7
+    "transcript_readable": 8
   },
   "stages_sum_equals_seen": true,
   "learning_layers": {
-    "text_available": 60,
-    "semantically_understood": 41,
-    "falsifiable_claims_or_rule_capable": 17,
+    "text_available": 64,
+    "semantically_understood": 42,
+    "falsifiable_claims_or_rule_capable": 20,
     "matured_outcomes": 0,
     "matured_outcomes_note": "no YouTube claim outcome tracker yet; never inferred"
   },
   "by_author": {
     "Andrei Jikh": {
       "provider_boilerplate": 33,
-      "metadata_only": 32,
-      "historical_backlog": 9
+      "metadata_only": 33,
+      "historical_backlog": 8
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 59,
-      "formal_feed_text": 39,
-      "transcript_readable": 2,
-      "historical_backlog": 7,
+      "metadata_only": 56,
+      "formal_feed_text": 42,
+      "transcript_readable": 3,
+      "historical_backlog": 6,
       "pending_unprobed": 1
     },
     "unknown": {
@@ -45,14 +45,14 @@
   },
   "inconsistencies": {
     "videos_in_multiple_state_files": {
-      "archive+backlog": 7,
+      "archive+backlog": 8,
       "archive+pending": 1
     }
   },
   "provider": {
-    "probes": 27,
-    "available": 13,
-    "rule_candidate_capable": 12
+    "probes": 29,
+    "available": 14,
+    "rule_candidate_capable": 13
   },
   "backlog_eta": {
     "content_work_budget_per_run": 6,

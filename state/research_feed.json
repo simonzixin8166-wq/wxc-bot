@@ -266459,9 +266459,208 @@
       "content_sha256": "b7a67a1f942858ee5adced026399b860074fa15503898630a0460ce5c0ab8b06",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "ce57c96421976c63aed5",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 三个风险，现在如何？GOOG加速倒车！软件IGV，成分股跟踪！ORCL、PLTR、CRM、INTU、APP、ADBE！",
+      "url": "https://www.youtube.com/watch?v=Fu_h7lMTYU8",
+      "excerpt": "大家好,欢迎回到视野环球财经,我是Raino现在是美东时间,26年8月11号周二晚上的8点05分今天的四大指数是继续缩量只有罗素是小幅上涨,市场是又混了一天板块方面,通讯板块受到谷歌下跌的拖累表现的比较差稍后会讲解一下谷歌的走势现在的市场正在等待着周三公布的美国的CPI的数据那么这个数据呢预计将对9月的美联储一些会议的预期产生比较关键的影响疲软的7月的非农报告啊其实已经是促使市场参与者下调了加息的预期那么昨天呢是在51左右啊今天进一步下滑到只有48%如果明天的CPI啊不是高的特别的离谱那么预计加息的预期会继续的下滑啊这个对于市场来讲是一个利好的支撑好那么今天的这个市场呢是比较的清淡啊那咱们呢今天也只能清淡着讲但是呢有一些重要的信息呢正好趁着这个清淡的行情给大家做一下补充先呢我会讲一点点的宏观然后呢会讲解个股包括",
+      "content_chars": 6981,
+      "semantic_content_chars": 6981,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "GOOG",
+        "PLTR",
+        "ORCL",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "PLTR"
+          ],
+          "actions": [
+            "trim"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [
+        "do_not_chase"
+      ],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-26T12:56:19Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/1970",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "affe3b8037fc218012a3",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 共识预期：半导体无路可退！QQQ、IWM、AMD、META！",
+      "url": "https://www.youtube.com/watch?v=G_zzWcUSTfY",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间2006年9月17号 周四晚上的8点25分先出个通知啊 因为明天呢 有些个人事情要处理啊不一定能够赶得上录节目所以如果明天啊 就是美东时间的晚上8点半还没有上传节目呢 大家就不要再等了啊那就咱们周一再见 免得耽误大家时间周末的会员节目更新呢 不受影响啊 是正常更新咱们开始说今天的行情今天四大指数全部上涨是纳指零涨另外今天标普的11个板块是9个上涨只有金融和通讯下跌今天的非诚半导体指数表现非常的不错有29只成分股上涨只有一只下跌那么今天整个的费半也是大涨超过了3%再加上今天整个的四大科技的表现也相当的不错稳健都涨了超过1%亚马逊的涨幅超过了2%今天这个形式看上去是一片大好不过还是要提醒一下啊最近的这个行情是相当的缺乏稳定性再加上明天呀是三污日啊所以呢从今天开",
+      "content_chars": 6554,
+      "semantic_content_chars": 6554,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "META",
+        "QQQ",
+        "AMD"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-26T12:56:21Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3697",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "bd814c8a8b9574e71136",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 罕见IGV压 SOXX一头！NFLX止跌雄起了吗？TSLA、WMT、SNDK！",
+      "url": "https://www.youtube.com/watch?v=MFB-Fp4F15A",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间2016年8月13号周四晚上的8点15分今天的四大指数是集体上涨 纳指零涨继续朝着新高进发 上方压力不大今天的标普成分股有319只上涨 183只下跌标普的11个板块今天是8涨3跌其中放量上涨的有三个板块一个是金融一个是消费非必需品还有一个是消费必需品这个消费必需品呢等会我会多带一句今天呢咱们的节目安排啊是比较的简单的啊是真的简单啊咱们呢以个股为主包括呢今天我们在标题上刚才写到的像特斯拉还有沃尔玛SNDK还有今天的IGV和SOXX这个翘翘板还是有的但是方向和昨天不一样是出现了IGV力压废半一头的情况咱们等会儿来跟踪一下他们的走势好在讲解个股之前呢咱们先过两个数据谢谢大家第一个数据是7月的PPI环比是持平低于预期的0.2%那么也是低于6月份的时候是下降了0.3",
+      "content_chars": 6209,
+      "semantic_content_chars": 6209,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "MU",
+        "NFLX",
+        "QQQ"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "MU"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-26T12:56:36Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2100",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-26T02:32:10Z",
+  "updated_at": "2026-12-26T12:56:37Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
