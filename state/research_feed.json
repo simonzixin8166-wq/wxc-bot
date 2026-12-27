@@ -268441,9 +268441,80 @@
       "content_sha256": "cf9019b1ed84fb05b63b9d4394fbcf0d0bafc3a3ff1f090e109c4401d2b8ead9",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "dba3221fd56a5fac44a0",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-10-09",
+      "title": "美股 科技股、半导体失血！消费股领涨，XLP重要位置！SMH、SOXX完成修复！SPY、QQQ、XLK长线点位更新！",
+      "url": "https://www.youtube.com/watch?v=-e3gyj_NP7c",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Rynau现在是美东时间26年10月8号 周四晚上的7点45分节目正式开始之前先说个通知啊因为明天美东时间的周五我个人有一些事情要处理正好和咱们的节目录制时间冲突了所以没有办法更新节目大家明天就不要等待了看完节目之后今天就可以提前的过周末那么公共视频节目下一次更新的时间是美东时间下个星期一的盘后感谢大家的理解那么这个星期的会员节目会正常更新大家不必着急由于明天不做节目呢今天啊我会把比较重要的一些半导体今天波动比较大的个股啊还有包括大盘的位置啊给大家跟踪一下免得呢明天有什么动静的大家心里边比较担心啊这个老是放不下觉得会不会什么盘面崩了呀怎么样怎么样的首先呢这个跟大家说一个大的一个结论啊其实盘面今天的走势其实没有什么太大的问题啊仍旧是和昨天的这个逻辑差不多不知道大家还记不记得咱们在",
+      "content_chars": 7356,
+      "semantic_content_chars": 7356,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律"
+      ],
+      "symbols": [
+        "NVDA",
+        "AMD",
+        "SPY",
+        "SMH",
+        "QQQ"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA",
+            "AMD"
+          ],
+          "actions": [
+            "sell"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "SPY",
+            "QQQ"
+          ],
+          "actions": [
+            "add"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T05:38:16Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/4112",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-27T01:48:04Z",
+  "updated_at": "2026-12-27T05:38:48Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
