@@ -268789,9 +268789,136 @@
       "content_sha256": "0313e6810665b16f130ddbe61f80333c8d4352c696b7207f7f1a02e12713a534",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forward_timely"
+    },
+    {
+      "id": "5eb51626cf557cf84516",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 对冲基金低仓位按兵不动！AMD很猛，SOXX临门！金融XLF、医疗XLV！ADBE财报押注！",
+      "url": "https://www.youtube.com/watch?v=fLp8kUbv_u8",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年9月8号 周二晚上的8点25分今天的四大指数收低 道指的跌幅最大沙特是证实能源设施受到了袭击胡塞武装声称对此负责所以今天整个的布伦特原油涨得非常的多已经跑到了95块钱指数是连续第二个交易日是一支独秀吸血了整个的大盘标普成分股有356只个股下跌只有146只上涨标普的11个板块呢今天有三个上涨八个下跌其中能源公共事业和房地产信托板块收高像什么医疗啊还有金融表现比较落后这两个板块呢等会我会给大家讲一下他们现在ETF的状况那么今天的这个节目呢安排的比较的零洒啊首先会给大家讲几个宏观数据包括像纽约联储的消费者的这个调查还有呢关于消费者的这个信贷状况啊咱们也关注一下目前消费者的这个荷包到底还股不股另外呢个股上会跟踪一下像MD包括非生半导体指数还有英伟达以及刚才说",
+      "content_chars": 6667,
+      "semantic_content_chars": 6667,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "AMD"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T18:51:20Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3592",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "b4762ecea54c5563c614",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 罕见吸血，半导体、软件齐飞！IGV暴涨突破剑指新高！PLTR、NOW、MSFT！CRWD、MRVL财报！",
+      "url": "https://www.youtube.com/watch?v=kXr89fM66C4",
+      "excerpt": "Thank you. Hello, welcome to the World War II. I'm Ryan Now. It's the May-Done, the 8th of June, the 8th of the 8th of the 25th. 今天的四大指数上行,纳指令涨, 伊韦达是大涨了8%,带领费城半导体指数25只成分股上涨。 另外,软件板块是在CRM和Crowstrike的带领下向上突破, 但是咱们反观整个市场,看上去指数今天涨了, 但是是被科技股严重的吸血, The current price is even worse. The current price is more than a computer. The current price is still in 3% and the ",
+      "content_chars": 8796,
+      "semantic_content_chars": 8811,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 22,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "Sell Put",
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律",
+        "INTC"
+      ],
+      "symbols": [
+        "NOW",
+        "NVDA",
+        "MRVL",
+        "MSFT",
+        "PLTR",
+        "AMD",
+        "BE"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA",
+            "PLTR",
+            "AMD"
+          ],
+          "actions": [
+            "buy",
+            "sell"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "PLTR"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T18:51:37Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2430",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-27T18:27:46Z",
+  "updated_at": "2026-12-27T18:51:45Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
