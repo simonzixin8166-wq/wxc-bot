@@ -26,3 +26,9 @@ hold) are left out until answered. Same guards. Production still reads v1 / no e
 
 Reading rules R6–R10 (Owner 2026-12-14) are a separate A/B arm: `GEMINI_CLAIMS_RULES=r10` (workflow input `rules`), dev
 sets only, off by default.
+
+`hard_cases_v4.jsonl` — 2026-12-27: v3 unchanged as its prefix, plus the W52 weekly audit (seed 202652; 1 hard case: a
+target the author calls a joke ('开玩笑') labelled bullish, R9; 15 verified examples). Left out: two items whose ticker
+comes only from a parent post not in the index (cannot verify) and two items the Owner is asked about (a two-sided
+price condition under R10; "he is 50% late than us" read as an earlier AVGO buy). Same guards (no frozen-test or
+forum-dev post, ids and labels only). Production still reads v1 / no examples.

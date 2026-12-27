@@ -312,6 +312,19 @@ assert [r["record_id"] for r in _new3 if r["audit_batch"] == "2026-W50"] == ["dc
 print(f"PASS hard-case set v3: +{sum(r['kind'] == 'hard_case' for r in _new3)} hard cases, "
       f"+{sum(r['kind'] == 'verified_example' for r in _new3)} verified examples (W50 R9, W51), one Owner re-ruling")
 
+# v4 (W52 weekly audit, seed 202652): v3 unchanged as its prefix, plus the W52 audited batch; same guards
+_HC4 = _HC.with_name("hard_cases_v4.jsonl")
+_v4_lines = [x for x in _HC4.read_text(encoding="utf-8").splitlines() if x.strip()]
+assert _v4_lines[:len(_v3_lines)] == _v3_lines, "v4 keeps v3 unchanged as its prefix"
+_new4 = [json.loads(x) for x in _v4_lines[len(_v3_lines):]]
+assert _new4 and all(set(r) == _allowed and r["set"] == "dev_hard_cases_v4" and r["audit_batch"] == "2026-W52" for r in _new4)
+assert not [r for r in _new4 if r["source_entry_key"] in _frozen | _dev], "frozen-test / dev posts never become examples"
+assert len({json.loads(x)["record_id"] for x in _v4_lines}) == len(_v4_lines)
+assert all(r["error_type"] and r["hint"] for r in _new4 if r["kind"] == "hard_case")
+assert all(r["gold_labels"] and r["gold_labels"][0] in r["model_labels"] for r in _new4 if r["kind"] == "verified_example")
+print(f"PASS hard-case set v4: +{sum(r['kind'] == 'hard_case' for r in _new4)} hard case, "
+      f"+{sum(r['kind'] == 'verified_example' for r in _new4)} verified examples (W52)")
+
 # December self-correction loop (Owner 2026-12-04): audited in-context examples, off by default
 import understanding_examples as ue  # noqa: E402
 _block, _meta = ue.build()
