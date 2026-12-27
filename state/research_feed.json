@@ -268916,9 +268916,56 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "92640b751d87cdbc0d4f",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-10-08",
+      "title": "美股 大盘伸个懒腰！ SPCX又又又发债！AAPL扩大智能家居版图！CAT怎么了？META正常回撤！",
+      "url": "https://www.youtube.com/watch?v=o3v28EEIdb4",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Rynau现在是美东时间26年11月7号 周三晚上的7点45分今天四大指数回撤 罗素的跌幅最大标普的成分股也是跌多涨少361只个股下跌 138只上涨今天的板块方面是比较的惨只有医疗保健一个上涨 10个板块下跌其中今天的工业板块跌幅非常的大跌了2.1%其中的工业龙头CAT的跌幅也是超过了5%成为了道指今天跌幅最大的股票发生了什么呢咱们稍后跟踪大家肯定想问一个问题这个市场的连续涨了几天然后有点疲惫今天这么一下跌呢是不是风险又来了这个答案呢首先至少截止到今天为止答案是否定的今天是除了罗素之外 三大指数是继续的缩量比昨天的成交量还要小那么通常这种缩量的小的下跌呢是不需要太在意的啊我个人遇到这种行情呢通常都是当没看见处理好那么今天咱们讲什么呢今天咱们首先看一下美联储会议基要和纽约联储的通",
+      "content_chars": 9704,
+      "semantic_content_chars": 9704,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "AAPL",
+        "SPCX",
+        "META",
+        "BE"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T23:49:39Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/4088",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-27T18:51:45Z",
+  "updated_at": "2026-12-27T23:50:11Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
