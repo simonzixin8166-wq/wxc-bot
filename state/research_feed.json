@@ -268512,9 +268512,249 @@
       "timestamp_evidence": true,
       "rule_candidate_allowed": true,
       "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "958d910b7da3f1120afd",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 OpenAI给半导体打鸡血！SOXX底部已成？ORCL、AMD、NVDA！TSLA遭行政狙击！",
+      "url": "https://www.youtube.com/watch?v=bdzWer7gNII",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年9月4号周五晚上的8点20分今天的四大指数是纳指读涨其中紫板块方面费城半导体表现非常的出色30只成分股是全部上涨 而且大涨的股票很多反观今天的标普成分股有324只下跌 178只上涨标普的11个板块有8个下跌今天这个市场啊大家是不是觉得似曾相识的吧又回到了之前费半吸血市场的行情那么这个到底是费半的一日游呢还是它的底部已成啊到底有没有持续性啊咱们后面来分析这个问题好在讲解这些之前呢咱们先来看一下今天的飞浓啊大家别着急等会我们把像费半呢还有甲骨一下周的财报波动包括AMD还有特斯拉都和大家跟一下嗯首先我们看一下今天的8月非农报告新增的旧月的非农的人数是16.2万个高于预期的5.6万还有之前修正的2.1万那么几乎这个值是预期的差不多是三倍比这个普遍预期是高出了",
+      "content_chars": 5548,
+      "semantic_content_chars": 5548,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "趋势确认",
+        "止损纪律",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "MU",
+        "ORCL",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T13:07:43Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2549",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "46d1552ca0d768a98763",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 WMT糟糕前瞻大跌还债！ISRG无风起浪！NOW、SPCX！美国债务累积95天走完200年！",
+      "url": "https://www.youtube.com/watch?v=cwQxqL-vC94",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年8月20号周四晚上的8点15分今天的四大指数是集体下跌道指在乌尔玛的糟糕财报拖了一下领跌标普成分股今天是有158只个股上涨有341只下跌今天的标普是一个板块也比较的惨只有两个上涨有9个下跌那么今天的这个行情正好是和昨天反过来标普评全指数回吐了昨天的所有涨幅两天是走了一个来回原地踏步另外今天的费城半导体指数没有延续昨天的下跌成了今天表现最好的子板块所以这个星期的行情其实走来走去大家可能感到略显有些无聊那么今天的经济数据咱们先看一下包括对于美债今天的反弹还有Beycenter的一些消息以及美国债务累积的情况另外会讲一下沃尔玛的财报还有今天SRG是直接下跌了五个点这里边到底有没有什么东西呢我们等会看一下好 咱们首先看一下今天的经济数据经济数据方面截止8月1",
+      "content_chars": 5856,
+      "semantic_content_chars": 5856,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NOW",
+        "SPCX"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NOW"
+          ],
+          "actions": [
+            "add"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T13:07:45Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2252",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "969c36f8d27d4f968bf8",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 ORCL缺乏惊喜，ADBE底气不足！SOXX遇阻、IGV破位！CTA触发标普承压，VIX苏醒！",
+      "url": "https://www.youtube.com/watch?v=dTQmi_hrOpU",
+      "excerpt": "大家好欢迎回到视野环球财经我是Reno现在是美东时间26年9月10号周四晚上的8点20分今天四大指数走低纳指和罗素领跌标普是跌破了7620点触发了CTA的第一道抛售防线盘中的时候曾经反弹到了7620附近不过很可惜是继续承压下跌另外今天还有一个比较可惜的是费城半导体指数是公亏一窥离门一脚被压了回来还有就是最近连续走弱的软件是破位了101啊等会儿呢大家会去聊一下那么今天标普的11个板块中只有消费品和通讯微涨有9个板块下跌VIX今天也是从沉睡中苏醒过来是一口气跑到了接近18的位置今天整个的盘面是之前强的不再强弱的继续弱最主要的原因是国际原油和国债收益率是双双飙升我们首先看一下国债收益率今天的国债收益率10年期是暴涨了2.48%一天就给干到了4.96%离这个5%的心理红线的只有一步之遥还有今天的30年期的国债收益率更离",
+      "content_chars": 7255,
+      "semantic_content_chars": 7255,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "趋势确认",
+        "止损纪律"
+      ],
+      "symbols": [
+        "NVDA",
+        "ORCL",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA",
+            "AMD"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T13:07:56Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3610",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "8469b08ea7ffc4334d6c",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 三家巨头呼吁AI发展放缓，半导体暴跌！利好！利空！何去何从？几个思考！",
+      "url": "https://www.youtube.com/watch?v=fLKcWY1h45w",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年9月14号周一晚上的8点15分今天四大指数收跌纳指跌幅最大啊周末呢是出了一件大事儿包括像open AI xai 还有Athorpec的这个CEO们呢是呼吁啊出于安全考虑应该放缓人工智能的开发步法今天的纳指是大幅低开费城半导体更惨是暴跌了5.86%三十支成分股全部阵亡最少的都跌了1%最多的跌了13%另一面是网络安全股票大幅上涨推动整个的软件板块放量上行这两块也是出现了一点的小压力啊是因为之前这个美国银行啊在巴克莱银行会议上警告说预计销售和交易收入将于去年同期基本持平另外今天还有其他的坏消息包括像什么国际原油尽管今天的原油价格是从高位回落但仍旧维持在100的上方还有就是10年期的国债收益率今天的盘中是触及到了5%最后的收盘收到了4.996还有呢就是货币市",
+      "content_chars": 6658,
+      "semantic_content_chars": 6659,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 7,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-27T13:08:04Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3644",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-27T05:38:48Z",
+  "updated_at": "2026-12-27T13:08:04Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
