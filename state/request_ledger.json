@@ -617,12 +617,16 @@
       }
     },
     "2026-12-28": {
-      "telegram:get_updates": {
-        "count": 313,
+      "myalphaview:server_action_status": {
+        "count": 16,
         "paid": false
       },
-      "myalphaview:server_action_status": {
-        "count": 8,
+      "telegram:get_updates": {
+        "count": 569,
+        "paid": false
+      },
+      "telegram:send_message": {
+        "count": 2,
         "paid": false
       }
     }
