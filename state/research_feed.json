@@ -270242,9 +270242,71 @@
       "content_sha256": "3024ac29d0a2bd664a60c055c2d4fa8f2e3a2c5d3c4c0d422e6aa837bdb19c11",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "b99165f1ad1a6e2077ec",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 NVDA完好、NOW突破！UNH、SHOP更新！前车之鉴，直到2028，数据中心绝不能大退潮！对比互联网泡沫、房地产浪潮！",
+      "url": "https://www.youtube.com/watch?v=vXlqWhsJzxI",
+      "excerpt": "大家好欢迎回到视野环球财经我是Ryno现在是美东世界2008月7号周五晚上的8点05分今天四大指数收高纳指领涨但是这个成交量是连续第三个交易日萎缩标普今天总体表现不错标普500成分股差不多有三分之二的个股上涨标普11个板块只有两个收跌9个上涨市场现在是再次回到了你不卖我不卖小碎步往上推的节奏那么飞农交易报告是市场走势的主要驱动因素出乎意料的疲软数据是促使市场参与者下调了对美联储加息的预期那么鸽派情绪的定价是支撑了像股票国债还有贵金属的价格同时打压了美元今天的节目因为市场是比较清淡的所以咱们趁这个时间多看几个数据包括了解一下这一次的数据中心人工智能浪潮对于GDP的影响它和2000年的电信热互联网泡沫以及2005年的房地产投资热相比有什么不同另外有什么风险另外咱们再看几只个股咱们今天的标题上写着像英伟达Servic",
+      "content_chars": 7263,
+      "semantic_content_chars": 7263,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律"
+      ],
+      "symbols": [
+        "NVDA",
+        "NOW",
+        "QQQ"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA",
+            "QQQ"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-28T06:17:18Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/1935",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-28T02:17:46Z",
+  "updated_at": "2026-12-28T06:17:37Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",

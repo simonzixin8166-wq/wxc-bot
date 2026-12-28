@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-27T23:50:12Z",
+  "generated_at": "2026-12-28T06:17:37Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -27,12 +27,11 @@
         "video_id": "Y03b4IQbPWs",
         "title": "美股 圣诞行情周期正式开启！CTA小突破助买！计划内加仓一只！",
         "url": "https://www.youtube.com/watch?v=Y03b4IQbPWs",
-        "published_at": "2026-12-24",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -65,12 +64,11 @@
         "video_id": "Inn_HpBBvYU",
         "title": "3支老牌价值股！值得买入布局",
         "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "2026-12-22",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -104,7 +102,7 @@
         "title": "My Thoughts on Ethereum",
         "url": "https://www.youtube.com/watch?v=L0WcPPKC3zk",
         "published_at": "",
-        "rss_status": "ok",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
           "duration"
@@ -122,18 +120,18 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 103,
-  "pending_total": 103,
+  "content_backlog_after_run": 102,
+  "pending_total": 102,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 1,
-  "nonforward_timestamp_unknown_admitted": 0,
+  "nonforward_timestamp_unknown_admitted": 1,
   "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
+    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
   },
   "historical_backlog_total": 59,
   "discovery_complete": true,
@@ -148,8 +146,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "mR1KTb9wBT0",
-      "title": "2支新股：SPCX, SKHY 能买入吗？NFLX财报暴雷，接下来我的计划和打算",
+      "video_id": "r-2GJq_zHgU",
+      "title": "美股高位！但这2支股票依然不高，可以买入",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -159,8 +157,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "nLskyS7Vvug",
-      "title": "华尔街大举买入和卖出的8支股票！是否要跟着买进或卖出？我的看法及操作建议",
+      "video_id": "tW8LXsiWlew",
+      "title": "个股点评，买入建议：TSLA，AAPL，BRK.B",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -170,29 +168,27 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "o3v28EEIdb4",
-      "title": "美股 大盘伸个懒腰！ SPCX又又又发债！AAPL扩大智能家居版图！CAT怎么了？META正常回撤！",
-      "published_at": "2026-10-08",
+      "video_id": "vXlqWhsJzxI",
+      "title": "美股 NVDA完好、NOW突破！UNH、SHOP更新！前车之鉴，直到2028，数据中心绝不能大退潮！对比互联网泡沫、房地产浪潮！",
+      "published_at": "",
       "transcript_status": "available",
       "content_quality": "Q2",
       "content_provider": "reducer.xgoose.org",
       "rule_candidate_allowed": true,
-      "content_chars": 9704,
+      "content_chars": 7263,
       "symbols": [
         "NVDA",
-        "AAPL",
-        "SPCX",
-        "META",
-        "BE"
+        "NOW",
+        "QQQ"
       ],
-      "operations": 0,
-      "admission": "research_feed",
+      "operations": 1,
+      "admission": "research_feed_nonforward_timestamp_unknown",
       "was_pending": true
     },
     {
-      "author": "老李玩钱",
-      "video_id": "p6FafiL08Oo",
-      "title": "个股点评及买入建议：AVGO, NVDA, GOOG, META, SOFI, MRVL",
+      "author": "Andrei Jikh",
+      "video_id": "w0a504L8fgs",
+      "title": "China & Japan Are Dumping US Bonds",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -201,11 +197,11 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "pkg7bdNOf88",
-      "title": "（会员第300期）板块重要前瞻26年8月29日更新，2026、2027主要13个行业版块，季度、年度EPS增速数据更新！哪些行业增速强劲？标普SPX、26、27前瞻交易范围，押注方向决定成败！",
-      "content_quality": "Q4",
-      "content_provider": "pickscribe.com",
+      "author": "老李玩钱",
+      "video_id": "xUrNp0Dy0ws",
+      "title": "3支牛股！回调即可买入",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
       "admission": "pending_content",
       "was_pending": true,
@@ -216,7 +212,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 103,
+    "provider_waiting_pending": 102,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
