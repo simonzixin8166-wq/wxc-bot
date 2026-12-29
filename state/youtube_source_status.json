@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-29T09:30:42Z",
+  "generated_at": "2026-12-29T17:57:32Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -148,19 +148,8 @@
     },
     {
       "author": "Andrei Jikh",
-      "video_id": "1lspa5l4kxs",
-      "title": "My Thoughts On Bitcoin",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "QpPf_hY_Bl8",
-      "title": "North Korea Suspected In Crypto Heist",
+      "video_id": "CRqhR0tQnKM",
+      "title": "Why Bitcoin Is Collapsing",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -170,8 +159,8 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "-C0B7AEwOcU",
-      "title": "（会员第308期）2026年10月26日-30日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "video_id": "_2bUPesoEWo",
+      "title": "（会员第310期）Anthropic （ANT） IPO，降估值后潜力大吗？基本面、估值、投资机会、风险！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -181,8 +170,8 @@
     },
     {
       "author": "Andrei Jikh",
-      "video_id": "6BlwD59AoLM",
-      "title": "Why The Stock Market Just Crashed",
+      "video_id": "BXzNwnVZJHs",
+      "title": "America Is Under Attack",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -192,8 +181,19 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "6b-ohR2Z9Z0",
-      "title": "（会员第309期）2026年11月2日-8日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "video_id": "DK_lw0iPBtc",
+      "title": "（会员第311期）2026年11月9日-20日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "U1A_-l6WJU8",
+      "title": "Bitcoin Is Crashing, AI Threatens Encryption",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
