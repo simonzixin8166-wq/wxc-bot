@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:20:34+00:00",
+ "generated_at": "2026-12-29T04:21:33+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 451,
-  "ce5": 9
+  "gemini": 449,
+  "ce5": 18
  },
  "lookback_days": 21,
- "records_scanned": 460,
- "records_excluded_by_flags": 3,
+ "records_scanned": 467,
+ "records_excluded_by_flags": 2,
  "claims": [
   {
    "record_id": "54e4938e662387b5b4c6",

@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-28T23:20:33+00:00",
- "records": 5771,
- "without_recorded_provenance": 1265,
+ "generated_at": "2026-12-29T04:21:33+00:00",
+ "records": 5784,
+ "without_recorded_provenance": 1268,
  "derived_for_unrecorded": {
-  "near_publication_observed": 355,
-  "backfill_proven": 881,
+  "near_publication_observed": 356,
+  "backfill_proven": 883,
   "delayed_capture": 29
  },
  "recorded_live_but_gap_over_72h": [],
  "video_transcripts": {
-  "excerpt_present": 68,
+  "excerpt_present": 71,
   "provider_navigation_page": 33
  },
  "video_transcript_status": {
-  "available": 101
+  "available": 104
  },
  "method": "first git appearance of the record id in state/research_feed.json vs published_at (timezone not recorded); unprovable is never guessed",
  "rows": [
@@ -63785,10 +63785,10 @@
    "author": "unclestocknotes (Substack)",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-28",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-28T23:20:34Z",
+   "first_git_commit": "834a0e95535e59bed81307da4764669abbd71b53",
+   "gap_hours": 23.3,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "4f2cb49af5458032fe3b",
@@ -63796,6 +63796,158 @@
    "author": "unclestocknotes (Substack)",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-28",
+   "first_git_seen": "2026-12-28T23:20:34Z",
+   "first_git_commit": "834a0e95535e59bed81307da4764669abbd71b53",
+   "gap_hours": 23.3,
+   "derived_provenance": "near_publication_observed"
+  },
+  {
+   "id": "f233ac781d96bf9a8aad",
+   "kind": "video",
+   "author": "RhinoFinance / 视野环球财经",
+   "recorded_provenance": null,
+   "published_at": "2026-12-28",
+   "first_git_seen": "2026-12-29T01:50:12Z",
+   "first_git_commit": "3d982da16492744ae606cf81934e337a1de73d07",
+   "gap_hours": 25.8,
+   "derived_provenance": "near_publication_observed",
+   "transcript_check": "excerpt_present",
+   "transcript_status": "available",
+   "content_quality": "Q2"
+  },
+  {
+   "id": "9110b40d4f0cf7eb356e",
+   "kind": "video",
+   "author": "RhinoFinance / 视野环球财经",
+   "recorded_provenance": null,
+   "published_at": "2026-10-13",
+   "first_git_seen": "2026-12-29T01:50:12Z",
+   "first_git_commit": "3d982da16492744ae606cf81934e337a1de73d07",
+   "gap_hours": 1849.8,
+   "derived_provenance": "backfill_proven",
+   "transcript_check": "excerpt_present",
+   "transcript_status": "available",
+   "content_quality": "Q2"
+  },
+  {
+   "id": "fc1b875f96301ad66e88",
+   "kind": "video",
+   "author": "RhinoFinance / 视野环球财经",
+   "recorded_provenance": null,
+   "published_at": "2026-10-15",
+   "first_git_seen": "2026-12-29T01:50:12Z",
+   "first_git_commit": "3d982da16492744ae606cf81934e337a1de73d07",
+   "gap_hours": 1801.8,
+   "derived_provenance": "backfill_proven",
+   "transcript_check": "excerpt_present",
+   "transcript_status": "available",
+   "content_quality": "Q2"
+  },
+  {
+   "id": "d0a1ec061b29179ed837",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-29",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "b16f86f51a7df2185d3b",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-27 19:53:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "ab06759a2fe90b6f15eb",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-27 19:34:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "4151261fb1f002e7a250",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 06:19:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "2859822cd7f15d45c95f",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 07:13:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "ac754fbd136b31561fb4",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 07:17:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "182df9f0ba40a6ee8722",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 08:19:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "61f4087f8c13267c3af2",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 12:08:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "4a91d4b1964c8995d607",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 13:03:00",
+   "first_git_seen": null,
+   "first_git_commit": null,
+   "gap_hours": null,
+   "derived_provenance": "unprovable"
+  },
+  {
+   "id": "816e8adb8fa32bb414e7",
+   "kind": "forum",
+   "author": "三心三意",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-28 10:36:00",
    "first_git_seen": null,
    "first_git_commit": null,
    "gap_hours": null,
