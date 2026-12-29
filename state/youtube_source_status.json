@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-29T17:57:32Z",
+  "generated_at": "2026-12-29T23:31:54Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -122,13 +122,13 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 100,
-  "pending_total": 100,
+  "content_backlog_after_run": 99,
+  "pending_total": 99,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 0,
+  "admitted_from_pending": 1,
   "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 0,
+  "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -142,14 +142,17 @@
       "author": "Andrei Jikh",
       "video_id": "L0WcPPKC3zk",
       "title": "My Thoughts on Ethereum",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
       "admission": "pending_content",
       "was_pending": true,
-      "pending_reason": "awaiting_publication_date"
+      "pending_reason": "missing_learning_text"
     },
     {
       "author": "Andrei Jikh",
-      "video_id": "CRqhR0tQnKM",
-      "title": "Why Bitcoin Is Collapsing",
+      "video_id": "X6C-2XE_4DM",
+      "title": "AI Just Attacked Bitcoin",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -159,19 +162,8 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "_2bUPesoEWo",
-      "title": "（会员第310期）Anthropic （ANT） IPO，降估值后潜力大吗？基本面、估值、投资机会、风险！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "BXzNwnVZJHs",
-      "title": "America Is Under Attack",
+      "video_id": "EkLNw903TwY",
+      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -181,8 +173,8 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "DK_lw0iPBtc",
-      "title": "（会员第311期）2026年11月9日-20日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "video_id": "ohzq1yX__MY",
+      "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -191,9 +183,29 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "Andrei Jikh",
-      "video_id": "U1A_-l6WJU8",
-      "title": "Bitcoin Is Crashing, AI Threatens Encryption",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "wxKcxcjSq5o",
+      "title": "美股 MRVL、AMD、ISRG、CEG！三季度财报看什么？10大公司EPS贡献超过490！",
+      "published_at": "2026-10-07",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "rule_candidate_allowed": true,
+      "content_chars": 5806,
+      "symbols": [
+        "NVDA",
+        "MU",
+        "MRVL",
+        "AMD"
+      ],
+      "operations": 1,
+      "admission": "research_feed",
+      "was_pending": true
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "-KAra9tD4RU",
+      "title": "（会员第297期）2026年8月03日-07日，重要公司Q2财报后2026、2027前瞻估值，强支撑点位！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -206,7 +218,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 100,
+    "provider_waiting_pending": 99,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },

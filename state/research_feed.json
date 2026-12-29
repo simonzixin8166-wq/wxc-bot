@@ -271170,9 +271170,65 @@
       "content_sha256": "719d3c591859393bcb2f882db6e8649ce9d618dea0292aa3c6e59e55dd7b7053",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forward_timely"
+    },
+    {
+      "id": "6e96e125a9e4c22702a2",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-10-07",
+      "title": "美股 MRVL、AMD、ISRG、CEG！三季度财报看什么？10大公司EPS贡献超过490！",
+      "url": "https://www.youtube.com/watch?v=wxKcxcjSq5o",
+      "excerpt": "大家好欢迎回到视野环球财经我是Ryno现在是美东时间26年10月6号周二晚上的7点55分今天呢四大指数除了罗素下跌之外三个上涨标普也是终于创下了收盘价的历史新高但是美中不足的是这个成交量今天是一个缩量开始萎缩另外纳指100是连续第三个交易日收盘价创下了历史新高今天的标普的成分股也是涨多跌少有339只个股上涨16020下跌今天的标普11个板块一个收跌有十个上涨那么其中比较亮眼的是这个公共事业啊今天这个公共事业呢是受益于今天有一只这个成分股CEG与谷歌达成电力交易的这个消息的刺激啊它这边的大涨呢也是整个推动了板块上涨了接近3%其中的公共事业不少的成分股也是跟随大涨之前咱们讲过一次XLU的做空就是当时做空的比较多有一些载空的条件那么看起来今天是一个比较类似的像载空一样的行情一个高开然后放量的一个大阳线几乎是没有任何的",
+      "content_chars": 5806,
+      "semantic_content_chars": 5806,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "失败复盘",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA",
+        "MU",
+        "MRVL",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "MU",
+            "AMD"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-29T23:31:49Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/4057",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-29T20:46:00Z",
+  "updated_at": "2026-12-29T23:31:53Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
