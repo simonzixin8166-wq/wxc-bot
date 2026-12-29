@@ -270382,9 +270382,199 @@
       "content_sha256": "94c40735dcbc5de628d509ea6cb49f80f07da72c8d06533c7dc9ce94a65c5795",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forward_timely"
+    },
+    {
+      "id": "f233ac781d96bf9a8aad",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-28",
+      "title": "美股 交投清淡，四个消息！（好好过节）",
+      "url": "https://www.youtube.com/watch?v=y17JvYmsAFk",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年12月28号周一晚上的6点20分大家圣诞节过得怎么样啊马上又是新年元旦年底的这个假期是一个接一个啊估计很多的朋友呢现在还在旅行的路上希望大家是继续的好好休息 好好享受假期因为这个市场呢确实是非常非常的清淡啊大多数人其实都已经休假了所以今天咱们的节目非常的简短啊只把周末的假期期间的一些重要的消息和大家汇总一下和大家呢也聊一聊这些消息哪些需要关注啊需要关注什么东西啊哪些需要忽略好咱们简要的概述一下今天的市场今天的四大指数是微跌 成交量是继续萎缩 这是典型的假日交易模式标普的价格今天仍旧维持在200日均的上方 这是好事情 至少没有说马上要跳水的意思这个加息是有几个消息和大家跟踪一下 估计大家还是想知道他们的影响第一个消息和半导体有关系班导体这边呢是美国总统",
+      "content_chars": 5239,
+      "semantic_content_chars": 5241,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 7,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "趋势确认"
+      ],
+      "symbols": [
+        "MU"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "MU"
+          ],
+          "actions": [
+            "buy",
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-29T01:49:30Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16256",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "9110b40d4f0cf7eb356e",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-10-13",
+      "title": "美股 对冲基金，抛售哪些？做多哪些？META、MSFT、XLI，存储重伤，竞争加剧！MU、SNDK位置！",
+      "url": "https://www.youtube.com/watch?v=cr3MV3KTHRE",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间2010月12号 周一晚上的8点55分不好意思 今天这个节目时间准备的比较晚啊所以今天更新的也晚了很多 大家抱歉啊好那么今天是哥伦布日啊债券市场修市股市不修那么四大指数呢今天是缩量啊道指赌涨纳指领跌今天表现比较差的是费城半导体指数啊非常的糟糕下跌的成分果28只上涨的只有2只整体的市场风格呢是延续了上个星期的那个状况啊所以标普成文股有321只上涨 只有179只下跌标普的11个板块里面也很明显的看到一共是有8个板块上涨只有三个下跌而且其中两个领跌的还是科技权重啊就是大的权重这种科技股比较多的这种成分指数呃其实呢市场在整个三季度财报开始之前啊咱们能够感受到还有比较明显的在调整跑偏已久的平衡性啊就是之前呢大家都觉得哎呀市场都是几个大指数在涨科技股在涨半导体在涨其他",
+      "content_chars": 7345,
+      "semantic_content_chars": 7345,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "MU",
+        "META",
+        "MSFT"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "MU"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-29T01:49:37Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/5100",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "fc1b875f96301ad66e88",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-10-15",
+      "title": "美股 短期洗牌，还是大跌开始？CRWV信贷引发AI交易混乱！ASML财报粗犷，叫好不叫座！",
+      "url": "https://www.youtube.com/watch?v=ttrjfdl-Ne4",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年10月14号周三晚上的7点25分今天四大指数是再次下跌罗素和纳指领地今天的下跌就不像是昨天那么的拖泥带水今天是开盘级巅峰还有就是AI相关的股票今天是全线下跌因为根据彭博的报道啊说这个Covid这边的债券收益率呢是突破了15%已经是达到了困境类似的水平那么这种收益率呢通常只在三个C级的垃圾债券或更差的债券中那么现代市场呢现在预测它五年内违约的概率是63%而它又是典型的新云数据中心代表这个就引发了人们对信用风险和AI相关融资可实际性的更广泛的担忧所以AI半导体相关的股票今天是全天遭到抛售费城盘导体是遭遇到了重挫 一口气跌了4%那么成分股有29只下跌 只有一只上涨而且今天咱们看到 像四大科技今天也没能幸免 也是跌了一个多点两个多点Meta是跌了三个点没有像",
+      "content_chars": 10732,
+      "semantic_content_chars": 10732,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 8,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律"
+      ],
+      "symbols": [
+        "NVDA",
+        "CRWV",
+        "QQQ",
+        "SPY",
+        "BE"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-29T01:49:39Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/5612",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-28T23:20:15Z",
+  "updated_at": "2026-12-29T01:50:11Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
