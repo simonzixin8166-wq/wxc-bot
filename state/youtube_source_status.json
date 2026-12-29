@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-29T01:50:12Z",
+  "generated_at": "2026-12-29T09:30:42Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -126,9 +126,9 @@
   "pending_total": 100,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 2,
+  "admitted_from_pending": 0,
   "nonforward_timestamp_unknown_admitted": 0,
-  "feed_records_added": 2,
+  "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -147,51 +147,20 @@
       "pending_reason": "awaiting_publication_date"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "cr3MV3KTHRE",
-      "title": "美股 对冲基金，抛售哪些？做多哪些？META、MSFT、XLI，存储重伤，竞争加剧！MU、SNDK位置！",
-      "published_at": "2026-10-13",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 7345,
-      "symbols": [
-        "TSLA",
-        "NVDA",
-        "MU",
-        "META",
-        "MSFT"
-      ],
-      "operations": 3,
-      "admission": "research_feed",
-      "was_pending": true
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "ttrjfdl-Ne4",
-      "title": "美股 短期洗牌，还是大跌开始？CRWV信贷引发AI交易混乱！ASML财报粗犷，叫好不叫座！",
-      "published_at": "2026-10-15",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 10732,
-      "symbols": [
-        "NVDA",
-        "CRWV",
-        "QQQ",
-        "SPY",
-        "BE"
-      ],
-      "operations": 1,
-      "admission": "research_feed",
-      "was_pending": true
+      "author": "Andrei Jikh",
+      "video_id": "1lspa5l4kxs",
+      "title": "My Thoughts On Bitcoin",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
     },
     {
       "author": "Andrei Jikh",
-      "video_id": "TNQ2PuDLiOg",
-      "title": "My Thoughts On XRP",
+      "video_id": "QpPf_hY_Bl8",
+      "title": "North Korea Suspected In Crypto Heist",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -201,8 +170,19 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "A4p5t_F4mQs",
-      "title": "（会员第306期）补充26年8月24-10月09，2026年10月12日-16日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "video_id": "-C0B7AEwOcU",
+      "title": "（会员第308期）2026年10月26日-30日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "6BlwD59AoLM",
+      "title": "Why The Stock Market Just Crashed",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -212,8 +192,8 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "e-_qeTZQnkU",
-      "title": "（会员第307期）2026年10月19日-25日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
+      "video_id": "6b-ohR2Z9Z0",
+      "title": "（会员第309期）2026年11月2日-8日，重要公司Q3财报后2026、2027前瞻估值，强支撑点位！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
