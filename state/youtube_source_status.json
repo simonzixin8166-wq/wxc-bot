@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-30T14:15:08Z",
+  "generated_at": "2026-12-30T20:46:47Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -101,7 +101,7 @@
       "discovery_complete": true,
       "latest": {
         "video_id": "u_3F2h9yNk4",
-        "title": "The Real Reason America Attacked Cuba",
+        "title": "Why America Just Attacked Cuba",
         "url": "https://www.youtube.com/watch?v=u_3F2h9yNk4",
         "published_at": "",
         "rss_status": "ok",
@@ -122,13 +122,13 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 98,
-  "pending_total": 98,
+  "content_backlog_after_run": 96,
+  "pending_total": 96,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 1,
-  "nonforward_timestamp_unknown_admitted": 1,
-  "feed_records_added": 1,
+  "admitted_from_pending": 2,
+  "nonforward_timestamp_unknown_admitted": 2,
+  "feed_records_added": 2,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -141,7 +141,7 @@
     {
       "author": "Andrei Jikh",
       "video_id": "u_3F2h9yNk4",
-      "title": "The Real Reason America Attacked Cuba",
+      "title": "Why America Just Attacked Cuba",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
@@ -159,19 +159,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "1QM5vfCkId0",
-      "title": "当前美股的泡沫到底有多大？NVDA财报解读及操作建议",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "Andrei Jikh",
-      "video_id": "1UIKZBGYMYI",
-      "title": "China Is Preparing For $38,000 Gold",
+      "video_id": "6_GvmiNgd4M",
+      "title": "美股7巨头，价格已到位！买入/加仓价格点位更新",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -181,25 +170,53 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "4M7w7DR865M",
-      "title": "美股 最差9月，CTA更新！JPM战术转向，减仓多头！对冲基金上周仓位！AMZN遭起诉掉块肉！",
+      "video_id": "71FEJcz9VCY",
+      "title": "美股 凯投宏观：AI泡沫潜在破灭，五个警告信号！8月财政报告恶化，利息飙升！SOXX跟踪！",
       "published_at": "",
       "transcript_status": "available",
       "content_quality": "Q2",
       "content_provider": "reducer.xgoose.org",
       "rule_candidate_allowed": true,
-      "content_chars": 6889,
+      "content_chars": 6545,
       "symbols": [
-        "AMZN"
+        "AMD"
       ],
-      "operations": 1,
+      "operations": 0,
       "admission": "research_feed_nonforward_timestamp_unknown",
       "was_pending": true
     },
     {
-      "author": "老李玩钱",
-      "video_id": "4n9bB7N96fY",
-      "title": "5月必买3支股票",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "7IraEqi0ZKs",
+      "title": "美股 机构二季度13 F，加减仓哪些！大空头Michael Burry最新操作，真的相当空！",
+      "published_at": "",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "rule_candidate_allowed": true,
+      "content_chars": 5915,
+      "symbols": [
+        "PYPL",
+        "INTC",
+        "TSLA",
+        "NVDA",
+        "MU",
+        "AVGO",
+        "NBIS",
+        "PLTR",
+        "AMZN",
+        "QQQ",
+        "SPY",
+        "SMH"
+      ],
+      "operations": 4,
+      "admission": "research_feed_nonforward_timestamp_unknown",
+      "was_pending": true
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "87NzxCEUQlw",
+      "title": "China Just Shut Down Gold Trading",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -212,7 +229,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 98,
+    "provider_waiting_pending": 96,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },

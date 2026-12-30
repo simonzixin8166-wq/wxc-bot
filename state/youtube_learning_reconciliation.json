@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T14:15:09.330681+00:00",
+  "generated_at": "2026-12-30T20:46:47.842255+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
   "seen": 274,
   "stages": {
-    "formal_feed_text": 75,
+    "formal_feed_text": 77,
     "historical_backlog": 50,
-    "metadata_only": 106,
+    "metadata_only": 104,
     "pending_unprobed": 1,
     "provider_boilerplate": 33,
     "transcript_readable": 9
   },
   "stages_sum_equals_seen": true,
   "learning_layers": {
-    "text_available": 84,
+    "text_available": 86,
     "semantically_understood": 43,
-    "falsifiable_claims_or_rule_capable": 38,
+    "falsifiable_claims_or_rule_capable": 39,
     "matured_outcomes": 0,
     "matured_outcomes_note": "no YouTube claim outcome tracker yet; never inferred"
   },
@@ -27,8 +27,8 @@
       "pending_unprobed": 1
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 41,
-      "formal_feed_text": 60,
+      "metadata_only": 39,
+      "formal_feed_text": 62,
       "transcript_readable": 4,
       "historical_backlog": 5
     },

@@ -271850,9 +271850,174 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "31fdedd6b5b169c3aac5",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 凯投宏观：AI泡沫潜在破灭，五个警告信号！8月财政报告恶化，利息飙升！SOXX跟踪！",
+      "url": "https://www.youtube.com/watch?v=71FEJcz9VCY",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年9月11号周五晚上的8点25分今天四大指数是反弹上行多数板块收高其中像什么通信科技非必需消费品板块是表现比较不错像什么公共事业医疗保健还有能源则是表现落后今天整个的市场是没有什么亮点咱们简单讲几个经济数据和宏观特别是今天看到凯头宏观的一份报告提到了大家比较关心的问题泡沫他们提出了5个警告信号认为呢AI泡沫即将破裂等会给大家展示一下啊供大家参考另外呢咱们等会还是再跟一下这个费城半导体指数SOXX啊因为它的位置呢现在又回到了关键水平好那么在讲解宏观之前呢咱们把这个8个这个8月份的这个核心CPI的数据给大家展示一下整个的8月的核心CPI是环比上涨了0.3%高于预期的0.2%同比涨幅是降到了2.4%与预期相符低于前值的2.5%总体的CPI是环比上涨了0.4%",
+      "content_chars": 6545,
+      "semantic_content_chars": 6545,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "AMD"
+      ],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-30T20:46:38Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/3621",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
+    },
+    {
+      "id": "94e931cb31436a74096e",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 机构二季度13 F，加减仓哪些！大空头Michael Burry最新操作，真的相当空！",
+      "url": "https://www.youtube.com/watch?v=7IraEqi0ZKs",
+      "excerpt": "大家好欢迎回到视野环球财经我是Ryno现在是美东时间26年8月14号周五晚上的7点50分今天的市场是真叫一个清淡啊标普的是差不多三个月来成交量最少的一天所以呢今天的航行方面咱们就没什么可更新的了啊主要是给大家在周末前呢看一看第一两个经济数据然后主要来观摩一下主要的机构在二季度的13F报告也就是他们加仓了哪些减仓了哪些哪些是最大的持仓还有呢就是大空投MacBoring最新的一些操作啊包括他的一些增减虽然他没有披露13F报告啊因为他之前把基金给关闭掉了但是他个人呢还在进行一些更新所以呢我们来看一看他的仓位是不是真的很空如果我们要先说一个评价就是确实是真空上阵啊好那咱们看一下今天的两个数据之后直接看仓位首先是美国的7月零售额环比下降了0.6%是大幅低于预期的增长0.1%剔除汽车销售之后销售额是下降了0.3%预期增长0",
+      "content_chars": 5915,
+      "semantic_content_chars": 5918,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 8,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律",
+        "INTC",
+        "TSLA"
+      ],
+      "symbols": [
+        "PYPL",
+        "INTC",
+        "TSLA",
+        "NVDA",
+        "MU",
+        "AVGO",
+        "NBIS",
+        "PLTR",
+        "AMZN",
+        "QQQ",
+        "SPY",
+        "SMH"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "clear",
+            "trim",
+            "add"
+          ],
+          "attribution": "third_party_example",
+          "attribution_confidence": "high"
+        },
+        {
+          "symbols": [
+            "INTC",
+            "NVDA",
+            "AVGO",
+            "PLTR",
+            "AMZN",
+            "SPY",
+            "SMH",
+            "MU"
+          ],
+          "actions": [
+            "clear",
+            "trim",
+            "add",
+            "hold"
+          ],
+          "attribution": "third_party_example",
+          "attribution_confidence": "high"
+        },
+        {
+          "symbols": [
+            "PYPL"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "third_party_example",
+          "attribution_confidence": "high"
+        },
+        {
+          "symbols": [
+            "TSLA",
+            "NVDA",
+            "MU",
+            "NBIS",
+            "PLTR",
+            "QQQ"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "third_party_example",
+          "attribution_confidence": "high"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-30T20:46:40Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2185",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-30T14:15:07Z",
+  "updated_at": "2026-12-30T20:46:46Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
