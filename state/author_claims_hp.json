@@ -1,49 +1,15 @@
 {
- "generated_at": "2026-12-30T02:56:07+00:00",
+ "generated_at": "2026-12-30T20:13:18+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 443,
-  "ce5": 16
+  "gemini": 434,
+  "ce5": 9
  },
  "lookback_days": 21,
- "records_scanned": 459,
+ "records_scanned": 443,
  "records_excluded_by_flags": 2,
  "claims": [
-  {
-   "record_id": "881b43666bca7e4f3533",
-   "author": "bogbog",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/129107.html",
-   "published_at": "2026-12-09 05:20:00",
-   "first_seen": "2026-12-10T04:06:57Z",
-   "provenance": "near_publication_observed",
-   "symbol": "GOOGL",
-   "stance": "add",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "0f30a42ddc3570d0f3a9defc6f8b1f6af4c49289fee7e4379442f63ecf3eee6d",
-   "extractor": "gemini-claims-0.2"
-  },
-  {
-   "record_id": "107e9a65fd5d0ff649d4",
-   "author": "bogbog",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/129157.html",
-   "published_at": "2026-12-09 08:46:00",
-   "first_seen": "2026-12-10T04:06:57Z",
-   "provenance": "near_publication_observed",
-   "symbol": "MSFT",
-   "stance": "add",
-   "status": "conditional",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "d4cdf22ae7e4bf6f8ddb26c92cb1573f5a561395bec0e2accd7a74bbb89beabb",
-   "extractor": "gemini-claims-0.2"
-  },
   {
    "record_id": "d63b4e44e64674ebec0a",
    "author": "bogbog",
