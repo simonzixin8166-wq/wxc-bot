@@ -271667,9 +271667,81 @@
       "content_sha256": "a24847dd0d04886beb6ed9c75bd0c946efce47abd5f1cb5c61c02d29dce63d64",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "0e9b11594f0830241854",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 机构弹药见底！下一步，暴风雨？平静？TSLA、IGV、AVGO！",
+      "url": "https://www.youtube.com/watch?v=0w77lIBdCn0",
+      "excerpt": "大家好欢迎回到视野环球财经我是Ryno现在是美东时间26年8月21号周五晚上的7点35分天天的市场谱长道指和罗素领长标普334只成分股上涨167只下跌今天的标普平权指数表现也是不错的上涨了0.63%今天的标普11个板块和昨天是正好反过来只有两个板块下跌昨天是只有两个上涨今天的市场普涨但是费成半导体又走了个反向成为了表现最差的子板块我不知道大家发现没有半导体它和软件本身的关联性已经不那么强反倒是半导体和非半导体外的整个的市场有那么点翘翘板的意思了好那么今天的消息方面是美国总统川普表示说未来90天美国将允许进口多至30万吨的牛肉另外在数据方面今天是制造业的采购经理人指出PMI意外下滑到了53.2低于预期的53.9服务业的PMI则是意外走高从54.6上升到了56.8那么同时呢综合的PMI也从54.5上升到了56今天的",
+      "content_chars": 5767,
+      "semantic_content_chars": 5767,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "AVGO"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "TSLA",
+            "NVDA"
+          ],
+          "actions": [
+            "add"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "TSLA",
+            "NVDA"
+          ],
+          "actions": [
+            "buy"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-30T06:13:08Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2284",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-30T02:55:49Z",
+  "updated_at": "2026-12-30T06:13:20Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",

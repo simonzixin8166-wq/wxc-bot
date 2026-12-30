@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-29T23:31:54Z",
+  "generated_at": "2026-12-30T06:13:21Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,20 +19,19 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "y17JvYmsAFk",
+      "previous_anchor_video_id": "vbAB1cZfufI",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "y17JvYmsAFk",
-        "title": "美股 交投清淡，四个消息！（好好过节）",
-        "url": "https://www.youtube.com/watch?v=y17JvYmsAFk",
-        "published_at": "2026-12-28",
-        "rss_status": "ok",
+        "video_id": "vbAB1cZfufI",
+        "title": "美股 散户2026投资行为统计！养老金再平衡余额大幅下降！",
+        "url": "https://www.youtube.com/watch?v=vbAB1cZfufI",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -65,12 +64,11 @@
         "video_id": "Inn_HpBBvYU",
         "title": "3支老牌价值股！值得买入布局",
         "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "2026-12-22",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -95,16 +93,16 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "L0WcPPKC3zk",
+      "previous_anchor_video_id": "u_3F2h9yNk4",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "L0WcPPKC3zk",
-        "title": "My Thoughts on Ethereum",
-        "url": "https://www.youtube.com/watch?v=L0WcPPKC3zk",
+        "video_id": "u_3F2h9yNk4",
+        "title": "Why America Just Attacked Cuba",
+        "url": "https://www.youtube.com/watch?v=u_3F2h9yNk4",
         "published_at": "",
-        "rss_status": "ok",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
           "duration"
@@ -122,22 +120,38 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 99,
-  "pending_total": 99,
+  "content_backlog_after_run": 100,
+  "pending_total": 100,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 1,
-  "nonforward_timestamp_unknown_admitted": 0,
+  "nonforward_timestamp_unknown_admitted": 1,
   "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
+    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
   },
   "historical_backlog_total": 59,
   "discovery_complete": true,
   "new_video_diagnostics": [
+    {
+      "author": "Andrei Jikh",
+      "video_id": "u_3F2h9yNk4",
+      "title": "Why America Just Attacked Cuba",
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "awaiting_publication_date"
+    },
+    {
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "vbAB1cZfufI",
+      "title": "美股 散户2026投资行为统计！养老金再平衡余额大幅下降！",
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "awaiting_publication_date"
+    },
     {
       "author": "Andrei Jikh",
       "video_id": "L0WcPPKC3zk",
@@ -150,9 +164,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "Andrei Jikh",
-      "video_id": "X6C-2XE_4DM",
-      "title": "AI Just Attacked Bitcoin",
+      "author": "老李玩钱",
+      "video_id": "0KgZcbhZoXk",
+      "title": "2支被忽略的科技巨头！分析与买入建议",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -162,50 +176,27 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "EkLNw903TwY",
-      "title": "（会员第313期）个股波动太大无法坚持？用股债60/40策略达成长期财务目标！标的选择、再平衡、新资金超调、执行纪律！",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "ohzq1yX__MY",
-      "title": "（会员第314期）指数定投、指数全仓、股债60/40，主观个股择时，四种投资方式优劣对比！不同投资者，哪种更适合？",
-      "content_quality": "Q5",
-      "content_provider": "metadata_only",
-      "rule_candidate_allowed": false,
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "missing_learning_text"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "wxKcxcjSq5o",
-      "title": "美股 MRVL、AMD、ISRG、CEG！三季度财报看什么？10大公司EPS贡献超过490！",
-      "published_at": "2026-10-07",
+      "video_id": "0w77lIBdCn0",
+      "title": "美股 机构弹药见底！下一步，暴风雨？平静？TSLA、IGV、AVGO！",
+      "published_at": "",
       "transcript_status": "available",
       "content_quality": "Q2",
       "content_provider": "reducer.xgoose.org",
       "rule_candidate_allowed": true,
-      "content_chars": 5806,
+      "content_chars": 5767,
       "symbols": [
+        "TSLA",
         "NVDA",
-        "MU",
-        "MRVL",
-        "AMD"
+        "AVGO"
       ],
-      "operations": 1,
-      "admission": "research_feed",
+      "operations": 2,
+      "admission": "research_feed_nonforward_timestamp_unknown",
       "was_pending": true
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "-KAra9tD4RU",
-      "title": "（会员第297期）2026年8月03日-07日，重要公司Q2财报后2026、2027前瞻估值，强支撑点位！",
+      "author": "Andrei Jikh",
+      "video_id": "16oTiM8o8ic",
+      "title": "My Alternative Investment Portfolio (Pokemon Edition)",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -218,7 +209,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 99,
+    "provider_waiting_pending": 100,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },
