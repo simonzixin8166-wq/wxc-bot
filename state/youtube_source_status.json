@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-30T06:13:21Z",
+  "generated_at": "2026-12-30T14:15:08Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -27,11 +27,12 @@
         "video_id": "vbAB1cZfufI",
         "title": "美股 散户2026投资行为统计！养老金再平衡余额大幅下降！",
         "url": "https://www.youtube.com/watch?v=vbAB1cZfufI",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-30",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -64,11 +65,12 @@
         "video_id": "Inn_HpBBvYU",
         "title": "3支老牌价值股！值得买入布局",
         "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "",
-        "rss_status": "error:HTTPError",
+        "published_at": "2026-12-22",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -99,10 +101,10 @@
       "discovery_complete": true,
       "latest": {
         "video_id": "u_3F2h9yNk4",
-        "title": "Why America Just Attacked Cuba",
+        "title": "The Real Reason America Attacked Cuba",
         "url": "https://www.youtube.com/watch?v=u_3F2h9yNk4",
         "published_at": "",
-        "rss_status": "error:HTTPError",
+        "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
           "duration"
@@ -120,8 +122,8 @@
   "pending_retried": 6,
   "content_attempted_this_run": 6,
   "content_work_budget": 6,
-  "content_backlog_after_run": 100,
-  "pending_total": 100,
+  "content_backlog_after_run": 98,
+  "pending_total": 98,
   "pending_retry_capped": 0,
   "historical_demoted_from_pending": 0,
   "admitted_from_pending": 1,
@@ -129,9 +131,9 @@
   "feed_records_added": 1,
   "publication_dates_resolved": 0,
   "rss_status": {
-    "UCFQsi7WaF5X41tcuOryDk8w": "error:HTTPError",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
+    "UCFQsi7WaF5X41tcuOryDk8w": "ok",
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
   },
   "historical_backlog_total": 59,
   "discovery_complete": true,
@@ -139,15 +141,7 @@
     {
       "author": "Andrei Jikh",
       "video_id": "u_3F2h9yNk4",
-      "title": "Why America Just Attacked Cuba",
-      "admission": "pending_content",
-      "was_pending": true,
-      "pending_reason": "awaiting_publication_date"
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "vbAB1cZfufI",
-      "title": "美股 散户2026投资行为统计！养老金再平衡余额大幅下降！",
+      "title": "The Real Reason America Attacked Cuba",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
@@ -165,8 +159,19 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "0KgZcbhZoXk",
-      "title": "2支被忽略的科技巨头！分析与买入建议",
+      "video_id": "1QM5vfCkId0",
+      "title": "当前美股的泡沫到底有多大？NVDA财报解读及操作建议",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "1UIKZBGYMYI",
+      "title": "China Is Preparing For $38,000 Gold",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -176,27 +181,25 @@
     },
     {
       "author": "RhinoFinance / 视野环球财经",
-      "video_id": "0w77lIBdCn0",
-      "title": "美股 机构弹药见底！下一步，暴风雨？平静？TSLA、IGV、AVGO！",
+      "video_id": "4M7w7DR865M",
+      "title": "美股 最差9月，CTA更新！JPM战术转向，减仓多头！对冲基金上周仓位！AMZN遭起诉掉块肉！",
       "published_at": "",
       "transcript_status": "available",
       "content_quality": "Q2",
       "content_provider": "reducer.xgoose.org",
       "rule_candidate_allowed": true,
-      "content_chars": 5767,
+      "content_chars": 6889,
       "symbols": [
-        "TSLA",
-        "NVDA",
-        "AVGO"
+        "AMZN"
       ],
-      "operations": 2,
+      "operations": 1,
       "admission": "research_feed_nonforward_timestamp_unknown",
       "was_pending": true
     },
     {
-      "author": "Andrei Jikh",
-      "video_id": "16oTiM8o8ic",
-      "title": "My Alternative Investment Portfolio (Pokemon Edition)",
+      "author": "老李玩钱",
+      "video_id": "4n9bB7N96fY",
+      "title": "5月必买3支股票",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -209,7 +212,7 @@
     "status": "ok",
     "channel_errors": 0,
     "stuck_high_quality_pending": 0,
-    "provider_waiting_pending": 100,
+    "provider_waiting_pending": 98,
     "stuck_video_ids": [],
     "meaning": "Q1/Q2 text must not remain stuck in pending; Q3-Q5 may legitimately wait for better learning text."
   },

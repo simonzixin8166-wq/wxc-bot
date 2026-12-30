@@ -271739,9 +271739,120 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "9c1c272ec9e5aa51c0cf",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-30",
+      "title": "美股 散户2026投资行为统计！养老金再平衡余额大幅下降！",
+      "url": "https://www.youtube.com/watch?v=vbAB1cZfufI",
+      "excerpt": "大家好,欢迎回到视野环球财经,我是Ryno现在是美东时间,26年12月29号,周二晚上的6点45分今天四大指数是再次下跌,成交量依旧萎缩标普仍旧是维持在200日均这个位置但是今天的半导体表现非常的疲软30只成分股,29只下跌不过总体市场的波动是比较小的这种没有成交量的情况无论涨跌咱们最好是当成一个横向发展一个横盘来看待也不用有其他太多的想法毕竟没有成交量随便推一推有人卖一卖它的价格就是这个样子好那么大家可能会问一个问题就是咱们之前在12月中旬的时候曾经讲过在年底的养老金当时是有600多亿的买盘怎么现在似乎看不到什么威力就是这个养老金再平衡他们买完了吗他们的威力怎么没有发挥出来呢那么这个答案是其中81%的资金已经耗尽咱们来看一下这张图表根据高盛衍生品部门的估计啊截止到今年12月31号还剩下两个交易日美国养老金可购",
+      "content_chars": 4887,
+      "semantic_content_chars": 4888,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 5,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "长期持有纪律",
+        "趋势确认"
+      ],
+      "symbols": [
+        "NVDA"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "NVDA"
+          ],
+          "actions": [
+            "buy",
+            "sell",
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-30T14:14:31Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16286",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "e001aa9c3f37c3a8872d",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "",
+      "title": "美股 最差9月，CTA更新！JPM战术转向，减仓多头！对冲基金上周仓位！AMZN遭起诉掉块肉！",
+      "url": "https://www.youtube.com/watch?v=4M7w7DR865M",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间2005年8月31号 周一晚上的7点55分这个周末美伊冲突升级 国际原油是大幅反弹那么通胀预期上行也是推升了十年期国债收益率突破了7月以来的高点创下了2025年1月以来的最高水平所以今天的四大指数也是承压在尾盘出现了小幅拉升勉强收涨整个是三个下跌而且标普500指数成分股今天的表现也非常的糟糕下跌的个股数量达到了361只只有137只上涨标普的11个板块只有科技和能源两个上涨有9个下跌那么市场马上就进入9月份今天是8月的最后一个月那么9月份是历史上回报率最差的一个月平均算下来等会给大家展示一下统计数据包括最新的CTA的系统抛售位置的上亿还有呢就是上个星期的对冲基金的高盛报告给大家看一下对冲基金的仓位变化另外还有一个对于市场定位是来自于摩根大通的他们专门为机构提",
+      "content_chars": 6889,
+      "semantic_content_chars": 6890,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 7,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "趋势确认"
+      ],
+      "symbols": [
+        "AMZN"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "AMZN"
+          ],
+          "actions": [
+            "trim"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-30T14:15:03Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/2472",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "YouTube正文可用于非Forward语义学习；可靠发布时间缺失，因此强制按backfill处理，禁止计入Forward Evidence或Promotion。",
+      "intake_class_hint": "backfill",
+      "capture_mode": "youtube_timestamp_unknown_learning",
+      "timestamp_confidence": "missing",
+      "forward_evidence_eligible": false
     }
   ],
-  "updated_at": "2026-12-30T06:13:20Z",
+  "updated_at": "2026-12-30T14:15:07Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
