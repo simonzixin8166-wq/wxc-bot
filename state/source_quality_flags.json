@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-29T20:46:16+00:00",
- "records": 5785,
+ "generated_at": "2026-12-30T02:56:07+00:00",
+ "records": 5794,
  "excluded": 33,
  "flag_counts": {
   "invalid_transcript": 33
  },
  "video": {
-  "records": 104,
+  "records": 105,
   "invalid_transcript": 33,
   "note": "video count follows the live feed (18 at the 10-11 inventory, 19 after a new video was captured 10-11 12:45Z)"
  },
  "provenance_counts": {
-  "near_publication_observed": 3609,
-  "backfill_proven": 1658,
+  "near_publication_observed": 3610,
+  "backfill_proven": 1659,
   "delayed_capture": 455,
-  "unprovable": 63
+  "unprovable": 70
  },
  "policy": "overlay only; feed/raw files unchanged; near_publication_observed ≠ real-time lock",
  "records_flags": {
@@ -40573,6 +40573,69 @@
    "published_at_timezone": "unknown"
   },
   "1b3894a2b42f63d50306": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "near_publication_observed",
+   "first_git_seen": "2026-12-29T20:46:16Z",
+   "published_at_timezone": "unknown"
+  },
+  "6e96e125a9e4c22702a2": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "backfill_proven",
+   "first_git_seen": "2026-12-29T23:31:55Z",
+   "published_at_timezone": "unknown"
+  },
+  "3edde3d65fc580f0180b": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "e784fc05b8a02395fd9f": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "d28a033f2442b837f700": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "2988d1e6151180288778": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "8f1fd1143a625c5117ce": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "b23d704ac512d430a945": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "5877bb4241954ae12574": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "69c99710fd5b76679665": {
    "flags": [],
    "exclude": false,
    "provenance": "unprovable",

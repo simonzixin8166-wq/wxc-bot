@@ -1,32 +1,15 @@
 {
- "generated_at": "2026-12-29T20:46:16+00:00",
+ "generated_at": "2026-12-30T02:56:07+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 446,
-  "ce5": 9
+  "gemini": 443,
+  "ce5": 16
  },
  "lookback_days": 21,
- "records_scanned": 455,
+ "records_scanned": 459,
  "records_excluded_by_flags": 2,
  "claims": [
-  {
-   "record_id": "349d1635cde3cae0e8f8",
-   "author": "unclestocknotes (Substack)",
-   "source_kind": "blog",
-   "url": "https://unclestocknotes.substack.com/p/nvda-10-q",
-   "published_at": "2026-12-09",
-   "first_seen": "2026-12-10T04:06:57Z",
-   "provenance": "near_publication_observed",
-   "symbol": "NVDA",
-   "stance": "avoid",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "410b690c9b72bcea306a381cf21c8a14913fe6781410669d1ee4d5efd1223084",
-   "extractor": "gemini-claims-0.2"
-  },
   {
    "record_id": "881b43666bca7e4f3533",
    "author": "bogbog",
