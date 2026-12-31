@@ -593,22 +593,22 @@
         "count": 30,
         "paid": false
       },
-      "telegram:send_message": {
-        "count": 7,
-        "paid": false
-      },
       "telegram:get_updates": {
         "count": 1068,
+        "paid": false
+      },
+      "telegram:send_message": {
+        "count": 7,
         "paid": false
       }
     },
     "2026-12-30": {
-      "telegram:get_updates": {
-        "count": 1186,
-        "paid": false
-      },
       "myalphaview:server_action_status": {
         "count": 34,
+        "paid": false
+      },
+      "telegram:get_updates": {
+        "count": 1186,
         "paid": false
       },
       "telegram:send_message": {
@@ -617,11 +617,15 @@
       }
     },
     "2026-12-31": {
-      "telegram:get_updates": {
-        "count": 101,
+      "myalphaview:server_action_status": {
+        "count": 5,
         "paid": false
       },
-      "myalphaview:server_action_status": {
+      "telegram:get_updates": {
+        "count": 174,
+        "paid": false
+      },
+      "telegram:send_message": {
         "count": 2,
         "paid": false
       }
