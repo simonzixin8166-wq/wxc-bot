@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T02:37:55+00:00",
+  "generated_at": "2026-12-31T12:15:49+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -209,6 +209,46 @@
       "probe_skipped_backoff": true
     },
     {
+      "archive_id": "yt_hist_64e79d4670f13c9e",
+      "author": "Andrei Jikh",
+      "video_id": "EqaWfAXhJDc",
+      "title": "The Real Reason America Attacked Cuba",
+      "role": "market_context",
+      "url": "https://www.youtube.com/watch?v=EqaWfAXhJDc",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_capable_at_source": false,
+      "historical_learning_eligible": false,
+      "text_chars_seen": 0,
+      "text_hash": null,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 0,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "excerpt": "",
+      "symbols": [],
+      "themes": [],
+      "macro_topics": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "representative_points": [],
+      "claims": [],
+      "checkable_claims": 0,
+      "provider_boilerplate": false,
+      "forward_evidence_eligible": false,
+      "promotion_eligible": false,
+      "event_score_eligible": false,
+      "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
+      "last_probe_at": "2026-12-31T12:15:49+00:00"
+    },
+    {
       "archive_id": "yt_hist_f30a1fa6d01f0494",
       "author": "Andrei Jikh",
       "video_id": "OiUiDCPDDoA",
@@ -340,7 +380,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:50+00:00"
+      "last_probe_at": "2026-12-31T02:37:50+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_df0026934f3eb818",
@@ -380,7 +421,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:45+00:00"
+      "last_probe_at": "2026-12-31T02:37:45+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_4512706b3e68eac2",
@@ -478,7 +520,8 @@
       "last_probe_at": "2026-12-31T02:37:47+00:00",
       "retained_prior_best_quality": true,
       "last_probe_quality": "Q5",
-      "last_probe_provider": "pickscribe.com"
+      "last_probe_provider": "pickscribe.com",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_2f4c135fe4af6ca5",
@@ -935,7 +978,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:22+00:00"
+      "last_probe_at": "2026-12-31T02:37:22+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_110d724bc56e9c1e",
@@ -1221,7 +1265,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:32+00:00"
+      "last_probe_at": "2026-12-31T02:37:32+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_29f76dccda3d444a",
@@ -1261,7 +1306,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:53+00:00"
+      "last_probe_at": "2026-12-31T02:37:53+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_e64bcf6eb5b506ed",
@@ -1429,7 +1475,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:55+00:00"
+      "last_probe_at": "2026-12-31T02:37:55+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_89a03e53025bb698",
@@ -1877,7 +1924,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:34+00:00"
+      "last_probe_at": "2026-12-31T02:37:34+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_bc23d4686950a750",
@@ -1961,7 +2009,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T02:37:24+00:00"
+      "last_probe_at": "2026-12-31T02:37:24+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_58b3ef66c6c5d7ab",
@@ -2095,13 +2144,13 @@
     }
   ],
   "counts": {
-    "records": 31,
+    "records": 32,
     "backlog_candidates_included": 8,
     "backlog_batch_limit": 8,
     "q1_q2_learning_eligible": 15,
-    "q5_metadata_only": 15,
+    "q5_metadata_only": 16,
     "rule_supply_records": 15,
-    "market_context_records": 16,
+    "market_context_records": 17,
     "structured_operations": 1
   },
   "guardrails": [

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T02:37:55+00:00",
+  "generated_at": "2026-12-31T12:15:49+00:00",
   "non_gating": true,
   "historical_diagnostic_only": true,
-  "probe_count": 31,
+  "probe_count": 32,
   "available_count": 16,
   "rule_candidate_capable_count": 15,
   "probes": [
@@ -65,6 +65,21 @@
       "timestamp_evidence": true,
       "rule_candidate_allowed": true,
       "chars": 11563,
+      "note": "Derived from the same historical acquisition pass; no second provider request."
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "EqaWfAXhJDc",
+      "title": "The Real Reason America Attacked Cuba",
+      "role": "market_context",
+      "status": "metadata_only",
+      "quality": "Q5",
+      "provider": "metadata_only",
+      "provider_url": "",
+      "content_origin": "metadata_only",
+      "timestamp_evidence": false,
+      "rule_candidate_allowed": false,
+      "chars": 0,
       "note": "Derived from the same historical acquisition pass; no second provider request."
     },
     {
