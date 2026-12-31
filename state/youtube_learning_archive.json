@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T12:15:49+00:00",
+  "generated_at": "2026-12-31T19:52:33+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -246,7 +246,8 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-31T12:15:49+00:00"
+      "last_probe_at": "2026-12-31T12:15:49+00:00",
+      "probe_skipped_backoff": true
     },
     {
       "archive_id": "yt_hist_f30a1fa6d01f0494",
