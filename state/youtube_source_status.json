@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-30T20:46:47Z",
+  "generated_at": "2026-12-31T02:38:27Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -19,14 +19,14 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "vbAB1cZfufI",
+      "previous_anchor_video_id": "z7orsFrm9yU",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "vbAB1cZfufI",
-        "title": "美股 散户2026投资行为统计！养老金再平衡余额大幅下降！",
-        "url": "https://www.youtube.com/watch?v=vbAB1cZfufI",
+        "video_id": "z7orsFrm9yU",
+        "title": "美股 网络安全，高不可攀！PANW、CRWD、FTNT！AVGO、 ORCL循环融资扩大！ANT、SPCX扯皮。会议纪要，没有鸽派！",
+        "url": "https://www.youtube.com/watch?v=z7orsFrm9yU",
         "published_at": "2026-12-30",
         "rss_status": "ok",
         "flat_metadata_keys": [
@@ -57,15 +57,15 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "Inn_HpBBvYU",
+      "previous_anchor_video_id": "w6ODPLaLDRA",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "Inn_HpBBvYU",
-        "title": "3支老牌价值股！值得买入布局",
-        "url": "https://www.youtube.com/watch?v=Inn_HpBBvYU",
-        "published_at": "2026-12-22",
+        "video_id": "w6ODPLaLDRA",
+        "title": "2027美股：第5年牛市 or 新一轮熊市开启",
+        "url": "https://www.youtube.com/watch?v=w6ODPLaLDRA",
+        "published_at": "2026-12-30",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
@@ -95,19 +95,20 @@
           "reached_end": false
         }
       ],
-      "previous_anchor_video_id": "u_3F2h9yNk4",
+      "previous_anchor_video_id": "EqaWfAXhJDc",
       "anchor_found": true,
       "reached_end": false,
       "discovery_complete": true,
       "latest": {
-        "video_id": "u_3F2h9yNk4",
-        "title": "Why America Just Attacked Cuba",
-        "url": "https://www.youtube.com/watch?v=u_3F2h9yNk4",
-        "published_at": "",
+        "video_id": "EqaWfAXhJDc",
+        "title": "The Real Reason America Attacked Cuba",
+        "url": "https://www.youtube.com/watch?v=EqaWfAXhJDc",
+        "published_at": "2026-12-30",
         "rss_status": "ok",
         "flat_metadata_keys": [
           "channel_id",
-          "duration"
+          "duration",
+          "rss_published_at"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -125,10 +126,10 @@
   "content_backlog_after_run": 96,
   "pending_total": 96,
   "pending_retry_capped": 0,
-  "historical_demoted_from_pending": 0,
-  "admitted_from_pending": 2,
-  "nonforward_timestamp_unknown_admitted": 2,
-  "feed_records_added": 2,
+  "historical_demoted_from_pending": 1,
+  "admitted_from_pending": 0,
+  "nonforward_timestamp_unknown_admitted": 0,
+  "feed_records_added": 0,
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
@@ -141,15 +142,15 @@
     {
       "author": "Andrei Jikh",
       "video_id": "u_3F2h9yNk4",
-      "title": "Why America Just Attacked Cuba",
+      "title": "The Real Reason America Attacked Cuba",
       "admission": "pending_content",
       "was_pending": true,
       "pending_reason": "awaiting_publication_date"
     },
     {
-      "author": "Andrei Jikh",
-      "video_id": "L0WcPPKC3zk",
-      "title": "My Thoughts on Ethereum",
+      "author": "老李玩钱",
+      "video_id": "8uy8c4S2BW4",
+      "title": "英伟达财报渡劫！依然长期看好",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -159,8 +160,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "6_GvmiNgd4M",
-      "title": "美股7巨头，价格已到位！买入/加仓价格点位更新",
+      "video_id": "9SBwuIy6KRs",
+      "title": "美股很高！但这3支股票还在地上趴着，可以买入",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -169,54 +170,31 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "71FEJcz9VCY",
-      "title": "美股 凯投宏观：AI泡沫潜在破灭，五个警告信号！8月财政报告恶化，利息飙升！SOXX跟踪！",
-      "published_at": "",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 6545,
-      "symbols": [
-        "AMD"
-      ],
-      "operations": 0,
-      "admission": "research_feed_nonforward_timestamp_unknown",
-      "was_pending": true
-    },
-    {
-      "author": "RhinoFinance / 视野环球财经",
-      "video_id": "7IraEqi0ZKs",
-      "title": "美股 机构二季度13 F，加减仓哪些！大空头Michael Burry最新操作，真的相当空！",
-      "published_at": "",
-      "transcript_status": "available",
-      "content_quality": "Q2",
-      "content_provider": "reducer.xgoose.org",
-      "rule_candidate_allowed": true,
-      "content_chars": 5915,
-      "symbols": [
-        "PYPL",
-        "INTC",
-        "TSLA",
-        "NVDA",
-        "MU",
-        "AVGO",
-        "NBIS",
-        "PLTR",
-        "AMZN",
-        "QQQ",
-        "SPY",
-        "SMH"
-      ],
-      "operations": 4,
-      "admission": "research_feed_nonforward_timestamp_unknown",
-      "was_pending": true
+      "author": "老李玩钱",
+      "video_id": "B9E1AdBLM24",
+      "title": "我对当前美股行情的一些思考！答疑：MU, INTC, SNDK, RKLB还能追吗",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
     },
     {
       "author": "Andrei Jikh",
-      "video_id": "87NzxCEUQlw",
-      "title": "China Just Shut Down Gold Trading",
+      "video_id": "BpuKpyCk0Us",
+      "title": "How I'd Invest $10,000 Right Now",
+      "content_quality": "Q5",
+      "content_provider": "metadata_only",
+      "rule_candidate_allowed": false,
+      "admission": "pending_content",
+      "was_pending": true,
+      "pending_reason": "missing_learning_text"
+    },
+    {
+      "author": "Andrei Jikh",
+      "video_id": "DFSWsJ_y1-M",
+      "title": "China Just Won The AI Race",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,

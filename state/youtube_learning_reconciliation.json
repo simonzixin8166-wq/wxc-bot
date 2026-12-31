@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T20:46:47.842255+00:00",
+  "generated_at": "2026-12-31T02:38:28.098638+00:00",
   "principle": "seen is discovery, not learning; each video is counted once in its highest stage",
-  "seen": 274,
+  "seen": 277,
   "stages": {
-    "formal_feed_text": 77,
-    "historical_backlog": 50,
-    "metadata_only": 104,
+    "formal_feed_text": 79,
+    "historical_backlog": 51,
+    "metadata_only": 103,
     "pending_unprobed": 1,
     "provider_boilerplate": 33,
-    "transcript_readable": 9
+    "transcript_readable": 10
   },
   "stages_sum_equals_seen": true,
   "learning_layers": {
-    "text_available": 86,
-    "semantically_understood": 43,
-    "falsifiable_claims_or_rule_capable": 39,
+    "text_available": 89,
+    "semantically_understood": 44,
+    "falsifiable_claims_or_rule_capable": 41,
     "matured_outcomes": 0,
     "matured_outcomes_note": "no YouTube claim outcome tracker yet; never inferred"
   },
@@ -23,13 +23,13 @@
     "Andrei Jikh": {
       "provider_boilerplate": 33,
       "metadata_only": 34,
-      "historical_backlog": 8,
+      "historical_backlog": 9,
       "pending_unprobed": 1
     },
     "RhinoFinance / 视野环球财经": {
-      "metadata_only": 39,
-      "formal_feed_text": 62,
-      "transcript_readable": 4,
+      "metadata_only": 38,
+      "formal_feed_text": 63,
+      "transcript_readable": 5,
       "historical_backlog": 5
     },
     "unknown": {
@@ -38,21 +38,21 @@
     },
     "老李玩钱": {
       "metadata_only": 25,
-      "formal_feed_text": 15,
+      "formal_feed_text": 16,
       "transcript_readable": 5,
       "historical_backlog": 14
     }
   },
   "inconsistencies": {
     "videos_in_multiple_state_files": {
-      "archive+backlog": 9,
+      "archive+backlog": 8,
       "archive+pending": 1
     }
   },
   "provider": {
     "probes": 31,
-    "available": 15,
-    "rule_candidate_capable": 14
+    "available": 16,
+    "rule_candidate_capable": 15
   },
   "backlog_eta": {
     "content_work_budget_per_run": 6,

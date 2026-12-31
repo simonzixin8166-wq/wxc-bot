@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T20:46:23+00:00",
+  "generated_at": "2026-12-31T02:37:55+00:00",
   "mode": "historical_observational_learning_only",
   "non_gating": true,
   "result_blind": true,
@@ -340,8 +340,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:50+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:50+00:00"
     },
     {
       "archive_id": "yt_hist_df0026934f3eb818",
@@ -381,8 +380,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:28+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:45+00:00"
     },
     {
       "archive_id": "yt_hist_4512706b3e68eac2",
@@ -457,7 +455,7 @@
       "text_hash": "22f7f45c1fb7518f3913082606193852799994c48f2968024071c8974ae3f044",
       "content_filtering": {
         "filter": "youtube_promotion_noise_v1",
-        "input_units": 0,
+        "input_units": 18,
         "removed_units": 0,
         "removed_ratio": 0.0,
         "promotion_noise_detected": false
@@ -472,16 +470,15 @@
       "representative_points": [],
       "claims": [],
       "checkable_claims": 0,
-      "provider_boilerplate": false,
+      "provider_boilerplate": true,
       "forward_evidence_eligible": false,
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; retained prior best-quality snapshot after a weaker provider probe. Never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:45+00:00",
+      "last_probe_at": "2026-12-31T02:37:47+00:00",
       "retained_prior_best_quality": true,
       "last_probe_quality": "Q5",
-      "last_probe_provider": "metadata_only",
-      "probe_skipped_backoff": true
+      "last_probe_provider": "pickscribe.com"
     },
     {
       "archive_id": "yt_hist_2f4c135fe4af6ca5",
@@ -803,39 +800,142 @@
       "title": "美股 QQQ收盘新高！AMZN出售芯片不过了？SOXX跟随SMH突破！TSLA交付超预期！APP下个避险位置！",
       "role": "rule_supply",
       "url": "https://www.youtube.com/watch?v=gm7968MOWmo",
-      "quality": "Q5",
-      "provider": "metadata_only",
-      "provider_url": "",
-      "content_origin": "metadata_only",
-      "timestamp_evidence": false,
-      "rule_candidate_capable_at_source": false,
-      "historical_learning_eligible": false,
-      "text_chars_seen": 0,
-      "text_hash": null,
+      "quality": "Q2",
+      "provider": "reducer.xgoose.org",
+      "provider_url": "https://reducer.xgoose.org/items/4021",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_capable_at_source": true,
+      "historical_learning_eligible": true,
+      "text_chars_seen": 6183,
+      "text_hash": "1f3bfa3a65187756d7c4fff5cde996c6a0c1e39208f04ee8c97174164687f33e",
       "content_filtering": {
         "filter": "youtube_promotion_noise_v1",
-        "input_units": 0,
+        "input_units": 5,
         "removed_units": 0,
         "removed_ratio": 0.0,
         "promotion_noise_detected": false
       },
       "excerpt": "",
-      "symbols": [],
-      "themes": [],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "SMH",
+        "QQQ"
+      ],
+      "themes": [
+        "风险管理",
+        "失败复盘",
+        "长期持有纪律",
+        "趋势确认",
+        "止损纪律",
+        "TSLA"
+      ],
       "macro_topics": [],
       "operations": [],
       "portfolio_rules": [],
       "lessons": [],
       "representative_points": [],
-      "claims": [],
-      "checkable_claims": 0,
+      "claims": [
+        {
+          "symbol": "TSLA",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": "long",
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "3bb512661c577f9ac8c0b8be5f3277265d96c6370c87d5eedeef1638ea56d713",
+          "evidence_chars": 141
+        },
+        {
+          "symbol": "NVDA",
+          "stance": "sell",
+          "stance_cues": [
+            "sell"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "264ff731231330a488314df232a34a1a1db0b87259658517ba86ac428a629a18",
+          "evidence_chars": 150
+        },
+        {
+          "symbol": "AMZN",
+          "stance": "sell",
+          "stance_cues": [
+            "sell"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "264ff731231330a488314df232a34a1a1db0b87259658517ba86ac428a629a18",
+          "evidence_chars": 150
+        },
+        {
+          "symbol": "AMZN",
+          "stance": "bearish",
+          "stance_cues": [
+            "bearish"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "2aaee6834a279e26dea7ef944558d0a4089cd857f9c1ded707b7fe1db3c04a5a",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "NVDA",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "1443c79867d20bb5664449b157e9450c0523a019e9e3c2df17fde679b43766c2",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "AMZN",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": true,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "1443c79867d20bb5664449b157e9450c0523a019e9e3c2df17fde679b43766c2",
+          "evidence_chars": 160
+        },
+        {
+          "symbol": "SMH",
+          "stance": "buy",
+          "stance_cues": [
+            "buy"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "4c2ec3d32007f680097decf28ae62ba001bd3eb875c6d4c0efc5ca330dd19716",
+          "evidence_chars": 160
+        }
+      ],
+      "checkable_claims": 7,
       "provider_boilerplate": false,
       "forward_evidence_eligible": false,
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:07+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:22+00:00"
     },
     {
       "archive_id": "yt_hist_110d724bc56e9c1e",
@@ -1121,8 +1221,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:10+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:32+00:00"
     },
     {
       "archive_id": "yt_hist_29f76dccda3d444a",
@@ -1162,8 +1261,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:51+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:53+00:00"
     },
     {
       "archive_id": "yt_hist_e64bcf6eb5b506ed",
@@ -1331,8 +1429,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:59+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:55+00:00"
     },
     {
       "archive_id": "yt_hist_89a03e53025bb698",
@@ -1780,8 +1877,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:18+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:34+00:00"
     },
     {
       "archive_id": "yt_hist_bc23d4686950a750",
@@ -1865,8 +1961,7 @@
       "promotion_eligible": false,
       "event_score_eligible": false,
       "note": "Historical observational learning only; never admitted to forward evidence or Promotion.",
-      "last_probe_at": "2026-12-24T00:17:08+00:00",
-      "probe_skipped_backoff": true
+      "last_probe_at": "2026-12-31T02:37:24+00:00"
     },
     {
       "archive_id": "yt_hist_58b3ef66c6c5d7ab",
@@ -2003,8 +2098,8 @@
     "records": 31,
     "backlog_candidates_included": 8,
     "backlog_batch_limit": 8,
-    "q1_q2_learning_eligible": 14,
-    "q5_metadata_only": 16,
+    "q1_q2_learning_eligible": 15,
+    "q5_metadata_only": 15,
     "rule_supply_records": 15,
     "market_context_records": 16,
     "structured_operations": 1

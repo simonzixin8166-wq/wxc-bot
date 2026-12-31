@@ -272015,9 +272015,106 @@
       "capture_mode": "youtube_timestamp_unknown_learning",
       "timestamp_confidence": "missing",
       "forward_evidence_eligible": false
+    },
+    {
+      "id": "8cf038f84a5b9e471185",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "老李玩钱",
+      "published_at": "2026-12-30",
+      "title": "2027美股：第5年牛市 or 新一轮熊市开启",
+      "url": "https://www.youtube.com/watch?v=w6ODPLaLDRA",
+      "excerpt": "大家好我是老李咱们这2026年眼看就要过去了那么步入2027年美股会走出第5年的牛市还是说会牛转熊开启新一轮的熊市今天咱们就从不同的角度来对2027年美股走势做一波全面的分析和展望但是咱们说正事之前依照国际惯例还是先来跟大家亮账户今年美股三大指数又全部收红我的账户整体下跌了1200多美金当前的账户总资产还是守在31万以上这几天美股连续阴跌今年这个节日行情应该是泡汤了明天12月31号是本年度的最后一个交易日咱们这2026年基本上也就这样了在去年年底也就是2025年年底的时候我也出过一期视频对今年这个美股走势呢提前做一波预测跟展望那么在那期视频里我当时就说说咱今年也就是2026年的美股啊大概率还会走出一个小牛市但是你说他能有多牛,这个涨幅当时我就说过啊肯定是不会比前几年就2023 24 25年那么涨幅那么的大我当然",
+      "content_chars": 3609,
+      "semantic_content_chars": 2451,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 3,
+        "removed_units": 1,
+        "removed_ratio": 0.3333333333333333,
+        "promotion_noise_detected": true
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "其他研究"
+      ],
+      "symbols": [],
+      "operations": [],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-31T02:37:17Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16376",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
+    },
+    {
+      "id": "d5b05c441d71f582ad2c",
+      "source": "youtube",
+      "source_kind": "video",
+      "author": "RhinoFinance / 视野环球财经",
+      "published_at": "2026-12-30",
+      "title": "美股 网络安全，高不可攀！PANW、CRWD、FTNT！AVGO、 ORCL循环融资扩大！ANT、SPCX扯皮。会议纪要，没有鸽派！",
+      "url": "https://www.youtube.com/watch?v=z7orsFrm9yU",
+      "excerpt": "大家好 欢迎回到视野环球财经 我是Ryno现在是美东时间26年12月30号 周三下午的5点55分咱们首先说个通知啊今天是咱们2026年的最后一期节目明天呢 美股26年最后一个交易日的盘后啊咱们就不更新了希望大家都好好的跨年过节我呢也是好好的修整一下也这个好好的去庆祝一下元旦祝大家新年快乐新年身体健康心想事成账户稳健成长好那咱们来说一下行情今天市场依旧是成交量比较的低迷不过呢这个四大指数的跌幅开始扩大标普也已经回落到了200日移动平均线的下方特别是标普的成分股啊今天表现真的是不好500只成分股上涨的只有68只下跌的高达435只一片红啊这个颜色倒是挺喜庆的啊好咱们今天的节目呢跟大家聊个什么呢聊一聊关于之前提到过的美联储的会议纪要看看有没有什么新的亮点然后呢说一说甲骨文找博通借款的事啊为什么这么做另外呢还有关于这个安",
+      "content_chars": 7572,
+      "semantic_content_chars": 7572,
+      "content_filtering": {
+        "filter": "youtube_promotion_noise_v1",
+        "input_units": 6,
+        "removed_units": 0,
+        "removed_ratio": 0.0,
+        "promotion_noise_detected": false
+      },
+      "images_count": 0,
+      "themes_hint": [
+        "风险管理",
+        "失败复盘",
+        "趋势确认",
+        "TSLA"
+      ],
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "ORCL",
+        "SPCX",
+        "AVGO",
+        "AMD"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "TSLA"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "captured_at": "2026-12-31T02:37:19Z",
+      "source_role": "rule_supply",
+      "transcript_status": "available",
+      "content_quality": "Q2",
+      "content_provider": "reducer.xgoose.org",
+      "content_provider_url": "https://reducer.xgoose.org/items/16373",
+      "content_origin": "third_party_transcript",
+      "timestamp_evidence": true,
+      "rule_candidate_allowed": true,
+      "source_notice": "公开视频研究来源；仅保存短摘录与原视频链接。作者观点属于未验证假设，MyAlpha需独立验证后才可进入正式证据。"
     }
   ],
-  "updated_at": "2026-12-30T20:46:46Z",
+  "updated_at": "2026-12-31T02:37:20Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
