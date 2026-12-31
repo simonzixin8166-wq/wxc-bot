@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T02:57:42+00:00",
- "records": 5827,
+ "generated_at": "2026-12-31T20:30:55+00:00",
+ "records": 5828,
  "without_recorded_provenance": 1272,
  "derived_for_unrecorded": {
   "near_publication_observed": 359,
@@ -64170,10 +64170,10 @@
    "author": "BrightLine",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-29",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 51.0,
+   "derived_provenance": "delayed_capture"
   },
   {
    "id": "f313f981e095338a1fb6",
@@ -64181,10 +64181,10 @@
    "author": "unclestocknotes (Substack)",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-31",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 3.0,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "d288f5ed2ee810ddd211",
@@ -64192,10 +64192,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-29 21:00:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 30.0,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "82b2a8bd7f71b4f2b6dd",
@@ -64203,10 +64203,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-29 21:02:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 29.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "981da3c177d61ceba40e",
@@ -64214,10 +64214,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-29 21:04:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 29.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "946e7ade6bc024cb3288",
@@ -64225,10 +64225,10 @@
    "author": "ybdddnlyglny",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 08:43:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 18.2,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "96fc513a498b088c349c",
@@ -64236,10 +64236,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 09:12:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 17.8,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "fdf070cbc2e575313a09",
@@ -64247,10 +64247,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 09:16:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 17.7,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "2a960d334fe0aca1a73c",
@@ -64258,10 +64258,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 12:50:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 14.1,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "a56ec3d6bfa0d1653d87",
@@ -64269,10 +64269,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 13:05:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 13.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "9dce23756af13e1989ab",
@@ -64280,10 +64280,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 13:06:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 13.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "1df774f200c9acf02a1c",
@@ -64291,10 +64291,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 13:20:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 13.6,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "65733018485e919ed1c1",
@@ -64302,10 +64302,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 14:29:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 12.5,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "f5e3f0b693332923cb8d",
@@ -64313,10 +64313,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 14:35:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 12.4,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "8aac360af2dcf28677b3",
@@ -64324,10 +64324,10 @@
    "author": "ybdddnlyglny",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 09:12:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 17.8,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "188519a5e3a63dbabbdd",
@@ -64335,10 +64335,10 @@
    "author": "ybdddnlyglny",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 10:04:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 16.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "b188d829b9cae6be4758",
@@ -64346,10 +64346,10 @@
    "author": "ybdddnlyglny",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 10:31:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 16.4,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "a23a4042f79e3eeae567",
@@ -64357,10 +64357,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 14:34:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 12.4,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "9af03e9cb5b37cf51e8f",
@@ -64368,10 +64368,10 @@
    "author": "ybdddnlyglny",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 11:12:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 15.8,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "b4848462e824e8af3b98",
@@ -64379,10 +64379,10 @@
    "author": "ybdddnlyglny",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 11:19:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 15.6,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "e967566bb4fa4559da58",
@@ -64390,10 +64390,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 14:33:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 12.4,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "f3e382f9eb779ff1031e",
@@ -64401,10 +64401,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 12:45:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 14.2,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "5eeb49698ccbcf17174b",
@@ -64412,10 +64412,10 @@
    "author": "bogbog",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 14:22:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 12.6,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "33b7ee327dabfb247006",
@@ -64423,10 +64423,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 13:00:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 14.0,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "a85fdda06039a0925ec5",
@@ -64434,10 +64434,10 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 13:03:00",
-   "first_git_seen": null,
-   "first_git_commit": null,
-   "gap_hours": null,
-   "derived_provenance": "unprovable"
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 13.9,
+   "derived_provenance": "near_publication_observed"
   },
   {
    "id": "420efe4abe41ae089599",
@@ -64445,6 +64445,17 @@
    "author": "三心三意",
    "recorded_provenance": "live_candidate",
    "published_at": "2026-12-30 13:21:00",
+   "first_git_seen": "2026-12-31T02:57:43Z",
+   "first_git_commit": "1c4fbfbd3adc9b1bbe545d100682728b46911295",
+   "gap_hours": 13.6,
+   "derived_provenance": "near_publication_observed"
+  },
+  {
+   "id": "5ab61d16598c9255d0dc",
+   "kind": "blog",
+   "author": "unclestocknotes (Substack)",
+   "recorded_provenance": "live_candidate",
+   "published_at": "2026-12-31",
    "first_git_seen": null,
    "first_git_commit": null,
    "gap_hours": null,

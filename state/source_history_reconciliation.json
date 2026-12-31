@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T02:57:43.104537+00:00",
+  "generated_at": "2026-12-31T20:30:56.270915+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -125,10 +125,10 @@
         "structured_view": 2
       },
       "2026-12": {
-        "records": 39,
-        "live_or_unclassified": 39,
-        "excerpt": 39,
-        "structured_view": 2
+        "records": 40,
+        "live_or_unclassified": 40,
+        "excerpt": 40,
+        "structured_view": 3
       }
     },
     "wxc_blog_83266": {
@@ -375,7 +375,7 @@
       "kinds": [
         "blog"
       ],
-      "records": 78,
+      "records": 79,
       "first_month": "2026-11",
       "last_month": "2026-12",
       "watched_forum_author": false,
@@ -519,10 +519,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 5715,
+    "records": 5716,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 3570
+      "excerpt": 3571
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"

@@ -273704,9 +273704,101 @@
       "content_sha256": "c3eae5dec8e3166d0f8d8dbdaecc3e6b99667b171b447cbd1dc91161aa2c42b2",
       "intake_class_hint": "live_candidate",
       "capture_mode": "owner_forum_export_timely"
+    },
+    {
+      "id": "5ab61d16598c9255d0dc",
+      "source": "wenxuecity",
+      "source_kind": "blog",
+      "author": "unclestocknotes (Substack)",
+      "published_at": "2026-12-31",
+      "title": "2026 年度投資檢討",
+      "url": "https://unclestocknotes.substack.com/p/2026-49c",
+      "excerpt": "View this post on the web at https://unclestocknotes.substack.com/p/2026-49c\r\n\r\n今年即將進入尾聲，大叔想好好檢討一下自己的投資表現。今年的操作大不如去年，尤其是短線帳戶，從六月的意氣風發，到年底坐了一趟漫長的溜滑梯。現在回頭看，有些地方做得不錯，但也有不少錯誤，其實是自己原本有機會避免的。\r\n平常大叔花了很多時間研究企業財報、產業趨勢與估值，也經常提醒大家保留現金、控制部位、遵守投資紀律。但這些道理，說出來容易，面對市場劇烈波動時，能不能確實執行，又是另一回事。\r\n既然平常願意和大家分享自己的投資觀點，那麼做得不好的地方，我也應該坦白地與大家分享。今天不談明牌，也不急著預測明年的股市，而是把自己的帳戶攤開來，誠實面對今年的投資結果。",
+      "content_chars": 10505,
+      "images_count": 0,
+      "themes_hint": [
+        "Sell Put",
+        "LEAPS",
+        "风险管理",
+        "长期持有纪律",
+        "INTC"
+      ],
+      "symbols": [
+        "GOOGL",
+        "AMZN",
+        "MRVL",
+        "SOFI",
+        "NFLX",
+        "PLTR",
+        "LITE",
+        "NVDA",
+        "AVGO",
+        "TSM",
+        "AMD",
+        "VOO"
+      ],
+      "operations": [
+        {
+          "symbols": [
+            "PLTR",
+            "TSM",
+            "AMD",
+            "MU"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "unconfirmed_author_context",
+          "attribution_confidence": "needs_review"
+        },
+        {
+          "symbols": [
+            "NFLX"
+          ],
+          "actions": [
+            "hold"
+          ],
+          "attribution": "author_action",
+          "attribution_confidence": "high"
+        }
+      ],
+      "portfolio_rules": [],
+      "lessons": [],
+      "method_signals": [],
+      "claims": [
+        {
+          "symbol": "SNDK",
+          "stance": "bullish",
+          "stance_cues": [
+            "bullish"
+          ],
+          "horizon": null,
+          "conditional": false,
+          "question": false,
+          "price": null,
+          "evidence_sha256": "875efcaf4f592b43984f2409136a0280678012e1054dbdb459394db180df082f",
+          "evidence_chars": 63
+        }
+      ],
+      "claims_status": "experimental_unvalidated",
+      "author_actions": [],
+      "forum_entry_kind": null,
+      "source_entry_key": null,
+      "parent_post_id": null,
+      "attribution_fallback": null,
+      "thread_context": null,
+      "captured_at": "2026-12-31T20:30:35Z",
+      "source_notice": "作者原始观点/操作记录，仅作研究来源；公开归档仅保留短摘录与原文链接，MyAlpha需独立验证后才形成本站判断。",
+      "intake_provenance": "owner_forward",
+      "owner_forward_item_id": "C-0f16697df5f7",
+      "owner_forward_retrieved_at": "2026-12-31T03:35:26+00:00",
+      "publication_lag_hours": -3.6,
+      "content_sha256": "0f16697df5f74236df8dc584563e855f1632d4738ad16b1999f1f797a5773e5d",
+      "intake_class_hint": "live_candidate",
+      "capture_mode": "owner_forward_timely"
     }
   ],
-  "updated_at": "2026-12-31T02:57:18Z",
+  "updated_at": "2026-12-31T20:30:35Z",
   "retention_policy": "append_only_no_record_count_cap",
   "historical_recovery": {
     "completed_at": "2026-10-07T13:43:06.018028+00:00",
