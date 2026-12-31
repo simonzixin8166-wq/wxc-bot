@@ -1,32 +1,15 @@
 {
- "generated_at": "2026-12-30T20:13:18+00:00",
+ "generated_at": "2026-12-31T02:57:42+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 434,
-  "ce5": 9
+  "gemini": 426,
+  "ce5": 37
  },
  "lookback_days": 21,
- "records_scanned": 443,
+ "records_scanned": 463,
  "records_excluded_by_flags": 2,
  "claims": [
-  {
-   "record_id": "d63b4e44e64674ebec0a",
-   "author": "bogbog",
-   "source_kind": "forum",
-   "url": "https://bbs.wenxuecity.com/cfzh/129305.html",
-   "published_at": "2026-12-09 20:21:00",
-   "first_seen": "2026-12-11T06:34:34Z",
-   "provenance": "near_publication_observed",
-   "symbol": "QQQ",
-   "stance": "bullish",
-   "status": "opinion",
-   "hp_gate": "gemini_label",
-   "instrument": "stock",
-   "price": null,
-   "sentence_sha256": "ad70953cfd1082c4163676758af4da530c598df6af2850ad0f7b7ee5a791ea29",
-   "extractor": "gemini-claims-0.2"
-  },
   {
    "record_id": "a77db4a81f0ef68e7fda",
    "author": "bogbog",
@@ -1998,6 +1981,23 @@
    "price": null,
    "sentence_sha256": "cc64fb75e92c1dbef538273d3857c659ad8750de5d9383233c99fde3c1aebc23",
    "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "188519a5e3a63dbabbdd",
+   "author": "ybdddnlyglny",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/131620.html",
+   "published_at": "2026-12-30 10:04:00",
+   "first_seen": "2026-12-31T02:57:18Z",
+   "provenance": "unprovable",
+   "symbol": "SOXL",
+   "stance": "sell",
+   "status": "executed",
+   "hp_gate": "first_person_executed_trade",
+   "instrument": "stock",
+   "price": null,
+   "sentence_sha256": "7b19008db5b2678fc54144bfa58c44fafd05ccf1c02ee582453254bee1820a3f",
+   "extractor": "ce-5-hp"
   }
  ],
  "claims_status": "experimental_unvalidated",
