@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T20:30:55+00:00",
+ "generated_at": "2027-01-01T03:03:32+00:00",
  "extractor": "gemini-claims-0.2+ce-5-hp",
  "understanding_source": "gemini",
  "records_by_extractor": {
-  "gemini": 434,
-  "ce5": 12
+  "gemini": 435,
+  "ce5": 20
  },
  "lookback_days": 21,
- "records_scanned": 446,
+ "records_scanned": 455,
  "records_excluded_by_flags": 2,
  "claims": [
   {
@@ -2134,6 +2134,23 @@
    "price": null,
    "sentence_sha256": "c3eae5dec8e3166d0f8d8dbdaecc3e6b99667b171b447cbd1dc91161aa2c42b2",
    "extractor": "gemini-claims-0.2"
+  },
+  {
+   "record_id": "ae1809f969cc89a69399",
+   "author": "bogbog",
+   "source_kind": "forum",
+   "url": "https://bbs.wenxuecity.com/cfzh/131680.html",
+   "published_at": "2026-12-30 22:37:00",
+   "first_seen": "2027-01-01T03:03:07Z",
+   "provenance": "unprovable",
+   "symbol": "AEHR",
+   "stance": "buy",
+   "status": "conditional",
+   "hp_gate": "first_person_conditional_plan",
+   "instrument": "stock",
+   "price": 1.0,
+   "sentence_sha256": "c29cb9f66d08fb55b1557268bdc2af95c168a5ed2e9da4fc866a1673eba9fe37",
+   "extractor": "ce-5-hp"
   }
  ],
  "claims_status": "experimental_unvalidated",

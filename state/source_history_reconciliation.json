@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T20:30:56.270915+00:00",
+  "generated_at": "2027-01-01T03:03:33.461303+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -80,9 +80,9 @@
         "structured_view": 34
       },
       "2026-12": {
-        "records": 235,
-        "live_or_unclassified": 235,
-        "excerpt": 235,
+        "records": 237,
+        "live_or_unclassified": 237,
+        "excerpt": 237,
         "structured_view": 5
       }
     },
@@ -242,9 +242,9 @@
         "structured_view": 29
       },
       "2026-12": {
-        "records": 367,
-        "live_or_unclassified": 367,
-        "excerpt": 367,
+        "records": 375,
+        "live_or_unclassified": 375,
+        "excerpt": 375,
         "structured_view": 6
       }
     },
@@ -329,13 +329,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 2181,
+      "records": 2183,
       "first_month": "2026-07",
       "last_month": "2026-12",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1179,
-        "in_feed": 2179,
+        "in_feed": 2181,
         "seen_not_in_feed": 0,
         "seen_not_in_feed_examples": [],
         "reason": null
@@ -438,13 +438,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 2441,
+      "records": 2449,
       "first_month": "2026-09",
       "last_month": "2026-12",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1063,
-        "in_feed": 2440,
+        "in_feed": 2448,
         "seen_not_in_feed": 79,
         "seen_not_in_feed_examples": [
           "112259",
@@ -519,10 +519,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 5716,
+    "records": 5726,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 3571
+      "excerpt": 3581
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"
