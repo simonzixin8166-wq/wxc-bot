@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T20:51:16.115465+00:00",
+  "generated_at": "2027-01-02T02:50:57.321313+00:00",
   "principle": "author x month reconciliation; unscanned history is unknown, backfill is never Genuine Forward",
   "matrix": {
     "BrightLine": {
@@ -242,10 +242,15 @@
         "structured_view": 29
       },
       "2026-12": {
-        "records": 375,
-        "live_or_unclassified": 375,
-        "excerpt": 375,
+        "records": 376,
+        "live_or_unclassified": 376,
+        "excerpt": 376,
         "structured_view": 6
+      },
+      "2027-01": {
+        "records": 6,
+        "live_or_unclassified": 6,
+        "excerpt": 6
       }
     },
     "低手只会用均线": {
@@ -438,13 +443,13 @@
       "kinds": [
         "forum"
       ],
-      "records": 2449,
+      "records": 2456,
       "first_month": "2026-09",
-      "last_month": "2026-12",
+      "last_month": "2027-01",
       "watched_forum_author": true,
       "forum": {
         "seen_ids": 1063,
-        "in_feed": 2448,
+        "in_feed": 2455,
         "seen_not_in_feed": 79,
         "seen_not_in_feed_examples": [
           "112259",
@@ -519,10 +524,10 @@
   },
   "totals": {
     "authors": 13,
-    "records": 5726,
+    "records": 5733,
     "text_depth": {
       "title_only": 2145,
-      "excerpt": 3581
+      "excerpt": 3588
     }
   },
   "access_policy": "no bypassing 403/429 or login walls; history fills only via bounded, rate-limited backfill"

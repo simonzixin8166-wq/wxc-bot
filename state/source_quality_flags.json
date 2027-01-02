@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T20:51:15+00:00",
- "records": 5838,
+ "generated_at": "2027-01-02T02:50:56+00:00",
+ "records": 5845,
  "excluded": 33,
  "flag_counts": {
   "invalid_transcript": 33
@@ -14,7 +14,7 @@
   "near_publication_observed": 3657,
   "backfill_proven": 1659,
   "delayed_capture": 456,
-  "unprovable": 66
+  "unprovable": 73
  },
  "policy": "overlay only; feed/raw files unchanged; near_publication_observed ≠ real-time lock",
  "records_flags": {
@@ -40948,6 +40948,55 @@
    "exclude": false,
    "provenance": "near_publication_observed",
    "first_git_seen": "2027-01-01T03:03:33Z",
+   "published_at_timezone": "unknown"
+  },
+  "6a492ceb085de1a9a613": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "cd733d77891a4ac214ff": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "15dbe7a141bd855b7cb2": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "424f089fbf62d4dd8b95": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "7032b9b0c8cd49a0b7f5": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "8155c9cb9c0bcabbd219": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
+   "published_at_timezone": "unknown"
+  },
+  "77b48899e70858d014a8": {
+   "flags": [],
+   "exclude": false,
+   "provenance": "unprovable",
+   "first_git_seen": null,
    "published_at_timezone": "unknown"
   }
  }
