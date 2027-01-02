@@ -603,12 +603,12 @@
       }
     },
     "2027-01-01": {
-      "telegram:get_updates": {
-        "count": 1172,
-        "paid": false
-      },
       "myalphaview:server_action_status": {
         "count": 33,
+        "paid": false
+      },
+      "telegram:get_updates": {
+        "count": 1172,
         "paid": false
       },
       "telegram:send_message": {
@@ -617,12 +617,12 @@
       }
     },
     "2027-01-02": {
-      "telegram:get_updates": {
-        "count": 313,
+      "myalphaview:server_action_status": {
+        "count": 17,
         "paid": false
       },
-      "myalphaview:server_action_status": {
-        "count": 8,
+      "telegram:get_updates": {
+        "count": 634,
         "paid": false
       }
     }
