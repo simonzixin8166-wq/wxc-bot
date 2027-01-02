@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2027-01-01T23:33:26Z",
+  "generated_at": "2027-01-02T06:01:59Z",
   "status": "ok",
   "first_run": false,
   "channels": [
@@ -65,12 +65,11 @@
         "video_id": "w6ODPLaLDRA",
         "title": "2027美股：第5年牛市 or 新一轮熊市开启",
         "url": "https://www.youtube.com/watch?v=w6ODPLaLDRA",
-        "published_at": "2026-12-30",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -103,12 +102,11 @@
         "video_id": "EqaWfAXhJDc",
         "title": "The Real Reason America Attacked Cuba",
         "url": "https://www.youtube.com/watch?v=EqaWfAXhJDc",
-        "published_at": "2026-12-30",
-        "rss_status": "ok",
+        "published_at": "",
+        "rss_status": "error:HTTPError",
         "flat_metadata_keys": [
           "channel_id",
-          "duration",
-          "rss_published_at"
+          "duration"
         ],
         "transcript_available": false,
         "transcript_chars": 0,
@@ -133,8 +131,8 @@
   "publication_dates_resolved": 0,
   "rss_status": {
     "UCFQsi7WaF5X41tcuOryDk8w": "ok",
-    "UCGy7SkBjcIAgTiwkXEtPnYg": "ok",
-    "UCo2gxyermsLBSCxFHvJs0Zg": "ok"
+    "UCGy7SkBjcIAgTiwkXEtPnYg": "error:HTTPError",
+    "UCo2gxyermsLBSCxFHvJs0Zg": "error:HTTPError"
   },
   "historical_backlog_total": 59,
   "discovery_complete": true,
@@ -152,8 +150,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "nLskyS7Vvug",
-      "title": "华尔街大举买入和卖出的8支股票！是否要跟着买进或卖出？我的看法及操作建议",
+      "video_id": "xUrNp0Dy0ws",
+      "title": "3支牛股！回调即可买入",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -163,8 +161,8 @@
     },
     {
       "author": "老李玩钱",
-      "video_id": "p6FafiL08Oo",
-      "title": "个股点评及买入建议：AVGO, NVDA, GOOG, META, SOFI, MRVL",
+      "video_id": "yEdijFeesTs",
+      "title": "$310,000美股账户，我加仓/减仓的4支股票！接下来美股将何去何从",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -173,9 +171,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "老李玩钱",
-      "video_id": "r-2GJq_zHgU",
-      "title": "美股高位！但这2支股票依然不高，可以买入",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "zscZ446Irdk",
+      "title": "（会员第302期）胜率最高的9种买点！个人经验干货分享！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -184,9 +182,9 @@
       "pending_reason": "missing_learning_text"
     },
     {
-      "author": "老李玩钱",
-      "video_id": "tW8LXsiWlew",
-      "title": "个股点评，买入建议：TSLA，AAPL，BRK.B",
+      "author": "RhinoFinance / 视野环球财经",
+      "video_id": "xOY53crL1ZA",
+      "title": "（会员第305期）掌握数据，跟随趋势！如何追踪标普、个股、EPS业绩修正？几个隐藏的免费数据入口！使用方法！",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
@@ -196,8 +194,8 @@
     },
     {
       "author": "Andrei Jikh",
-      "video_id": "w0a504L8fgs",
-      "title": "China & Japan Are Dumping US Bonds",
+      "video_id": "7-lWx78nAQ4",
+      "title": "The Debt Spiral Has Started",
       "content_quality": "Q5",
       "content_provider": "metadata_only",
       "rule_candidate_allowed": false,
